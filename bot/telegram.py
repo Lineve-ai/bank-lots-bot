@@ -1,0 +1,116 @@
+"""Оформление постов и отправка в Telegram-канал."""
+from __future__ import annotations
+
+import html
+import time
+
+import requests
+
+from .models import CATEGORIES, HASHTAGS, Lot
+from .state import Change
+
+EMOJI = {
+    "apartment": "🏢",
+    "house": "🏡",
+    "land": "🌳",
+    "commercial": "🏬",
+    "car": "🚗",
+    "gold": "💍",
+    "other": "📦",
+}
+
+REGION_TAGS = {
+    "Ереван": "#Ереван",
+    "Арагацотн": "#Арагацотн",
+    "Арарат": "#Арарат",
+    "Армавир": "#Армавир",
+    "Гегаркуник": "#Гегаркуник",
+    "Котайк": "#Котайк",
+    "Лори": "#Лори",
+    "Ширак": "#Ширак",
+    "Сюник": "#Сюник",
+    "Тавуш": "#Тавуш",
+    "Вайоц Дзор": "#ВайоцДзор",
+}
+
+
+def money(value: int | None) -> str:
+    if not value:
+        return "цена по запросу"
+    return f"{value:,}".replace(",", " ") + " ֏"
+
+
+def format_post(change: Change) -> str:
+    lot = change.lot
+    e = html.escape
+    cat = CATEGORIES.get(lot.category, "Другое")
+    lines: list[str] = []
+    if change.kind == "price_drop":
+        drop = (change.old_price or 0) - (lot.price or 0)
+        pct = round(100 * drop / change.old_price) if change.old_price else 0
+        lines.append(f"📉 <b>Цена снижена на {pct}%</b>")
+    lines.append(f"{EMOJI.get(lot.category, '📦')} <b>{e(cat)}</b> · {e(lot.source_name)}")
+    lines.append("")
+    lines.append(f"<b>{e(lot.title)}</b>")
+    if lot.address and lot.address != lot.title:
+        lines.append(f"📍 {e(lot.address)}")
+    if lot.description:
+        lines.append(e(lot.description[:400]))
+    lines.append("")
+    if change.kind == "price_drop" and change.old_price:
+        lines.append(f"💰 <s>{money(change.old_price)}</s> → <b>{money(lot.price)}</b>")
+    elif lot.start_price and lot.price and lot.start_price > lot.price:
+        pct = round(100 * (lot.start_price - lot.price) / lot.start_price)
+        lines.append(f"💰 <b>{money(lot.price)}</b> (начальная {money(lot.start_price)}, −{pct}%)")
+    else:
+        lines.append(f"💰 <b>{money(lot.price)}</b>")
+    auction = (lot.extra or {}).get("auction")
+    if auction:
+        lines.append(f"🔨 {e(auction)}")
+    lines.append(f'🔗 <a href="{e(lot.url, quote=True)}">Первоисточник</a>')
+    pdf = (lot.extra or {}).get("pdf")
+    if pdf:
+        lines.append(f'📄 <a href="{e(pdf, quote=True)}">Описание (PDF)</a>')
+    tags = [HASHTAGS.get(lot.category, "#другое")]
+    if lot.region in REGION_TAGS:
+        tags.append(REGION_TAGS[lot.region])
+    lines.append("")
+    lines.append(" ".join(tags))
+    lines.append("<i>Информация с сайта продавца. Проверяйте условия у банка.</i>")
+    return "\n".join(lines)
+
+
+class TelegramChannel:
+    API = "https://api.telegram.org/bot{token}/{method}"
+
+    def __init__(self, token: str, channel: str, pause: float = 3.5):
+        self.token = token
+        self.channel = channel
+        self.pause = pause  # Telegram ограничивает частоту постов в канал
+
+    def _call(self, method: str, payload: dict) -> dict:
+        for attempt in range(4):
+            resp = requests.post(self.API.format(token=self.token, method=method), data=payload, timeout=30)
+            data = resp.json()
+            if data.get("ok"):
+                return data
+            retry = (data.get("parameters") or {}).get("retry_after")
+            if retry:
+                time.sleep(int(retry) + 1)
+                continue
+            raise RuntimeError(f"Telegram {method}: {data.get('description')}")
+        raise RuntimeError(f"Telegram {method}: слишком много повторов")
+
+    def post(self, text: str, photo: str = "") -> None:
+        if photo and len(text) <= 1024:
+            try:
+                self._call("sendPhoto", {"chat_id": self.channel, "photo": photo, "caption": text, "parse_mode": "HTML"})
+                time.sleep(self.pause)
+                return
+            except RuntimeError:
+                pass  # фото не загрузилось — отправим текстом
+        self._call(
+            "sendMessage",
+            {"chat_id": self.channel, "text": text, "parse_mode": "HTML", "disable_web_page_preview": "true"},
+        )
+        time.sleep(self.pause)
