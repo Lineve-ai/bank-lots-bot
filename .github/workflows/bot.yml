@@ -1,0 +1,57 @@
+name: Банковские лоты → Telegram
+
+on:
+  schedule:
+    # Каждые 3 часа с 8:17 до 22:17 по Еревану (время в cron — UTC)
+    - cron: "17 4-18/3 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Тестовый запуск: ничего не публиковать, только показать посты в логе"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bank-lots-bot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Установить зависимости
+        run: pip install -r requirements.txt
+
+      - name: Проверить парсеры на сохранённых страницах
+        run: python tests/run_tests.py
+
+      - name: Собрать лоты и опубликовать
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
+          MAX_POSTS_PER_RUN: ${{ vars.MAX_POSTS_PER_RUN || '15' }}
+          FIRST_RUN_POSTS: ${{ vars.FIRST_RUN_POSTS || '5' }}
+        run: python -m bot.main
+
+      - name: Сохранить память бота
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git config user.name "bank-lots-bot"
+            git config user.email "bank-lots-bot@users.noreply.github.com"
+            git add data/state.json
+            git commit -m "Обновление базы лотов"
+            git push
+          fi
