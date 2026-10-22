@@ -97,7 +97,7 @@ def guess_category(text: str) -> str:
     t = text.lower()
     if re.search(r"ավտոմեքենա|автомобил|toyota|nissan|hyundai|mercedes|bmw|kia|lexus|opel|kamaz|gaz|газ", t):
         return "car"
-    if re.search(r"ոսկ|золот|ոսկերչ", t):
+    if re.search(r"ոսկերչ|ոսկյա|золот", t):
         return "gold"
     if re.search(r"բնակարան|квартир|բն\.", t):
         return "apartment"
