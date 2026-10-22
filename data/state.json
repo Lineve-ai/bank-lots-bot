@@ -1,0 +1,3941 @@
+{
+ "lots": {
+  "amiobank:02ef7405-d867-4781-a910-1bbd9bb8dbc9": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 163000000,
+   "title": "Բնակելի տուն"
+  },
+  "amiobank:07bbacf1-ff85-4b6d-9eef-128c51517536": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 72000000,
+   "title": "Արտադրական տարածք"
+  },
+  "amiobank:0852cf31-b8ee-4509-9c3f-f07d227230c5": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 69100000,
+   "title": "Բնակարաններ"
+  },
+  "amiobank:15e7b27d-fdc4-46b9-8e17-099b62850360": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 7500000,
+   "title": "Բնակելի տուն"
+  },
+  "amiobank:167a06bc-dd79-4963-80cf-480a7b11da64": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 9500000,
+   "title": "Բնակարան"
+  },
+  "amiobank:176be2ee-48f4-493f-9ad6-1cca55f64b9a": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3330000,
+   "title": "Ավտոտնակ"
+  },
+  "amiobank:1aebaaef-94fb-4020-86d4-fb802d60d5b8": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 4500000,
+   "title": "Հողամաս"
+  },
+  "amiobank:1edc89d4-8c64-4ee1-b508-426df4316957": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1440390000,
+   "title": "Հողամաս"
+  },
+  "amiobank:4800c2b2-9704-4533-a7d9-c5b897403ac7": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 13200000,
+   "title": "Խանութ"
+  },
+  "amiobank:4c731500-f62d-4214-a414-e3d2d7666cf6": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 57600000,
+   "title": "Արտադրական տարածք"
+  },
+  "amiobank:4fbcd40a-ea94-44f3-a21f-3521dadc7138": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 171000000,
+   "title": "Արտադրամաս-ջերմոց"
+  },
+  "amiobank:546db501-f07a-4e0c-9671-b12061ea7c9d": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 16500000,
+   "title": "Պահեստ"
+  },
+  "amiobank:5d4f0d30-fa08-4a5f-9a8b-f886db332d0f": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 280000000,
+   "title": "Հանգստյան տուն"
+  },
+  "amiobank:61484633-1b6c-4b27-a927-8b9d05a0b5e9": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 32490000,
+   "title": "Տարածք"
+  },
+  "amiobank:6248970d-414a-4431-bdb1-b06bcefd8ddb": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 40824000,
+   "title": "Բնակելի տուն"
+  },
+  "amiobank:6bb30dec-985a-4c83-9a3f-d1fcafebbc30": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 128400000,
+   "title": "Սպանդանոց"
+  },
+  "amiobank:6d4b27c5-0e4e-4d87-8cc8-88a785da623a": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 9750000,
+   "title": "Բնակելի տուն"
+  },
+  "amiobank:6ea260ac-88e5-4c6e-9c6b-38da76ef2106": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 133759525,
+   "title": "Առևտրի սրահ"
+  },
+  "amiobank:70495241-9fc3-4e65-aa6c-e67addf008fb": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 65000000,
+   "title": "Բնակարան"
+  },
+  "amiobank:7212a259-a192-4d39-8a91-ffe9abc43301": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 156210000,
+   "title": "Տարածք"
+  },
+  "amiobank:774a4861-54f3-4c58-8ebc-887be223379d": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 356000,
+   "title": "Չորանոց"
+  },
+  "amiobank:79bada3a-7ecf-4c57-8380-40585c6aef5e": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 223200000,
+   "title": "Բնակելի տուն"
+  },
+  "amiobank:81a186c7-406f-44c5-ab3f-5138220edc0f": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 162000000,
+   "title": "Տարածք"
+  },
+  "amiobank:85a32ff0-1930-4949-9f98-e6189a52c71a": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 47900000,
+   "title": "Տարածք"
+  },
+  "amiobank:94a8ccf3-25e7-40b5-8fe6-020665226b4b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 51030000,
+   "title": "Արտադրական տարածք"
+  },
+  "amiobank:99d0e4c7-5d68-4c6d-9c2c-a94af3ea5ef8": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 585000000,
+   "title": "Գործարան հոսքագծերով"
+  },
+  "amiobank:9e8dfe01-62aa-441e-b870-0ed7e6edc6ea": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 22440000,
+   "title": "Բնակելի տուն"
+  },
+  "amiobank:9e970531-9557-4440-b400-57fd8741c95b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 46900000,
+   "title": "Տարածք"
+  },
+  "amiobank:a583988a-b1e2-44d8-a104-c77a37f0bc60": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 4500000,
+   "title": "Բնակելի տուն"
+  },
+  "amiobank:b089f7f2-84b5-4b4e-8deb-46f089f068cc": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 46650000,
+   "title": "Ավտոտեխսպասարկման կետ"
+  },
+  "amiobank:c0a6f425-4fb8-4611-bac3-d6ae996e9042": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 603000000,
+   "title": "Գործարան"
+  },
+  "amiobank:c451e0a2-7b67-41e6-a133-e9d369d72a78": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 240000000,
+   "title": "Բնակելի տուն"
+  },
+  "amiobank:c61f5461-1528-48d6-b63a-6917117f0244": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 76500000,
+   "title": "Արտադրական տարածք"
+  },
+  "amiobank:cf9387f0-52bc-44b0-989b-4dd8f5ee0e5c": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 48000000,
+   "title": "Բնակարան"
+  },
+  "amiobank:e068255e-5467-4b2d-a955-279e0cc1a594": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 15000000,
+   "title": "Հանքաարդյունաբերության լաբորատորիա"
+  },
+  "amiobank:ef094118-d262-4c5e-9012-b5377d8eaf9c": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 78099000,
+   "title": "Արտադրական տարածք"
+  },
+  "amiobank:f10f7722-ad44-4249-b79b-e8d8d0331ed5": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 157500000,
+   "title": "Բնակարան"
+  },
+  "amiobank:f8921bb0-ba8c-484b-8f96-bfdabd866826": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 309510000,
+   "title": "Պանսիոնատ"
+  },
+  "amiobank:fcd08a8f-844a-4587-8955-1cb3d8ff394d": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1680000,
+   "title": "Հողամաս"
+  },
+  "amiobank:ff3cc4d2-e888-4e6f-86d4-23f7b9aaca90": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 5400000,
+   "title": "Տեխնիկական սպասարկման կետ"
+  },
+  "araratbank:15344882721171": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 195000000,
+   "title": "Աջափնյակ, Շինարարների 15/1"
+  },
+  "araratbank:172077668041": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": null,
+   "title": "ք․ Սևան գյուղ Վարսեր Սևան-Երևան մայրուղի 120/1"
+  },
+  "araratbank:17212274672773": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": null,
+   "title": "ք․ Սևան, գյուղ Վարսեր, Սևան-Երևան մայրուղի 120"
+  },
+  "araratbank:17310784356333": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": null,
+   "title": "Լոռու մարզ, համայնք Սպիտակ, գյուղ Արևաշող, 3-րդ փողոց 24 բնակելի տուն"
+  },
+  "araratbank:1740138159861": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": null,
+   "title": "0002, Ք. Երևան, Բուզանդի 87 շ․, 85 տ․"
+  },
+  "araratbank:1752252046132": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 32000000,
+   "title": "Լոռու մարզ, համայնք Վանաձոր ք, Տավրոս 19-րդ փողոց 13 բնակելի տուն"
+  },
+  "araratbank:17597494492102": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 26000000,
+   "title": "Արարատի մարզ, համայնք Այգավան Ս.Դավթյան փողոց 9 շենք"
+  },
+  "araratbank:17715770367318": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 6500000,
+   "title": "ք․ Երևան,"
+  },
+  "araratbank:17756508356975": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:18+00:00",
+   "last_seen": "2026-10-22T20:30:18+00:00",
+   "posted": true,
+   "price": 150000000,
+   "title": "ք․ Երևան, Կենտրոն, Լեռ Կամսարի փողոց 30/2 շենք 57 բնակարան"
+  },
+  "araratbank:17774528180684": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2400000,
+   "title": "Արմավիրի մարզ, համայնք Մեծամոր գյուղ Բամբակաշատ"
+  },
+  "araratbank:17774538059792": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3700000,
+   "title": "Արմավիրի մարզ, Մեծամոր համայնք, Շենավան, 12րդ փողոց, 9 շենք"
+  },
+  "araratbank:17774541296505": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1500000,
+   "title": "Արարատի մարզ, համայնք Արտաշատ գյուղ Գետազատ"
+  },
+  "araratbank:17865149467008": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 33000000,
+   "title": "ք․ Վանաձոր, Խնձորուտ համայնք 2-րդ փողոց 2-րդ փակուղի 5/1 բնակելի տուն"
+  },
+  "araratbank:17873075680102": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:08+00:00",
+   "last_seen": "2026-10-22T20:30:08+00:00",
+   "posted": true,
+   "price": 28000000,
+   "title": "Երևան, Քանաքեռ-Զեյթուն Մյասնիկյան պողոտա 57/17"
+  },
+  "araratbank:17873076666891": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:13+00:00",
+   "last_seen": "2026-10-22T20:30:13+00:00",
+   "posted": true,
+   "price": 32000000,
+   "title": "Երևան, Քանաքեռ-Զեյթուն Մյասնիկյան պողոտա 57/20"
+  },
+  "araratbank:17873078801995": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 65000000,
+   "title": "Շիրակի մարզ, համայնք Գյումրի ք․Վ․Սարգսյան փողոց 8ա շենք, 1/1 բացվածք"
+  },
+  "araratbank:17893684031084": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 90000000,
+   "title": "Կոտայքի մարզ, համայնք Չարենցավան, գյուղ Արզական, Շինարարների փողոց 6 բնակելի տուն"
+  },
+  "araratbank:17893686960303": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 28000000,
+   "title": "Շիրակի մարզ, համայնք Գյումրի Կոմիտասի փողոց 20 բնակելի տուն"
+  },
+  "araratbank:17893689713561": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": true,
+   "price": 26500000,
+   "title": "Շիրակի մարզ, համայնք Գյումրի Սպենդիարովի փողոց 4 բնակելի տուն"
+  },
+  "araratbank:17912769416874": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:03+00:00",
+   "last_seen": "2026-10-22T20:30:03+00:00",
+   "posted": true,
+   "price": 21000000,
+   "title": "Շիրակի մարզ համայնք Գյումրի Ղանդիլյան փողոց 10 շենք 13 բնակարան"
+  },
+  "ardshinbank:aragatsotn-01c359087ead": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3000000,
+   "title": "Արագածոտնի մարզ, համայնք Օհանավան,հողամաս"
+  },
+  "ardshinbank:aragatsotn-0261451da349": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2000000,
+   "title": "համայնք Աշտարակ, գյուղ Ոսկեվազ 0.12հա"
+  },
+  "ardshinbank:aragatsotn-05610b59dc0b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 10000000,
+   "title": "համայնք Աշտարակ, քաղաք Աշտարակ, Պռոշյան փողոց 11, 4."
+  },
+  "ardshinbank:aragatsotn-0cc017a6bab5": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 500000,
+   "title": "Արագածոտնի մարզ, գ.Ծաղկաշեն վարելահող"
+  },
+  "ardshinbank:aragatsotn-1d00489e6b69": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3200000,
+   "title": "համայնք Ապարան ք. հողամաս 0.374հա"
+  },
+  "ardshinbank:aragatsotn-26b8233d46e1": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 310000,
+   "title": "համայնք Ծաղկահովիտ, գյուղ Բերքառատ"
+  },
+  "ardshinbank:aragatsotn-2b43fbef2438": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 15550000,
+   "title": "Արագածոտնի մարզ, գ.Արայի վարելահող"
+  },
+  "ardshinbank:aragatsotn-2ba37fcb442e": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 4700000,
+   "title": "գ. Բերքառատ 5-րդ փող. 2-րդ փակ տուն 1, բնակելի տուն Ծ"
+  },
+  "ardshinbank:aragatsotn-2f6b9ae34771": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2000000,
+   "title": "Մարզ Արագածոտն համայնք Քուչակ 0.276հա"
+  },
+  "ardshinbank:aragatsotn-3a39e01415ef": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 6000000,
+   "title": "համայնք Բերքառատ 1-ին փող, 3-րդ նրբանցք թիվ 4 բն. տուն Ծ"
+  },
+  "ardshinbank:aragatsotn-434108f2e8e6": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 5158000,
+   "title": "Արագածոտնի մարզ, Բերքառատ համայնք, ԳՆ վարելահող"
+  },
+  "ardshinbank:aragatsotn-5a2fc1d786e9": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1100000,
+   "title": "համայնք Կարբի, հողամաս 0,06 հա"
+  },
+  "ardshinbank:aragatsotn-639b98a47f81": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 10600000,
+   "title": "համայնք Ծաղկահովիտ, գյուղ Բերքառատ, 4-րդ փողոց 1 անասնաշենք"
+  },
+  "ardshinbank:aragatsotn-6407e447f917": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 14600000,
+   "title": "համայնք Ապարան, Քառասուն Աղբյուր 4"
+  },
+  "ardshinbank:aragatsotn-6df1569cdb98": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2000000,
+   "title": "համայնք Աշտարակ, գյուղ Ոսկեվազ 0.119հա"
+  },
+  "ardshinbank:aragatsotn-707961fa0350": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2000000,
+   "title": "համայնք Օհանավան 0.094հա"
+  },
+  "ardshinbank:aragatsotn-71221caaef61": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 12000000,
+   "title": "Արագածոտնի մարզ, Ափնագյուղ համայնք, խոտհարք"
+  },
+  "ardshinbank:aragatsotn-72f40bb60937": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1943000,
+   "title": "Արագածոտնի մարզ, Արագածավան համայնք ,վարելահող"
+  },
+  "ardshinbank:aragatsotn-7f872cfc6219": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 16000000,
+   "title": "Արագածոտնի մարզ, Ափնագյուղ համայնք, վարելահող"
+  },
+  "ardshinbank:aragatsotn-80e0ee16ceec": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 5750000,
+   "title": "Հարթավան, 17 փ. 14/1"
+  },
+  "ardshinbank:aragatsotn-83d5383ebff0": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2900000,
+   "title": "Արագածոտն համայնք Ծիլքար 1.2490հա"
+  },
+  "ardshinbank:aragatsotn-87e06f2ea4a0": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 19700000,
+   "title": "Արագածոտնի մարզ, գ.Արա վարելահող"
+  },
+  "ardshinbank:aragatsotn-89c27290df3c": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 15400000,
+   "title": "համայնք Թալին, Թալին ք. Խանջյան փողոց 10/1"
+  },
+  "ardshinbank:aragatsotn-90451f572c03": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 400000,
+   "title": "համայնք Ապարան գյուղ Ձորագլուխ 2-րդ փողոց 30"
+  },
+  "ardshinbank:aragatsotn-9496ac619fe0": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1800000,
+   "title": "Արագածոտնի մարզ, Բերքառատ համայնք, վարելահող"
+  },
+  "ardshinbank:aragatsotn-989bdddd5633": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 7000000,
+   "title": "Համայնք Աշտարակ, Պ. Պռոշյան փող 11/4 բն. - Ծ"
+  },
+  "ardshinbank:aragatsotn-a0922458a3d5": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 5300000,
+   "title": "Արագածոտնի մարզ, գ. Ծիլքար 2,304 հա"
+  },
+  "ardshinbank:aragatsotn-aa47f0b0eb50": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2700000,
+   "title": "Արագածոտնի մարզ, համայնք Աշտարակ, Օշական ճանապարհի հողամաս"
+  },
+  "ardshinbank:aragatsotn-aba9d6864bbe": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 7700000,
+   "title": "համայնք Ոսկեվազ 1 փող,5 նրբ, 7 հողամաս"
+  },
+  "ardshinbank:aragatsotn-af329791efad": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2600000,
+   "title": "համայնք Ապարան ք. հողամաս 0.263հա"
+  },
+  "ardshinbank:aragatsotn-b919689d2f33": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2200000,
+   "title": "Մարզ Արագածոտն համայնք Արագածավան 0.53հա"
+  },
+  "ardshinbank:aragatsotn-be5dacfd1105": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 6800000,
+   "title": "համայնք Ծաղկահովիտ, գյուղ Բերքառատ, 8-րդ փողոց 18 շենք"
+  },
+  "ardshinbank:aragatsotn-c911673ebe07": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1800000,
+   "title": "համայնք Ապարան, գյուղ Մելիքգյուղ, 5-րդ փողոց 1-ին նրբանցք 23 բն. տուն"
+  },
+  "ardshinbank:aragatsotn-d0461979217a": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1000000,
+   "title": "համայնք Արագածավան, Երկաթուղայինների թաղ. 2 փակուղի 13/1 շենք, թիվ 3 բնակարան - Ծ"
+  },
+  "ardshinbank:aragatsotn-d750f9d327ae": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2400000,
+   "title": "համայնք Թալին, գյուղ Արագածավան, Երկաթուղայինների թաղամաս 1-ին փակուղի 1"
+  },
+  "ardshinbank:aragatsotn-d90fb4927213": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 8900000,
+   "title": "Արագածոտնի մարզ, համայնք Աշտարակ, Վառոյի Ձորակ թաղ. հողամաս"
+  },
+  "ardshinbank:aragatsotn-dc2438e17d1b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1300000,
+   "title": "գյուղ Մելիքգյուղ 1.1504 հա"
+  },
+  "ardshinbank:aragatsotn-de73ec106995": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 5400000,
+   "title": "համայնք Քուչակ 0.747հա"
+  },
+  "ardshinbank:aragatsotn-e7f354e8e81f": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 7700000,
+   "title": "համայնք Բերքառատ 8-րդ փող. 1-ին նրբանցք թիվ 17 բն. տուն Ծ"
+  },
+  "ardshinbank:aragatsotn-ef41f3330d0f": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1430000,
+   "title": "համայնք Արագածավան 0.69հա"
+  },
+  "ardshinbank:aragatsotn-f1b427443664": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1100000,
+   "title": "Արագածոտնի մարզ, գ.Արա"
+  },
+  "ardshinbank:aragatsotn-f41df5939557": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 4800000,
+   "title": "Արագածոտնի մարզ, համայնք Աշտարակ, Վառոյի Ձորակ թաղ. 2/12"
+  },
+  "ardshinbank:aragatsotn-f5d626bcdc84": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 6900000,
+   "title": "համայնք Արա 0.476հա"
+  },
+  "ardshinbank:aragatsotn-f7eda843a1c8": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3200000,
+   "title": "համայնք Ծաղկահովիտ, գյուղ Հնաբերդ, 18-րդ փողոց 2 բնակելի տուն"
+  },
+  "ardshinbank:aragatsotn-f866c2fc03a7": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 17500000,
+   "title": "գ. Քուչակ 18 փ., 28 բնակելի տուն"
+  },
+  "ardshinbank:aragatsotn-faeeeb9ca7a3": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1700000,
+   "title": "գյուղ Հնաբերդ 1.5521 հա"
+  },
+  "ardshinbank:aragatsotn-fb1d85453614": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 4300000,
+   "title": "Արագածոտնի մարզ, համայնք Աշտարակ հողամաս"
+  },
+  "ardshinbank:aragatsotn-fb7a7c54d39e": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 130000000,
+   "title": "Արագածոտնի մարզ, համայնք Աշտարակ, գյուղ Ուշի հողամաս"
+  },
+  "ardshinbank:aragatsotn-fe51e0d4540e": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1100000,
+   "title": "համայնք Արագածավան 0.5հա"
+  },
+  "ardshinbank:aragatsotn-fff41c8233cb": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1200000,
+   "title": "համայնք Նիգավան 0.306հա"
+  },
+  "ardshinbank:ararat-1634d014d881": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 30000000,
+   "title": "համայնք Մասիս գյուղ Այնթապ 8-րդ փողոց 16 բնակելի տուն"
+  },
+  "ardshinbank:ararat-1a02850d6a74": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1900000,
+   "title": "Արարատի մարզ, Նշավան համայնք, գյուղ. նշ. 0.19 հա"
+  },
+  "ardshinbank:ararat-361b01264657": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 4500000,
+   "title": "համայնք Մասիս, քաղաք Մասիս, Վաղարշապատի խճուղի 7-5 հողամաս"
+  },
+  "ardshinbank:ararat-3b62908abc65": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3400000,
+   "title": "համայնք Արարատ գյուղ Ավշար հողամաս"
+  },
+  "ardshinbank:ararat-543e3e2e5e0b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 9850000,
+   "title": "ք. Արարատ, ՈԿՖ 1ա շենքի 16 բնակարան"
+  },
+  "ardshinbank:ararat-7d265ff10507": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 13000000,
+   "title": "համայնք Արարատ Արարատ ք. Աղբյուր Սերոբի փողոց 15 շենք, 8"
+  },
+  "ardshinbank:ararat-d72ad15a78da": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1700000,
+   "title": "Արարատի մարզ, Նշավան համայնք, գյուղ. նշ. հող. 0,17 հա"
+  },
+  "ardshinbank:armavir-012ffbcdc8d7": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 6000000,
+   "title": "Արմավիրի մարզ, գ. Բաղրամյան, Խանջյան փող. թիվ 18"
+  },
+  "ardshinbank:armavir-09e55fdd0a07": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 14400000,
+   "title": "Արմավիրի մարզ, գ. Լուկաշին հող (7.00 հա)"
+  },
+  "ardshinbank:armavir-4f19d4d3e8fa": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 61000000,
+   "title": "Մարզ Արմավիր, համայնք Արաքս գյուղ Արաքս (Էջմիածնի շրջ.) Ներսիսյան փողոց 25 արտադրամաս"
+  },
+  "ardshinbank:armavir-608037070330": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 64000000,
+   "title": "Մարզ Արմավիր, համայնք Լուկաշին Արամի փողոց 2"
+  },
+  "ardshinbank:armavir-8b55116d0eca": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 85550000,
+   "title": "ք․ Վաղարշապատ, քաղաք Էջմիածին, Զորավար Անդրանիկի 2-րդ թաղամաս 108/1 բնակելի տուն"
+  },
+  "ardshinbank:armavir-b2cae3238b2b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2500000,
+   "title": "Արմավիրի մարզ, գ. Ջանֆիդա 0.838 հա"
+  },
+  "ardshinbank:armavir-ccbb52d813c0": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 40600000,
+   "title": "ք․ Վաղարշապատ, քաղաք Էջմիածին, Ա. Թամանյան փողոց 15 բնակելի տուն"
+  },
+  "ardshinbank:armavir-d816dc16a5de": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3000000,
+   "title": "Արմավիրի մարզ, գ. Ջանֆիդա 0.999 հա"
+  },
+  "ardshinbank:armavir-e55a3f080314": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1200000,
+   "title": "Մարզ Արմավիր, համայնք Բամբակաշատ հողամաս"
+  },
+  "ardshinbank:car-dfa70c9a2de6": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 11000000,
+   "title": "Toyota LC 150 4.0 GAS 809 HI 61, 2016թ."
+  },
+  "ardshinbank:gegharkunik-095c328a1515": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 7100000,
+   "title": "Վարդենիս ք. Խրիմյան փողոց թիվ 9 բնակելի տուն"
+  },
+  "ardshinbank:gegharkunik-190a6b72bac9": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 10300000,
+   "title": "Վարդենիս ք. Լեռնագործների փողոց 42/1 խանութ"
+  },
+  "ardshinbank:gegharkunik-1c491c17708c": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 4000000,
+   "title": "համայնք Սևան գյուղ Գեղամավան, 0.996 հա"
+  },
+  "ardshinbank:gegharkunik-343c1ac62982": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 8000000,
+   "title": "Սևան ք. գ. Գագարին Գայի փողոց 1 շենք, 24 բնակարան"
+  },
+  "ardshinbank:gegharkunik-377167eb6e23": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2500000,
+   "title": "համայնք Սևան գյուղ Գեղամավան Գեղամավան, 0.5684 հա"
+  },
+  "ardshinbank:gegharkunik-378fb0a54968": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 8200000,
+   "title": "Վարդենիս ք. Երևանյան փողոց 8-րդ նրբանցք 2 բնակելի տուն"
+  },
+  "ardshinbank:gegharkunik-5a0500a7b776": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 8600000,
+   "title": "ք.Վարդենիս, Կոմիտասի փող. թիվ 14 տուն"
+  },
+  "ardshinbank:gegharkunik-683a2c485c9a": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 16800000,
+   "title": "Սևան ք. Ազատության փողոց 11 բնակելի տուն"
+  },
+  "ardshinbank:gegharkunik-7647fecae819": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 13000000,
+   "title": "Սևան ք.Նալբանդյան փողոց 25 շենք, 11 բնակարան"
+  },
+  "ardshinbank:gegharkunik-867912109a37": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 900000,
+   "title": "համայնք Լճաշեն, 0.17 հա"
+  },
+  "ardshinbank:gegharkunik-99103001d6a4": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 11450000,
+   "title": "Վարդենիս ք. Վ. Համբարձումյան փողոց 123 բնակելի տուն"
+  },
+  "ardshinbank:gegharkunik-aaf50d56b3fb": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2100000,
+   "title": "համայնք Լճաշեն, 0.43 հա"
+  },
+  "ardshinbank:gegharkunik-bd7a0f7b7f73": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 22000000,
+   "title": "համայնք Սևան Սևան ք. Գրիբոյեդովի փողոց 7/44"
+  },
+  "ardshinbank:gegharkunik-db4b90c007bb": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 23000000,
+   "title": "Գավառ ք., Հացառատ թաղամասի Ն. Կարեյան փողոց, 5-րդ նրբանցքմ 11 բնակելի տուն"
+  },
+  "ardshinbank:gegharkunik-e82028744abc": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3800000,
+   "title": "համայնք Լճաշեն, 0.85 հա"
+  },
+  "ardshinbank:gegharkunik-f23cb5065815": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1200000,
+   "title": "համայնք Լճաշեն, 0.2 հա"
+  },
+  "ardshinbank:gegharkunik-fda65faccbc4": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 9000000,
+   "title": "Մարտունի գյուղ Աստղաձոր 28-րդ փողոց 5 բնակելի տուն."
+  },
+  "ardshinbank:gegharkunik-ff7e8130ba94": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 18600000,
+   "title": "Վարդենիս ք. Լեռնագործների փողոց 42 բնակելի տուն"
+  },
+  "ardshinbank:kotayk-01a6142e28b0": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 9000000,
+   "title": "ք.Եղվարդ, Հովհաննես Շիրազի թաղ, 7րդ փող., թիվ 85 - 0․077 հա"
+  },
+  "ardshinbank:kotayk-03a7101f0f81": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 6000000,
+   "title": "համայնք Եղվարդ ք. -0.44 հա"
+  },
+  "ardshinbank:kotayk-03b27f3ca9c2": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 26900000,
+   "title": "համայնք Արտավազ - 2․5 հա"
+  },
+  "ardshinbank:kotayk-06035e625ad7": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 13000000,
+   "title": "Հրազդան, քաղաք Հրազդան, Նարեկացու փողոց 57"
+  },
+  "ardshinbank:kotayk-0814e43fc57a": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 6700000,
+   "title": "համայնք Եղվարդ - 0.48 հա"
+  },
+  "ardshinbank:kotayk-0dca8819c7f8": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 25650000,
+   "title": "համայնք Արզնի, գյուղ Արզնի, 8-րդ փողոց, 57 հողամաս -  0․1166 հա"
+  },
+  "ardshinbank:kotayk-100fb39b2a5b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 25000000,
+   "title": "Հրազդան Հրազդան ք. Շահումյան փողոց 220"
+  },
+  "ardshinbank:kotayk-10965c6f862b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 14000000,
+   "title": "Հրազդան, քաղաք Հրազդան, Շահումյան փողոց 197"
+  },
+  "ardshinbank:kotayk-1364e87e0af0": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 24400000,
+   "title": "Հրազդան Հրազդան ք. Նարեկացու փողոց 62"
+  },
+  "ardshinbank:kotayk-18fb8b8aa632": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 10000000,
+   "title": "համայնք Պտղնի - 0.8 հա"
+  },
+  "ardshinbank:kotayk-259dfb958395": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 6650000,
+   "title": "համայնք Եղվարդ - 0.477 հա"
+  },
+  "ardshinbank:kotayk-3dc6ab24dd18": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3500000,
+   "title": "ք. Եղվարդ - խաղողի այգի 0․253 հա"
+  },
+  "ardshinbank:kotayk-49e2890fcebe": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 55600000,
+   "title": "Աբովյան, գյուղ Առինջ, Հ. Գասպարյան փողոց 9"
+  },
+  "ardshinbank:kotayk-4d9825a82531": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3325000,
+   "title": "ք. Վարդենիս, Կոմիտասի փողոց 14 բն. տուն Ծ"
+  },
+  "ardshinbank:kotayk-5565b01af81c": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 6500000,
+   "title": "համայնք Բյուրեղավան, գյուղ Նուռնուս - 3 հա"
+  },
+  "ardshinbank:kotayk-63858a6334a9": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 7500000,
+   "title": "համայնք Եղվարդ - 0.541 հա"
+  },
+  "ardshinbank:kotayk-66414559b645": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 20300000,
+   "title": "ք.Ծաղկաձոր, Սարալանջի փողոց 2-րդ փակուղի, թիվ 3 հողամաս - 0․08 հա"
+  },
+  "ardshinbank:kotayk-7308a02de180": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 116700000,
+   "title": "Առինջ, Պ. Սևակ թաղամաս, 3 փողոց թիվ 24 բն. տուն"
+  },
+  "ardshinbank:kotayk-82701ec9db49": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3600000,
+   "title": "համայնք Քասախ - 0․124 հա"
+  },
+  "ardshinbank:kotayk-8373ba7181e9": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 9500000,
+   "title": "Նաիրի Եղվարդ ք. Արայի թաղամասի 1-ին փողոց 11"
+  },
+  "ardshinbank:kotayk-866ca1445c47": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2880000,
+   "title": "համայնք Ջաղացաձոր 1-ին փող. 63 բն. տուն Ծ"
+  },
+  "ardshinbank:kotayk-8b69e4fbd72a": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3700000,
+   "title": "համայնք Նաիրի, գյուղ Քասախ - 0․1302 հա"
+  },
+  "ardshinbank:kotayk-8b6ca679f620": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 29500000,
+   "title": "Աբովյան գյուղ Պտղնի 2-րդ այգեգործական զանգված 18-րդ թաղամաս 8"
+  },
+  "ardshinbank:kotayk-9672b9dd4fb3": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 19000000,
+   "title": "համայնք Բյուրեղավան, գյուղ Նուռնուս - 10 հա"
+  },
+  "ardshinbank:kotayk-9841664365cc": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 17500000,
+   "title": "համայնք Աբովյան, ք.Երիտասարդական փող 18 շենք 31"
+  },
+  "ardshinbank:kotayk-9b75e9360c84": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 90700000,
+   "title": "Առինջ 18 փողոց թիվ 2"
+  },
+  "ardshinbank:kotayk-9dd895defc89": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 18000000,
+   "title": "Աբովյան, քաղաք Աբովյան, 6-րդ փողոց 16/2"
+  },
+  "ardshinbank:kotayk-a245a3d0047c": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 7000000,
+   "title": "համայնք Ջրվեժ, գյուղ Ձորաղբյուր, 2-րդ այգեգործական տարածք 45-րդ թաղամաս 23 հողամաս - 0․05 հա"
+  },
+  "ardshinbank:kotayk-bac18e46f476": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 16000000,
+   "title": "Պռոշյան Գայի փողոց թիվ 9/4"
+  },
+  "ardshinbank:kotayk-c8b9deefefa2": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 16100000,
+   "title": "Ձորաղբյուր, 49 տեղամաս, թիվ 5 այգետնակ"
+  },
+  "ardshinbank:kotayk-d54922ff8b97": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3300000,
+   "title": "ք. Հրազդան, Հարավային (Երիտասարդական) թաղամաս, Աշոտ Երկաթի փողոց, 3-րդ նրբանցք, թիվ 14 - 0․04 հա"
+  },
+  "ardshinbank:kotayk-dcb5d512844b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 41800000,
+   "title": "Նոր Հաճն գյուղ Նոր Գեղի Առողջարանային փողոց 22/1"
+  },
+  "ardshinbank:kotayk-e21fbac7db7d": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 56700000,
+   "title": "Ձորաղբյուր, Ազատության 136 տուն"
+  },
+  "ardshinbank:kotayk-ea634fd4bcfb": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 7100000,
+   "title": "Ձորաղբյուր, 2 այգեզանգված, 44 թաղամաս թիվ 21 հողամաս - 0․0525 հա"
+  },
+  "ardshinbank:kotayk-f18c4fc48ed2": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 7125000,
+   "title": "ք. Վարդենիս, Բաղրամյան փող. 2-րդ նրբ., թիվ 1 տուն Ծ"
+  },
+  "ardshinbank:kotayk-f1ee35176a07": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 9900000,
+   "title": "ք.Եղվարդ ,Հ․Շիրազի 10 փող, թիվ 51 հողամաս - 0․08 հա"
+  },
+  "ardshinbank:kotayk-f7061a66ddf5": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 11500000,
+   "title": "համայնք Հրազդան, ք. Հրազդան, Միկրոշրջան թաղամաս 113 շենք, 13"
+  },
+  "ardshinbank:kotayk-fe45e427674b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 7000000,
+   "title": "համայնք Նաիրի, քաղաք Եղվարդ, Երկաթգծի կայարան, 1/4"
+  },
+  "ardshinbank:lori-0174006c4711": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 15600000,
+   "title": "Վանաձոր , Տավրոս 21-րդ փ. 10 բն.տուն"
+  },
+  "ardshinbank:lori-01fd10cc9d03": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1500000,
+   "title": "համայնք Սարչապետ գյուղ Պրիվոլնոյե 6-րդ փողոց 51 հողամաս"
+  },
+  "ardshinbank:lori-030271912332": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 23100000,
+   "title": "ք. Ստեփանավան Կոմիտասի փողոց 13 բնակելի տուն"
+  },
+  "ardshinbank:lori-08bc1cd21a97": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 27000000,
+   "title": "Ստեփանավան ք.Դեսինի փողոց 141 Առևտրի և սպասարկման ոլորտի օբյեկտ"
+  },
+  "ardshinbank:lori-0985de4c14ee": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 39400000,
+   "title": "ք.Ստեփանավան,Վիրահայոց մայրուղի թիվ 10 շենք"
+  },
+  "ardshinbank:lori-23616b415244": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 14600000,
+   "title": "համայնք Գուգարք Կոտեջային 8-րդ փողոց 1/1 բնակելի տուն"
+  },
+  "ardshinbank:lori-2dc4f96c75e9": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 17000000,
+   "title": "Վանաձոր ք. Ներսիսյան թաղամաս 13 շենք, 20 բն"
+  },
+  "ardshinbank:lori-38d820d353b0": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 12300000,
+   "title": "ք. Սպիտակ, Պանրագործների 226 բնակելի տուն"
+  },
+  "ardshinbank:lori-3f8feb0e9c56": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 20000000,
+   "title": "ք. Սպիտակ Շահումյան փողոց 7/2 բնակելի տուն"
+  },
+  "ardshinbank:lori-3ff5d5a175a1": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 15500000,
+   "title": "ք. Ստեփանավան 4-րդ միկրոշրջան 13-րդ փողոց26 բնակելի տուն"
+  },
+  "ardshinbank:lori-4d9825a82531": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3325000,
+   "title": "ք. Վարդենիս, Կոմիտասի փողոց 14 բն. տուն Ծ"
+  },
+  "ardshinbank:lori-50f5dc019a2e": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 8200000,
+   "title": "Ստեփանավան, ք. Ստեփանավան, Վիրահայոց մայրուղի 82 շենք, 4 բնակարան"
+  },
+  "ardshinbank:lori-586a4e22ada3": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2800000,
+   "title": "համայնք Սարչապետ գյուղ Պրիվոլնոյե հողամաս, 0.704 հա"
+  },
+  "ardshinbank:lori-58c37d8b74a6": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 10000000,
+   "title": "Սպիտակ ք. Փյունիկ թաղամաս 16 շենք, 16 բն"
+  },
+  "ardshinbank:lori-5d4395cc0c4e": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 4500000,
+   "title": "Լոռու մարզ, Կուրթան համայնք տնամերձ հողամաս"
+  },
+  "ardshinbank:lori-639539c7f1f2": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 15700000,
+   "title": "ք. Սպիտակ Պանրագործների փողոց 230 բնակելի տուն"
+  },
+  "ardshinbank:lori-663085926871": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 20900000,
+   "title": "ք. Ստեփանավան, քաղաք Ստեփանավան, Ե. Չարենցի փողոց 151 բնակելի տուն"
+  },
+  "ardshinbank:lori-710210bf20f0": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 7000000,
+   "title": "ք. Ալավերդի Զ. Անդրանիկի փողոց 91 բնակելի տուն"
+  },
+  "ardshinbank:lori-776c57ba29f9": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 4000000,
+   "title": "ք.Տաշիր, Իսահակյան 11 թաղ. թիվ 5/1 տուն"
+  },
+  "ardshinbank:lori-7f09a997baa9": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1500000,
+   "title": "գ. Կաթնառատ հասցեում գտնվող 258 քմ մակերեսով թիվ 61-62 հասցեում գտնվող խանութ"
+  },
+  "ardshinbank:lori-7fca77cd534e": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2400000,
+   "title": "համայնք Սարչապետ գյուղ Պրիվոլնոյե հողամաս, 0.5853 հա"
+  },
+  "ardshinbank:lori-866ca1445c47": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2880000,
+   "title": "համայնք Ջաղացաձոր 1-ին փող. 63 բն. տուն Ծ"
+  },
+  "ardshinbank:lori-908c83c36f5d": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 9600000,
+   "title": "համայնք Սպիտակ ք. Ոփյան փողոց 116 բնակելի տուն"
+  },
+  "ardshinbank:lori-9913dc3c1c95": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 17000000,
+   "title": "Մարզ Լոռի, համայնք Վանաձոր Վանաձոր ք. Վարդանանց փողոց 122 շենք, 86 բնակարան"
+  },
+  "ardshinbank:lori-a4881d6bd4ec": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 13400000,
+   "title": "համայնք Սպիտակ ք. Ս.Ավետիսյան փ 4-րդ նրբ 79 բնակելի տուն"
+  },
+  "ardshinbank:lori-a7b08741a825": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 30000000,
+   "title": "ք. Վանաձոր, Մոսկովյան փողոց թիվ 29 պահեստ"
+  },
+  "ardshinbank:lori-aa1a472abe62": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 8800000,
+   "title": "Վանաձոր ք. Չուխաջյան փողոց 12 շենք, 1 բն"
+  },
+  "ardshinbank:lori-ac1b1fa4bbc0": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3500000,
+   "title": "համայնք Սարչապետ գյուղ Պրիվոլնոյե հողամաս, 0.8793 հա"
+  },
+  "ardshinbank:lori-accd9c7caef1": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 21400000,
+   "title": "ք. Ստեփանավան, Հարությունյան փողոց 7 բնակելի տուն"
+  },
+  "ardshinbank:lori-b64d96990123": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 11200000,
+   "title": "ք. Սպիտակ, քաղաք Սպիտակ, Ք. Քըրքորյան փողոց 244 բնակելի տուն"
+  },
+  "ardshinbank:lori-bde07301bae5": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 65400000,
+   "title": "ք․ Վանաձոր, Վարդանանց փողոց 2-րդ փակուղի 13 բնակելի տուն"
+  },
+  "ardshinbank:lori-d5f65ff8742d": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 11000000,
+   "title": "Վանաձոր ք. Ռուսթավի փողոց 8 շենք, 34 բն"
+  },
+  "ardshinbank:lori-d6465474d37d": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 8500000,
+   "title": "ք. Վանաձոր Ծատուրյան փողոց 25 բնակելի տուն"
+  },
+  "ardshinbank:lori-dd707ca8fd4e": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 9000000,
+   "title": "Ալավերդի ք. Էվոյան փողոց 5 շենք, 25 բնակարան"
+  },
+  "ardshinbank:lori-de7bd7a33b3b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 12000000,
+   "title": "ք. Ստեփանավան Միքայելյան փողոց 25 բնակելի տուն"
+  },
+  "ardshinbank:lori-f18c4fc48ed2": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 7125000,
+   "title": "ք. Վարդենիս, Բաղրամյան փող. 2-րդ նրբ., թիվ 1 տուն Ծ"
+  },
+  "ardshinbank:lori-fc2e516ffa5f": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 4400000,
+   "title": "համայնք Սարչապետ գյուղ Պրիվոլնոյե հողամաս, 1.098 հա"
+  },
+  "ardshinbank:shirak-11f47a100e4d": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 15000000,
+   "title": "ք. Արթիկ, Խ. Աբովյան փողոց 14/1 բնակելի տուն"
+  },
+  "ardshinbank:shirak-2c9f39c8e91e": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 31000000,
+   "title": "ք.Արթիկ, Գր. Նարեկացի փող., 1-ին նրբ. թիվ 7 բնակելի տուն"
+  },
+  "ardshinbank:shirak-44e703311a68": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 17600000,
+   "title": "ք. Գյումրի Հ. Սարգսյան փողոց 2-րդ անցում թիվ 25 բնակելի տուն"
+  },
+  "ardshinbank:shirak-4d9825a82531": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3325000,
+   "title": "ք. Վարդենիս, Կոմիտասի փողոց 14 բն. տուն Ծ"
+  },
+  "ardshinbank:shirak-4f22fff242ed": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 16400000,
+   "title": "ք. Գյումրի Ղուկասյան փողոց թիվ 18 բնակելի տուն"
+  },
+  "ardshinbank:shirak-708c95f78af8": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 23300000,
+   "title": "Մարզ Շիրակ, համայնք Արթիկ Արթիկ ք. Տուֆագործների փողոց 3-րդ նրբանցք 12 բնակելի տուն"
+  },
+  "ardshinbank:shirak-7fb2e8696e19": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 10500000,
+   "title": "համայնք Գյումրի ք. Վարդ-Բաղի 1-ին մշ 1-ին թաղամաս 5 շենք, 26 բնակարան"
+  },
+  "ardshinbank:shirak-8483921b74df": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 9300000,
+   "title": "ք. Արթիկ Անկախության փողոց 21ա շենք, բն. 10"
+  },
+  "ardshinbank:shirak-866ca1445c47": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2880000,
+   "title": "համայնք Ջաղացաձոր 1-ին փող. 63 բն. տուն Ծ"
+  },
+  "ardshinbank:shirak-b1c1f6335388": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 6500000,
+   "title": "համայնք Գյումրի ք. Ղանդիլյան փողոց 3-րդ նրբանցք 9/4 օժանդակ շինություն"
+  },
+  "ardshinbank:shirak-c68c6ead8d5f": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 19000000,
+   "title": "համայնք Գյումրի, քաղաք Գյումրի, Ե. Չարենցի փողոց 7ա շենք, 21 բնակարան"
+  },
+  "ardshinbank:shirak-cb4112d254ae": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 20200000,
+   "title": "ք. Արթիկ, Բաբաջանյան փողոց, թիվ 20/1 բնակելի տուն"
+  },
+  "ardshinbank:shirak-d674f78c7b75": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 10600000,
+   "title": "Մարզ Շիրակ, համայնք Գյումրի ք. Վարդ-Բաղ 2-րդ թաղամաս 5 շենք, 18 բնակարան"
+  },
+  "ardshinbank:shirak-dee2ced64f15": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 7300000,
+   "title": "Մարզ Շիրակ, համայնք Արթիկ Արթիկ ք. Լմբատ-2 թաղամաս 28 շենք, 10 բնակարան"
+  },
+  "ardshinbank:shirak-e7a36f5fad59": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 7000000,
+   "title": "Մարզ Շիրակ, համայնք Արթիկ Արթիկ ք. Աբովյան փողոց 5 շենք, 44 բնակարան"
+  },
+  "ardshinbank:shirak-f0a82e718911": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 16900000,
+   "title": "Մարզ Շիրակ, համայնք Արթիկ ք. Շահումյան փողոց 25/2 բնակելի տուն"
+  },
+  "ardshinbank:shirak-f18c4fc48ed2": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 7125000,
+   "title": "ք. Վարդենիս, Բաղրամյան փող. 2-րդ նրբ., թիվ 1 տուն Ծ"
+  },
+  "ardshinbank:shirak-f61698f60aa3": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 15500000,
+   "title": "համայնք Ախուրյան, գյուղ Ղարիբջանյան, 10-րդ փողոց 2-րդ նրբանցք 2 բնակելի տուն"
+  },
+  "ardshinbank:syunik-05f63b068d3f": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 4200000,
+   "title": "Արավուս համայնք, 8-րդ փողոց 27 տուն"
+  },
+  "ardshinbank:syunik-28ed87811237": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 10500000,
+   "title": "համայնք Սիսիան Սիսիան ք. Որոտանի փողոց 3 շենք, 16 բնակարան"
+  },
+  "ardshinbank:syunik-4d9825a82531": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3325000,
+   "title": "ք. Վարդենիս, Կոմիտասի փողոց 14 բն. տուն Ծ"
+  },
+  "ardshinbank:syunik-595502add64d": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 13600000,
+   "title": "համայնք Կապան Կապան ք. Հալիձոր թաղամաս 18 շենք, 8 բնակարան"
+  },
+  "ardshinbank:syunik-6c4fd2507744": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 5000000,
+   "title": "համայնք Սիսիան Սիսիան ք. Որոտանի փողոց 6 շենք, 13 բնակարան"
+  },
+  "ardshinbank:syunik-780c0c467892": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 5800000,
+   "title": "գ. Եղվարդ, բն. տուն"
+  },
+  "ardshinbank:syunik-866ca1445c47": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2880000,
+   "title": "համայնք Ջաղացաձոր 1-ին փող. 63 բն. տուն Ծ"
+  },
+  "ardshinbank:syunik-8d41cd688054": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 10000000,
+   "title": "Սիսիան ք. Շիրվանզադե փ. 10 շենք 13 բնակարան"
+  },
+  "ardshinbank:syunik-b7cb03295075": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 6000000,
+   "title": "համայնք Սիսիան,Իսրայել Օրի 9 շենք, 7/1 բնակարան"
+  },
+  "ardshinbank:syunik-c4d1ab5316ae": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 12000000,
+   "title": "Գորիս 6-րդ թաղամաս 13 շենք 3 բնակարան"
+  },
+  "ardshinbank:syunik-d4f7c162e9ec": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 100000000,
+   "title": "համայնք Գորիս ք, Սյունիքի փողոց 39 բն. տուն"
+  },
+  "ardshinbank:syunik-f18c4fc48ed2": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 7125000,
+   "title": "ք. Վարդենիս, Բաղրամյան փող. 2-րդ նրբ., թիվ 1 տուն Ծ"
+  },
+  "ardshinbank:tavush-2e0743d46e04": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 12700000,
+   "title": "համայնք Դիլիջան, Կամոյի 30 բնակելի տուն"
+  },
+  "ardshinbank:tavush-4d9825a82531": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3325000,
+   "title": "ք. Վարդենիս, Կոմիտասի փողոց 14 բն. տուն Ծ"
+  },
+  "ardshinbank:tavush-866ca1445c47": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2880000,
+   "title": "համայնք Ջաղացաձոր 1-ին փող. 63 բն. տուն Ծ"
+  },
+  "ardshinbank:tavush-930717e02c61": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 21500000,
+   "title": "Իջևան, Թավրիզյան փողոց, թիվ 1 բնակելի տուն"
+  },
+  "ardshinbank:tavush-a2de09d98fd2": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 4900000,
+   "title": "համայնք Այրում Բագրատաշեն 0.786 հա"
+  },
+  "ardshinbank:tavush-f18c4fc48ed2": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 7125000,
+   "title": "ք. Վարդենիս, Բաղրամյան փող. 2-րդ նրբ., թիվ 1 տուն Ծ"
+  },
+  "ardshinbank:vayots-dzor-1d41e6f55521": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 12000000,
+   "title": "1."
+  },
+  "ardshinbank:vayots-dzor-25419da0c8da": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 12000000,
+   "title": "8."
+  },
+  "ardshinbank:vayots-dzor-4d9825a82531": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3325000,
+   "title": "ք. Վարդենիս, Կոմիտասի փողոց 14 բն. տուն Ծ"
+  },
+  "ardshinbank:vayots-dzor-866ca1445c47": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2880000,
+   "title": "համայնք Ջաղացաձոր 1-ին փող. 63 բն. տուն Ծ"
+  },
+  "ardshinbank:vayots-dzor-9d22330e7f9c": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 217300000,
+   "title": "համայնք Ջերմուկ Ջերմուկ ք. Գարնանային փողոց 7 արտադրամաս"
+  },
+  "ardshinbank:vayots-dzor-e17006e50e7d": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 60000000,
+   "title": "համայնք Ջերմուկ Ջերմուկ ք. Ձախափնյակ թաղամասի 2-րդ փողոց 7"
+  },
+  "ardshinbank:vayots-dzor-f18c4fc48ed2": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 7125000,
+   "title": "ք. Վարդենիս, Բաղրամյան փող. 2-րդ նրբ., թիվ 1 տուն Ծ"
+  },
+  "ardshinbank:vayots-dzor-f63d583c586a": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 19700000,
+   "title": "Համայնք Ջերմուկ, ք.Ձախափնյակ թաղամաս 40/33"
+  },
+  "ardshinbank:yerevan-02ea0641433b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 35500000,
+   "title": "Քանաքեռ-Զեյթուն, Ռուբինյանց փողոց 8 շենք, 37"
+  },
+  "ardshinbank:yerevan-07c78cc49562": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 10000000,
+   "title": "Մալաթիա-Սեբաստիա, Անդրանիկի փողոց 40/17"
+  },
+  "ardshinbank:yerevan-092048cafab9": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 230000000,
+   "title": "Կենտրոն Փ. Բուզանդի փողոց 107 շենք, 62 բնակարան"
+  },
+  "ardshinbank:yerevan-0927a60f4232": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 212800000,
+   "title": "Արաբկիր, Ռիգայի 126/4 շենք 57"
+  },
+  "ardshinbank:yerevan-0af1b5bc1713": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 29800000,
+   "title": "Նոր Նորք, 7-րդ միկրոշրջան 53 շենք, 12"
+  },
+  "ardshinbank:yerevan-0f5d367598c0": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 73400000,
+   "title": "Ռիգայի 126/4 շենք, տարածք 55"
+  },
+  "ardshinbank:yerevan-1070a43824fd": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 48000000,
+   "title": "Արաբկիր Փափազյան փողոց 22 շենք, թիվ 34"
+  },
+  "ardshinbank:yerevan-1083141d4bed": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 46000000,
+   "title": "Արաբկիր, Ազատության պողոտա 3/1 շենք, 37"
+  },
+  "ardshinbank:yerevan-11e925da4a53": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 5500000,
+   "title": "Արաբկիր, Ռիգայի 126/4 շենք, 5"
+  },
+  "ardshinbank:yerevan-12b96107f32a": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 5500000,
+   "title": "Արաբկիր, Ռիգայի 126/4 շենք, 6"
+  },
+  "ardshinbank:yerevan-13a9f378089d": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 29400000,
+   "title": "Շենգավիթ, Արին-Բերդի փողոց 2-րդ նրբանցք 108/9"
+  },
+  "ardshinbank:yerevan-17e07ae1ae23": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 96600000,
+   "title": "Ռիգայի 126/4 շ., տարածք 63"
+  },
+  "ardshinbank:yerevan-17e1a87ef416": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 72000000,
+   "title": "Կենտրոն, Սարյան փողոց 31 շենք, 58"
+  },
+  "ardshinbank:yerevan-1a88b13f5f7b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 14000000,
+   "title": "Շենգավիթ Ն. Շենգավիթ 11-րդ փողոց 2-րդ նրբանցք 36 բնակելի տուն"
+  },
+  "ardshinbank:yerevan-1bb2b38ea8c9": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 87200000,
+   "title": "Նոր Նորք, Ֆ. Նանսենի փողոց 1-ին նրբանցք 3 շենք, 6"
+  },
+  "ardshinbank:yerevan-1bcfc3d7195d": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 52000000,
+   "title": "Մալաթիա-Սեբաստիա, Գ. Միքայելյան փողոց 3 շենք, 16"
+  },
+  "ardshinbank:yerevan-1bf237c6c3f4": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 81000000,
+   "title": "Շենգավիթ, Արշակունյաց պողոտա 45 շենք, 8"
+  },
+  "ardshinbank:yerevan-1c6d1a861b3f": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 60000000,
+   "title": "Շենգավիթ, Վ. Շենգավիթ 10-րդ փողոց 5/3"
+  },
+  "ardshinbank:yerevan-27fd68a6959a": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 33500000,
+   "title": "Էրեբունի փողոց, 16 շենք, 19 բն."
+  },
+  "ardshinbank:yerevan-2b0a5d88a59b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 58200000,
+   "title": "Կենտրոն համայնք, Անտառային փողոց 35/1"
+  },
+  "ardshinbank:yerevan-31ba45448e1e": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 93700000,
+   "title": "Արաբկիր 49 փող. թիվ 25 և թիվ 25/2 բնակելի տուն (թիվ 25 և 25/2 գույքերը գնահատված են միասին)"
+  },
+  "ardshinbank:yerevan-37d8a75628da": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 17400000,
+   "title": "Նոր Նորք, Ջուղայի փողոց 7 շենք, 57 բնակարան"
+  },
+  "ardshinbank:yerevan-38a2af77d496": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 217500000,
+   "title": "Երևան, Արաբկիր Ա. Խաչատրյան փողոց 119"
+  },
+  "ardshinbank:yerevan-390567168117": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 38300000,
+   "title": "Ռիգայի 126/4 շ., 60 տարածք"
+  },
+  "ardshinbank:yerevan-3f83b4b2129e": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 20000000,
+   "title": "Դավիթաշեն 1-ին թաղ. թիվ 53/3 հող"
+  },
+  "ardshinbank:yerevan-44b8ebe1c063": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 58600000,
+   "title": "Աջափնյակ, Ա. Միկոյան փողոց 2/2 շենք, 182"
+  },
+  "ardshinbank:yerevan-4a7c54b2732c": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 15000000,
+   "title": "Տիգրան Մեծի պողոտա, 44 շենք, բն. 8/1"
+  },
+  "ardshinbank:yerevan-4ae5120940be": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 4100000,
+   "title": "Ռիգայի 126/4 շ., թիվ 6 ավտոկայանատեղի"
+  },
+  "ardshinbank:yerevan-4c05b94803a7": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 19500000,
+   "title": "Կենտրոն, Նորագյուղ թաղամաս, 221/3"
+  },
+  "ardshinbank:yerevan-4c2b422b821e": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 63000000,
+   "title": "Մալաթիա-Սեբաստիա, Հ. Սվաճյան փողոց 12/4"
+  },
+  "ardshinbank:yerevan-5a795f9567d7": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 29150000,
+   "title": "Էրեբունի փ, 22 շենք, թիվ 25 բն."
+  },
+  "ardshinbank:yerevan-5d6ee77fc871": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 60000000,
+   "title": "Կենտրոն, Սարյան փողոց 31 շենք, բն 58"
+  },
+  "ardshinbank:yerevan-5d83bcf31750": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1800000,
+   "title": "Էրեբունի, Սարի թաղի 7-րդ փողոց 67 շենք, 34"
+  },
+  "ardshinbank:yerevan-5ea1e4ce3a2a": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 60000000,
+   "title": "Մալաթիա-Սեբաստիա Հ. Սվաճյան փողոց 12/4 առևտրի սրահ"
+  },
+  "ardshinbank:yerevan-6202c27a8b3c": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 10000000,
+   "title": "Դավիթաշեն 1-ին թաղ. թիվ 53/2 հող"
+  },
+  "ardshinbank:yerevan-627736c9e9a0": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1000000,
+   "title": "Էրեբունի համայնք, 2 այգետարածք, 124 թաղամաս, թիվ 9 հողատարածք"
+  },
+  "ardshinbank:yerevan-645ae7a99f14": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 63500000,
+   "title": "Աջափնյակ, Ք. Քըրքորյան փողոց 4/3"
+  },
+  "ardshinbank:yerevan-657f1909302d": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1700000,
+   "title": "Էրեբունի Էրեբունու 2 այգեգործական տարածք 124 թաղամաս 9"
+  },
+  "ardshinbank:yerevan-688cc48a5d22": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 110000000,
+   "title": "Քանաքեռ-Զեյթուն Կ. ՈՒլնեցու փողոց 32/8"
+  },
+  "ardshinbank:yerevan-691ad4cbb85d": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 33700000,
+   "title": "Շենգավիթ, Արշակունյաց պողոտա 45 շենք, 1"
+  },
+  "ardshinbank:yerevan-6e341369702f": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 88000000,
+   "title": "Շենգավիթ Մ. Ֆրունզեի փողոց 78/1 բնակելի տուն"
+  },
+  "ardshinbank:yerevan-6e78d7a7685a": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 50000000,
+   "title": "Էրեբունի, Սարի թաղի 7-րդ փողոց 67 շենք, 31"
+  },
+  "ardshinbank:yerevan-71ff6ce6fdc9": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 12300000,
+   "title": "Մալաթիա-Սեբաստիա, Զորավար Անդրանիկի փողոց 40/17"
+  },
+  "ardshinbank:yerevan-7567246941dc": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 15900000,
+   "title": "Աջափնյակ, Շինարարների 16 շ, թիվ 3/1"
+  },
+  "ardshinbank:yerevan-77c2da17fe36": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 124900000,
+   "title": "Արաբկիր Ռիգայի, 126/4 շենք 55"
+  },
+  "ardshinbank:yerevan-7e22d60c8496": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 164000000,
+   "title": "Արաբկիր, 49 փող. թիվ 25 և թիվ 25/2"
+  },
+  "ardshinbank:yerevan-7e4a6b940d7b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 91500000,
+   "title": "Երևան, Դավթաշեն, 4-րդ թաղամաս, 33/1 շենք, թիվ 35 բնակարան"
+  },
+  "ardshinbank:yerevan-80b2b9d3e141": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 15000000,
+   "title": "Կենտրոն, Նորագյուղ թաղամաս 221/3 բն. տուն"
+  },
+  "ardshinbank:yerevan-80b3315d5a1a": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 111900000,
+   "title": "Ռիգայի 126/4 շ., տարածք 62"
+  },
+  "ardshinbank:yerevan-81082d4f1edc": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 50000000,
+   "title": "Մալաթիա-Սեբաստիա, Զորավար Անդրանիկի փողոց 10/2 շենք, 32"
+  },
+  "ardshinbank:yerevan-835dc18a3d7e": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 30000000,
+   "title": "Քանաքեռ-Զեյթուն Ռուբինյանց փողոց 8 շենք, 37 բնակարան"
+  },
+  "ardshinbank:yerevan-83df03d3f7e2": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 23000000,
+   "title": "Նոր-Նորք Մոլդովական փողոց 48/1 շենք, 29 բնակարան"
+  },
+  "ardshinbank:yerevan-88399ba21a2c": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 27000000,
+   "title": "Շենգավիթ Արին-Բերդի փողոց 2-րդ նրբանցք 108/9 բնակելի տուն"
+  },
+  "ardshinbank:yerevan-8c8b0b250033": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 52000000,
+   "title": "Փափազյան փող 22 շենք, թիվ 34 բն"
+  },
+  "ardshinbank:yerevan-8d7e38c47c8b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 17800000,
+   "title": "Աջափնյակ, Շինարարների փողոց 16 շենք, 3/1"
+  },
+  "ardshinbank:yerevan-8e20a1c84a07": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 130800000,
+   "title": "Շենգավիթ, Արշակունյաց պողոտա 45 շենք, 5"
+  },
+  "ardshinbank:yerevan-9329d5a65851": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2400000,
+   "title": "Էրեբունի, Սարի թաղի 7-րդ փողոց 67 շենք, 6"
+  },
+  "ardshinbank:yerevan-95488195dea3": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 39500000,
+   "title": "Կենտրոն, Տիգրան Մեծի պողոտա, 36դ շենք, թիվ 58"
+  },
+  "ardshinbank:yerevan-9a57e184567a": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 85000000,
+   "title": "Քանաքեռ-Զեյթուն, Քանաքեռ 17 փողոց 10/2 բն."
+  },
+  "ardshinbank:yerevan-9d5e38938109": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 44500000,
+   "title": "Նոր Նորք, Շոպրոնի փողոց 2-րդ նրբանցք 6 շենք, 32"
+  },
+  "ardshinbank:yerevan-9d66405265b6": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3800000,
+   "title": "Ռիգայի 126/4 շ., թիվ 5 ավտոկայանատեղի"
+  },
+  "ardshinbank:yerevan-a2b97e1139f9": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 145900000,
+   "title": "Արաբկիր Ռիգայի, 126/4 շենք 63"
+  },
+  "ardshinbank:yerevan-a2fc9820aba4": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 108700000,
+   "title": "Ռիգայի 126/4 շ., 56 տարածք"
+  },
+  "ardshinbank:yerevan-a7bd1539df06": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 21000000,
+   "title": "Արշակունյաց պ. 45 շ. թիվ 1"
+  },
+  "ardshinbank:yerevan-a827f38d67b7": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 245000000,
+   "title": "Աջափնյակ, Գ-1 թաղամաս 9/8"
+  },
+  "ardshinbank:yerevan-af435eac446e": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 4500000,
+   "title": "Ավան, Ծարավ Աղբյուրի փողոց 119/7 շենք 11 ավտոկայանատեղի"
+  },
+  "ardshinbank:yerevan-b0b870b74f7b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 10000000,
+   "title": "Դավթաշեն Դավթաշեն 1-ին թաղամաս 53/2"
+  },
+  "ardshinbank:yerevan-b784c7e93faa": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 72500000,
+   "title": "Աջափնյակ, Ս. Լուկաշինի 2-րդ փողոց 10/3"
+  },
+  "ardshinbank:yerevan-bca77f248933": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 20200000,
+   "title": "Նոր Արեշ 19 փողոց, 22 բնակելի տուն"
+  },
+  "ardshinbank:yerevan-be86e30ae943": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 39500000,
+   "title": "Արաբկիր Ազատության պողոտա 3/1 շենք, 37 բնակարան"
+  },
+  "ardshinbank:yerevan-c2e2fa9cf643": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 26000000,
+   "title": "Նոր Նորք, Մոլդովական փողոց 48/1 շենք, 29"
+  },
+  "ardshinbank:yerevan-c4321c3bb17e": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 20000000,
+   "title": "Դավթաշեն Դավթաշեն 1-ին թաղամաս 53/3"
+  },
+  "ardshinbank:yerevan-c445a8b63ae5": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 5500000,
+   "title": "Ավան, Ծարավ աղբյուրի փողոց 119/7 շենք, 11"
+  },
+  "ardshinbank:yerevan-c4549e70d8b9": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 135800000,
+   "title": "Արաբկիր Արամ Խաչատրյան փողոց, 119 բնակելի տուն"
+  },
+  "ardshinbank:yerevan-ca7bf71ceb69": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 661000000,
+   "title": "Կենտրոն Տերյան փողոց 8 շենք, 3 տարածք"
+  },
+  "ardshinbank:yerevan-d08e069966df": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 59000000,
+   "title": "Աջափնյակ, Գ. Բաշինջաղյան 1-ին փողոց 8 շենք, 26"
+  },
+  "ardshinbank:yerevan-d8fff0893fd9": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 65000000,
+   "title": "Էրեբունի համայնք, Ազատամարտիկների պողոտա, 156/1 տուն"
+  },
+  "ardshinbank:yerevan-db2e6581cce5": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 9000000,
+   "title": "Մալաթիա-Սեբաստիա, Շերամի 113//8"
+  },
+  "ardshinbank:yerevan-e574d7f0db6a": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 65000000,
+   "title": "Արշակունյաց պ. 45 շ. թիվ 5"
+  },
+  "ardshinbank:yerevan-e57b400340ed": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 233000000,
+   "title": "Արաբկիր, Ռիգայի փողոց 126/4 շենք, թիվ 57 հասարակական շինություն"
+  },
+  "ardshinbank:yerevan-e5965b2e2cbc": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 9000000,
+   "title": "Շենգավիթ, Նոր Խարբերդի 26 փողոց 14"
+  },
+  "ardshinbank:yerevan-e5c2d05e88b7": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 45000000,
+   "title": "Արաբկիր, Կոմիտասի փողոց 42 շենք, 67"
+  },
+  "ardshinbank:yerevan-ec4495e40609": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 50400000,
+   "title": "Շենգավիթ, Վ.Շենգավիթ 10 փողոց, 5/3 բն տուն"
+  },
+  "ardshinbank:yerevan-f0c7c6e3f8f8": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2400000000,
+   "title": "Նուբարաշեն, Մասիսի խճուղի 105/15"
+  },
+  "ardshinbank:yerevan-f10067051078": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 8500000,
+   "title": "Շիրակի փ. 4 շ, բն. 13/1"
+  },
+  "ardshinbank:yerevan-f80c0b73c709": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 57000000,
+   "title": "Արշակունյաց պ. 45 շ. թիվ 8"
+  },
+  "ardshinbank:yerevan-fab9a4ba3ffd": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 120000000,
+   "title": "Էրեբունի, Սարի թաղի 7-րդ փողոց 67 շենք, 32"
+  },
+  "ardshinbank:yerevan-fea7b3f263a7": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 75900000,
+   "title": "Դավթաշեն, 4-րդ թաղամաս, 33/1 շենք, 35"
+  },
+  "borsa:gold-'ԱԳԿ-2026-10-22": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 4409594,
+   "title": "Аукцион золотых украшений, 26 предм."
+  },
+  "borsa:gold-ԱԳԿ-2026-10-22": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 16865661,
+   "title": "Аукцион золотых украшений, 105 предм."
+  },
+  "borsa:gold-ՎՏԲ-2026-10-22": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 17710060,
+   "title": "Аукцион золотых украшений, 22 предм."
+  },
+  "borsa:realty-ԱԲ 19/12-87ba6b354f": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 350000,
+   "title": "Հողամաս, մակերեսը`0.168 հա մակերեսով հողամասի ½ բաժնեմաս:"
+  },
+  "borsa:realty-ԱԲ 19/9-f6fcd26aac": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 49000000,
+   "title": "Գրասենյակ, մակերեսը`285.3 ք.մ., 46.1 ք.մ. մակերեսով աստիճան (ընդհանուր բաժնային սեփականություն, բաժնեմասը՝1/3), 0.03504 "
+  },
+  "borsa:realty-ԱԲ- Բ 20/15-228f39e49e": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 25000000,
+   "title": "Հողամաս, մակերեսը`2.6 հա (նպատակային նշանակությունը՝ գյուղատնտեսական):"
+  },
+  "borsa:realty-ԱԲ- Բ 20/15-371efc5af6": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 30000000,
+   "title": "Հողամաս, մակերեսը`1.1677 հա (նպատակային նշանակությունը՝ գյուղատնտեսական):"
+  },
+  "borsa:realty-ԱԲ- Բ 20/15-904a616e2a": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1000000,
+   "title": "Ավազի հանք իր 12 միավոր հողակտորներով՝ վաճառքը որպես մեկ համալիր."
+  },
+  "borsa:realty-ԱԲ- Բ 21/2-28b6bf0e72": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 12000000,
+   "title": "Պարիսպ, մակերեսը՝ 4.71 ք.մ., /7.06 խ.մ./ և 0.01544 հա մակերեսով հողամաս:"
+  },
+  "borsa:realty-ԱԲ- Բ 21/6-b8b79dd1bd": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 31000000,
+   "title": "Բնակելի տուն, մակերեսը՝ 471.2 ք.մ. և 0.06126 հա մակերեսով ընդհանուր համատեղ սեփականությամբ հողամաս:"
+  },
+  "borsa:realty-ԱԲ- Բ 22/13-0861dce035": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 303000000,
+   "title": "Օժանդակ շինություն, մակերեսը՝ 120 ք.մ., 47,8 ք․մ․ անցագրային, 72,9 ք․մ․ պահեստ, 321 ք․մ․ օժանդակ շինություն, 1060,5 ք․մ․"
+  },
+  "borsa:realty-ԱԲ- Բ 22/13-1bb1150785": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 90000000,
+   "title": "Արտադրամաս, մակերեսը՝ 40,7 ք.մ., 6,76 ք․մ․ շինություն, 5,3 ք․մ․ շինություն, 12,92 ք․մ․ շինություն, 10,64 ք․մ․ շինություն"
+  },
+  "borsa:realty-ԱԲ- Բ 22/13-286c75e992": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 393000000,
+   "title": "ԱԲ- Բ 22/13) 1.1 և 1.2 լոտերի վաճառքը՝ որպես մեկ միասնական համալիր."
+  },
+  "borsa:realty-ԱԲ- Բ 23/6-9abb49c7e2": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 21800000,
+   "title": "Տարածք, մակերեսը՝ 31,6 ք.մ.։"
+  },
+  "borsa:realty-ԱԲ- Բ 24/09-cf80f08da0": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3130000,
+   "title": "Հողամաս, մակերեսը՝ 0,11406 հա:"
+  },
+  "borsa:realty-ԱԲ- Բ 24/12-2cc2ddb64b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 18700000,
+   "title": "Բնակելի տուն, մակերեսը՝ 488,19 ք․մ․, 36,4 ք․մ․ ավտոտնակ և 0,101 հա հողամաս:"
+  },
+  "borsa:realty-ԱԲ- Բ 24/13-f2372edf51": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 125000000,
+   "title": "Բնակելի տուն, մակերեսը՝ 405 ք․մ․, 69,5 ք․մ․ ավտոտնակ, 24,5 ք․մ․ մառան, 63,1 ք․մ․ թռչնանոց, 45,9 ք․մ․ ծածկ, 19,4 ք․մ․ /38"
+  },
+  "borsa:realty-ԱԲ- Բ 25/02-7f7d86ec5c": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 75500000,
+   "title": "Բնակարանի նկատմամբ կառուցապատողի իրավունք , մակերեսը՝ 81,2 ք․մ․(շինության ավարտվածության աստիճանը 80% և ավելի):"
+  },
+  "borsa:realty-ԱԲ- Բ 25/05-04f5fcfda9": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 7000000,
+   "title": "Բնակելի տուն, մակերեսը՝ 41,96 ք․մ. և 0,1 հա հողամաս (ընդհանուր բաժնային սեփականություն՝ բաժնեմասը կազմում է 4196/222720)"
+  },
+  "borsa:realty-ԱԲ- Բ 25/05-2bf66f280a": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 31000000,
+   "title": "Վարչական շենք, մակերեսը՝ 242,75 ք․մ. և 0,1 հա հողամաս (ընդհանուր բաժնային սեփականություն՝ բաժնեմասը կազմում է 24275/2227"
+  },
+  "borsa:realty-ԱԲ- Բ 26/03-17197ab160": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 43000000,
+   "title": "Բնակարան, մակերեսը՝ 155,83 ք․մ. և ընդհանուր բաժնային սեփականություն հանդիսացող 0,08925 հա հողամասի 156/4126-րդ մաս։"
+  },
+  "borsa:realty-ԱԲ- Բ 26/03-720670af18": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 38600000,
+   "title": "Բնակարան, մակերեսը՝ 140,12 ք․մ. և ընդհանուր բաժնային սեփականություն հանդիսացող 0,08925 հա հողամասի 140/4126-րդ մաս։"
+  },
+  "borsa:realty-ԱԲ- Բ 26/03-74bb3b6f91": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 21400000,
+   "title": "Սպասարկման սրահ, մակերեսը՝ 69,99 ք․մ. (առկա է 30,92 ք․մ․ մակերեսով ընդհանուր օգտագործման աստիճանահարթակ) և ընդհանուր բաժ"
+  },
+  "borsa:realty-ԱԲ- Բ 26/03-7d38fb2956": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 11000000,
+   "title": "Սպասարկման սրահ, մակերեսը՝ 38,49 ք․մ.,(առկա է 30,92 ք․մ․ մակերեսով ընդհանուր օգտագործման աստիճանահարթակ) և ընդհանուր բաժ"
+  },
+  "borsa:realty-ԱԲ- Բ 26/03-8b04707589": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 46500000,
+   "title": "Սպասարկման սրահ, մակերեսը՝ 135,11 ք.մ. և ընդհանուր բաժնային սեփականություն հանդիսացող 0,08925 հա հողամասի 1356/4126-րդ մ"
+  },
+  "borsa:realty-ԱԲ- Բ 26/03-90b43ff762": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 146800000,
+   "title": "ԱԲ- Բ 26/03) 3.1 և 3.2 լոտերի վաճառքը՝ որպես մեկ միասնական համալիր"
+  },
+  "borsa:realty-ԱԲ- Բ 26/03-e9b8bcd7f6": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 100300000,
+   "title": "Սպասարկման սրահ, մակերեսը՝ 364,32 ք.մ.(սպ․ սրահի 364,32 ք․մ․ մակերեսից 72,92 ք․մ․ մակերեսով տարածքի գործառնական նշանակու"
+  },
+  "borsa:realty-ԱԲ- Բ 26/04-9c97db04b0": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 18750000,
+   "title": "Առևտրի օբյեկտ, մակերեսը՝130,5 ք․մ.(առկա է ինքնակամ կառուցված շինություններ՝ 46,5 ք․մ․, 16,4 ք․մ․, 21,2 ք․մ․ մակերեսներով"
+  },
+  "borsa:realty-ԱԲ- Բ 26/08-5bbf88d099": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 10200000,
+   "title": "Բնակարան, մակերեսը՝76 ք․մ.։"
+  },
+  "borsa:realty-ԱԲ- Բ 26/08-7f632f1aa8": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 20700000,
+   "title": "Բնակելի տուն, մակերեսը՝ 382,54 ք․մ., 43,48 ք․մ․ անասնաշենք և 0,08 հա հողամաս։"
+  },
+  "borsa:realty-ԱԲ- Բ 26/08-b5f6269ffe": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 13400000,
+   "title": "Բնակելի տուն, մակերեսը՝ 94,5 ք․մ. և 0,05 հա հողամաս։"
+  },
+  "borsa:realty-ԱԲ- Բ 26/09-fc1c4ea93a": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 175300000,
+   "title": "Սրճարան, մակերեսը՝ 465,3 ք․մ. և 0,026 հա հողամաս։"
+  },
+  "borsa:realty-ԱԲ- Բ 26/10-5bbf88d099": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 15000000,
+   "title": "Բնակարան, մակերեսը՝76 ք․մ.։"
+  },
+  "borsa:realty-ԱՄԻՕ-23/30-b2417969c3": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 163000000,
+   "title": "Բնակելի տուն , մակերեսը՝ 511,25 ք.մ., 13,5 ք.մ. օժանդակ շինություն, 10,08 ք.մ. /30,24 խ․մ․/ պարիսպ, 69,56 ք․մ․ ինքնակամ "
+  },
+  "borsa:realty-ԱՄԻՕ-24/02-416a3549fc": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 45400000,
+   "title": "Բնակարան, մակերեսը՝ 68,7 ք․մ. և 5 ք․մ․ ինքնակամ շինություն:"
+  },
+  "borsa:realty-ԱՄԻՕ-24/02-a167fbd75b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 23700000,
+   "title": "Բնակարան, մակերեսը՝ 35,8 ք․մ.:"
+  },
+  "borsa:realty-ԱՄԻՕ-24/02-bd781f9629": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 69100000,
+   "title": "ԱՄԻՕ-24/02) 1,2 - վաճառքը՝ որպես մեկ միասնական համալիր"
+  },
+  "borsa:realty-ԱՄԻՕ-24/07-9f9927b36f": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 32490000,
+   "title": "Ռադիոէլեկտրոնսերվիս, մակերեսը՝ 181,4 ք․մ․ ներքին մակերեսով (229,6 ք․մ․ արտաքին մակերեսով) և 0,0480 հա հողամաս (համատեղ բ"
+  },
+  "borsa:realty-ԱՄԻՕ-24/08-3a6351e135": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 223200000,
+   "title": "Բնակելի տուն, մակերեսը՝ 1264,75 ք․մ․, 337,63 ք․մ․ բնակելի տուն, 251,24 ք․մ․ բնակելի տուն, 9,9 ք․մ․ լվացարան, 4 ք․մ․ զուգ"
+  },
+  "borsa:realty-ԱՄԻՕ-24/15-f54fb226de": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 280000000,
+   "title": "Ռեստորան, մակերեսը՝ 782,9 ք․մ․, շինություն՝ 32,5 ք․մ․, շինություն՝ 10 ք․մ․, հանդիսությունների սրահ՝ 514,26 ք․մ․, քոթեջ՝ "
+  },
+  "borsa:realty-ԱՄԻՕ-24/16-a948a99f6c": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 11100750,
+   "title": "ԱՄԻՕ-24/16) 2 և 3 լոտերի վաճառքը՝ որպես մեկ միասնական համալիր"
+  },
+  "borsa:realty-ԱՄԻՕ-24/17-4535154f61": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 290070000,
+   "title": "Պանսիոնատ, մակերեսը՝ 8557,36 ք.մ. և 0,64 հա հողամաս:"
+  },
+  "borsa:realty-ԱՄԻՕ-24/17-4afc63e139": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 309510000,
+   "title": "ԱՄԻՕ-24/17) 1, 2 - վաճառքը՝ որպես մեկ միասնական համալիր"
+  },
+  "borsa:realty-ԱՄԻՕ-24/17-59d7b84812": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 19440000,
+   "title": "Կիսակառույց պանսիոնատ, մակերեսը՝ 2622,46 ք.մ. և 0,21 հա հողամաս:"
+  },
+  "borsa:realty-ԱՄԻՕ-24/18-03b6e72338": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 12780000,
+   "title": "Արդյունաբերական օբյեկտ, մակերեսը՝ 106,38 ք․մ․, 89,25 ք․մ․ արդյունաբերական օբյեկտներ, 60,72 ք․մ․ հանք անցում, 56,62 ք․մ․ "
+  },
+  "borsa:realty-ԱՄԻՕ-24/18-2e51873c41": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 264888000,
+   "title": "Գլխավոր մասնաշենք, մակերեսը՝ 2092,49 ք․մ․, 193,54 ք․մ․ հանք անցում, 461,85 ք․մ․ հանքանյութի պահեստ, 12,41 ք․մ․ էլ-ենթակա"
+  },
+  "borsa:realty-ԱՄԻՕ-24/18-6c7a470fd3": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 292752000,
+   "title": "Շարժական գույք (300 անվանում)"
+  },
+  "borsa:realty-ԱՄԻՕ-24/18-e110d12b58": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 585000000,
+   "title": "ԱՄԻՕ-24/18) 1-4 - վաճառքը՝ որպես մեկ միասնական համալիր՝ գործարան-հոսքագծեր"
+  },
+  "borsa:realty-ԱՄԻՕ-24/18-f2b5e58ef0": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 14580000,
+   "title": "Հողամաս, մակերեսը՝ 1,96149 հա:"
+  },
+  "borsa:realty-ԱՄԻՕ-24/19-6be970c7b7": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 4500000,
+   "title": "Հողամաս, մակերեսը՝ 1,5018 հա:"
+  },
+  "borsa:realty-ԱՄԻՕ-24/23-d56a289a71": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 46650000,
+   "title": "Ավտոտեխսպասարկման կայան, մակերեսը՝ 264,2 ք․մ․ և 0,14847 հա հողամաս՝ վարձակալության իրավունքով (ժամկետը՝ մինչև 01․03․2025"
+  },
+  "borsa:realty-ԱՄԻՕ-25/06-64424ebf88": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 14440000,
+   "title": "Պահակատուն (քանդված), մակերեսը՝ 12,6 ք․մ․, 14 ք․մ․ ծածկ (քանդված), 4,2 ք․մ․ /9,2 խ․մ․, 8,4 գծամետր/ պարիսպ և 0,56 հա հող"
+  },
+  "borsa:realty-ԱՄԻՕ-25/06-6664df552d": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 37544000,
+   "title": "Գյուղ․ մթերքների վերամշակման արտադրամաս, մակերեսը՝ 240,8 ք․մ․, 907,2 ք․մ․ անասնաշենք, 18,1 ք․մ․ սիլոսի աշտարակ (քանդված)"
+  },
+  "borsa:realty-ԱՄԻՕ-25/06-bcecd51eb7": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 51984000,
+   "title": "ԱՄԻՕ-25/06) 1.1 և 1.2 լոտերի վաճառքը՝ որպես մեկ միասնական համալիր"
+  },
+  "borsa:realty-ԱՄԻՕ-25/08-4b87060a33": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 240000000,
+   "title": "Բնակելի տուն, մակերեսը՝ 1603,9ք․մ. և 0,078 հա հողամաս:"
+  },
+  "borsa:realty-ԱՄԻՕ-25/11-048b85827c": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 9750000,
+   "title": "Բնակելի տուն, մակերեսը՝ 257,26 ք․մ., 138,65 ք․մ․ անասնաշենք, 25,06 ք․մ․ /55,13 խ․մ․/ պարիսպ և 0,303 հա հողամաս:"
+  },
+  "borsa:realty-ԱՄԻՕ-25/13-74da9a1009": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1680000,
+   "title": "Հիմք, մակերեսը՝ 221,0 ք․մ. և 0,122 հա հողամաս:"
+  },
+  "borsa:realty-ԱՄԻՕ-25/16-0dc31aeaca": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 211849525,
+   "title": "ԱՄԻՕ-25/16) 1, 2 լոտերի վաճառքը՝ որպես մեկ միասնական համալիր"
+  },
+  "borsa:realty-ԱՄԻՕ-25/16-438454c806": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 133759525,
+   "title": "Առևտրի սրահ, մակերեսը՝ 216 ք․մ., 32,9 ք․մ․ ինքնակամ կառույց, 32,9 ք․մ․ ինքնակամ հողամաս և 0,02615 հա հողամաս (հողամասը ը"
+  },
+  "borsa:realty-ԱՄԻՕ-25/16-a364e27b11": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 46900000,
+   "title": "Տարածք, մակերեսը՝ 99.6 ք․մ.:"
+  },
+  "borsa:realty-ԱՄԻՕ-25/16-b13599ae4c": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 156210000,
+   "title": "Հասարակական տարածք, մակերեսը՝ 355.1 ք․մ. և 43,3 ք․մ․ ինքնակամ կառուցված շինություններ:"
+  },
+  "borsa:realty-ԱՄԻՕ-25/16-b7978f1ff3": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 78090000,
+   "title": "Պահեստ, մակերեսը՝ 204,9 ք․մ. և 0,02615 հա հողամաս (հողամասը ընդհանուր բաժնային սեփականություն, բաժնեմասը՝ 205/1676):"
+  },
+  "borsa:realty-ԱՄԻՕ-25/16-ba10a0e548": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 47900000,
+   "title": "Տարածք, մակերեսը՝ 103,4 ք․մ.:"
+  },
+  "borsa:realty-ԱՄԻՕ-25/17-e0c3e3df70": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 48000000,
+   "title": "Բնակարան, մակերեսը՝ 73,5 ք․մ․:"
+  },
+  "borsa:realty-ԱՄԻՕ-25/19-f729096893": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 9500000,
+   "title": "Բնակարան, մակերեսը՝72,2 ք․մ․:"
+  },
+  "borsa:realty-ԱՄԻՕ-25/20-eded3237bb": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 67000000,
+   "title": "Սպանդանոց, մակերեսը՝ 591,98 ք․մ․և 0,12 հա հողամաս:"
+  },
+  "borsa:realty-ԱՄԻՕ-25/21-3b5890bdf9": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 13200000,
+   "title": "Խանութ, մակերեսը՝ 86,3 ք․մ․ և 0,0107 հա հողամաս:"
+  },
+  "borsa:realty-ԱՄԻՕ-25/21-78941e0426": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 4500000,
+   "title": "Բնակելի տուն, մակերեսը՝ 105,5 ք․մ․, 24,5 ք․մ․ քանդված, 12 ք․մ․ մառան և 0,227 հա հողամաս:"
+  },
+  "borsa:realty-ԱՄԻՕ-26/02-2e5830dbad": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 157500000,
+   "title": "Բնակելի տուն, մակերեսը՝ 474,9 ք․մ․, 28 ք․մ․ օժանդակ շինություն, 26,8 ք․մ․ լողավազան, 47,5 ք․մ․ բնակելի տուն, 43,8 ք․մ․ /"
+  },
+  "borsa:realty-ԱՄԻՕ-26/03-877ee0dd0d": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 5400000,
+   "title": "Տեխնիկական սպասարկման կետ , մակերեսը՝ 503,34 ք․մ և 0,1 հա հողամաս:"
+  },
+  "borsa:realty-ԱՄԻՕ-26/05-94acd6c055": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 162000000,
+   "title": "Խաղասրահ՝ 271,37 ք․մ և 25,9 ք․մ․ ընդհանուր արտաքին մակերեսով ինքնակամ կառուցված շինություն:"
+  },
+  "borsa:realty-ԱՄԻՕ-26/07-acd1df9881": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 72000000,
+   "title": "Արտադրամաս, մակերեսը՝ 1176,3 ք․մ․, 283,5 ք․մ․ կաթսայատուն, 266 ք․մ․ կիսակառույց, 334,6 ք․մ․ կառույց, 67,8 ք․մ․ կիսակառու"
+  },
+  "borsa:realty-ԱՄԻՕ-26/09-af513e4c6c": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 21317665,
+   "title": "Բնակելի տուն, մակերեսը՝ 252,4 ք․մ և 0,0519 հա հողամաս:"
+  },
+  "borsa:realty-ԱՆՏ Ֆ 25/1-c3321484f1": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 20000,
+   "title": "Հողատարածքներ, մակերեսը՝ 12,43626 հա:"
+  },
+  "borsa:realty-ԱՇԶ Ֆ 26/1-39a61fc2dc": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 47850000,
+   "title": "Տարածք, մակերեսը՝ 68,9 ք․մ, 34,2 ք․մ․ ինքնակամ կառուցված շինություն և 0,02116 հա հողամաս:"
+  },
+  "borsa:realty-ԴՄԶ Ֆ 26/2-e63ba49794": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 9250000,
+   "title": "Հողամաս, մակերեսը՝ 0,1018 հա:"
+  },
+  "borsa:realty-ՀԲԲ- Բ21/21-9e0d86bcfb": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 76500000,
+   "title": "Սան. հանգույց, մակերեսը՝ 2.2 ք.մ., 3.2 ք.մ. մակերեսով կաթսայատուն, 715.5 ք.մ. մակերեսով արտադրական շենք, 2 ք.մ. /4.8 խ.մ"
+  },
+  "borsa:realty-ՀԲԲ- Բ22/18-71aac21e73": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 48478500,
+   "title": "Վարչական շենք, մակերեսը՝ 446,6 ք.մ., 155,6 ք․մ․ ավտոտնակ, 125,4 ք․մ․ պահեստ, 169,2 ք․մ․ ավտոտնակ, 164 ք․մ․ ծածկ, 69,8 ք․"
+  },
+  "borsa:realty-ՀԲԲ- Բ23/06-210a6e1ffd": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 65000000,
+   "title": "Բնակարան, մակերեսը՝ 259.38 ք.մ.:"
+  },
+  "borsa:realty-ՀԲԲ- Բ23/08-be7a25a621": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3330000,
+   "title": "Ավտոտնակ, մակերեսը՝ 19,8 ք.մ. և 0,0023 հա հողամաս, իրավունքը՝ վարձակալություն /հողամասի վարձակալության պայմանագիրը գործո"
+  },
+  "borsa:realty-ՀԲԲ- Բ23/09-290b848cc9": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 162450000,
+   "title": "Արտադրամաս, մակերեսը՝ 689,7 ք.մ., 23 ք․մ․ սան հանգույց, 78,6 ք․մ․ կաթսայատուն, 2559 ք․մ․ ջերմոց, 2413,6 ք․մ․ ջերմոց, 18,"
+  },
+  "borsa:realty-ՀԲԲ- Բ23/19-7bf8f29101": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 603000000,
+   "title": "Պահեստ, մակերեսը՝ 498,2 ք․մ., 1070,6 ք․մ․ պահեստ, 1057 ք․մ․ կարբիդի արտադրամաս, 2022,5 ք․մ․ կարբիդի պահեստ, 587 ք․մ․ պահ"
+  },
+  "borsa:realty-ՀԲԲ- Բ23/23-b8c8e404d1": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 16500000,
+   "title": "Պահեստ, մակերեսը՝ 33,1 ք․մ., 7,8 ք․մ․ մուտք, 23,1 ք․մ․ ծածկ, 5,7 ք․մ․ /11,4 խ․մ․/ պարիսպ և 0,01236 հա հողամաս:"
+  },
+  "borsa:realty-ՀԲԲ- Բ23/23-bcb6231203": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 38782800,
+   "title": "Բնակելի տուն, մակերեսը՝ 429,93 ք․մ., 27,2 ք․մ․ ավտոտնակ, 3,55 ք․մ․ կաթսայատուն, 44,6 ք․մ․ անասնաշենք և 0,0687 հա հողամաս"
+  },
+  "borsa:realty-ՀԿԵ Ֆ 23/1-11924f5299": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 593444,
+   "title": "ք. Երևան, Էրեբունի, Տիգրան Մեծի պողոտա, 86 հասցեում գտնվող Երևան կայարանի մեկնակայանի շենքի 1-ին հարկում գտնվող 261 ք․մ․"
+  },
+  "borsa:realty-ՀԿԵ Ֆ 25/2-491a31a9cf": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 62374031,
+   "title": "Բնակելի տուն, մակերեսը՝ 512,25 ք.մ., 18 ք․մ․ ջրավազան, 5,20 ք․մ հավաբուն, 8 ք․մ․ կաթսայատուն, 63,5 գծմ․ պարիսպ և 0,104 հ"
+  },
+  "borsa:realty-ՀԿԵ Ֆ 25/3-1485d44064": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 10865699,
+   "title": "9994 ք․մ․ երկաթբետոնե ծածկույթով բաց և 2647,9 ք․մ․ փակ տարածքներ: Նշված է մեկ ամսվա վարձավճարի մեկնարկային գինը:"
+  },
+  "borsa:realty-ՄԿՎ 21/1-55452aac76": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 120200000,
+   "title": "Տոնավաճառ, մակերեսը՝ 220 ք.մ., 87.3 ք.մ. մակերեսով տաղավար, 5.65 ք.մ. մակերեսով զուգարան, 28.6 ք.մ. մակերեսով կրպակ, 15."
+  },
+  "borsa:realty-ՆԱԳ Ֆ 26/1-c4f718a16c": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 11000000,
+   "title": "Բնակելի տուն, մակերեսը՝ 82,5 ք․մ․ 136,3 ք․մ․ բնակելի տան ½ բաժնեմաս, 0,6 ք․մ․ /1,14 խ․մ․/ պարսպի ½ բաժնեմաս և 0,018419 հ"
+  },
+  "borsa:realty-ՊԿ 21/1-1f3f6a8205": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 121250000,
+   "title": "Բնակարան, մակերեսը՝ 110.3 ք.մ. և 114.7 ք.մ. մակերեսով ինքնակամ ձեղնահարկ:"
+  },
+  "borsa:realty-ՓՄՁ 24/01-ef29e13247": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 46000000,
+   "title": "Կաթսայատուն, մակերեսը` 14,4 ք.մ., 457 ք․մ․ անասնաշենք, 98,5 ք․մ․ արտադրամաս, 450,73 ք․մ․ անասնաշենք, 35,37 ք․մ․ ջրավազան"
+  },
+  "borsa:realty-ՓՄՁ 25/01-b776ea012f": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 28955727,
+   "title": "Ամբուլատորիա, մակերեսը` 120 ք.մ. և 0,0312 հա հողամաս:"
+  },
+  "borsa:realty-ՔԱԿ18/5-ea01e73efd": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2200000,
+   "title": "Հողամաս, մակերեսը`0.716 հա:"
+  },
+  "borsa:transport-ԱԲ- Բ 25/10-15666df1c7": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 33000000,
+   "title": "TOYOTA LC300 3.3 D"
+  },
+  "borsa:transport-ԱԳԿՑ 25/01-b819db523b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 6030000,
+   "title": "HONDA CR-V 2.4"
+  },
+  "borsa:transport-ԱՄ 90-005e26b6dc": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3900000,
+   "title": "Մոդել FORD EXPLORER V8 4.6I Պետ. համար 37 PL 432 Տարեթիվ 2006 թեթեվ մարդատար ունիվերսալ VIN IFMEU74866UB22880.Գույնը սև"
+  },
+  "borsa:transport-ԱՄ 94-f9223f3137": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 5300000,
+   "title": "Մոդել MAZDA 6 SPORT 2.5 Պետ. համար 37 XZ 138 Տարեթիվ 2019 թեթեվ մարդատար ունիվերսալ VIN JMIGLIUM1L1515712 .Գույնը սպիտակ"
+  },
+  "borsa:transport-ԲՀՍ 24/2-e87d1ec713": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 348151,
+   "title": "Դիակառք-Ֆուրգոն Газ-2705"
+  },
+  "borsa:transport-ԲՀՍ 26/1-0b0b4ac0dd": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 732404,
+   "title": "VAZ 212113"
+  },
+  "borsa:transport-ԲՀՍ 26/1-63fd078297": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 380000,
+   "title": "Օպել Omega Caravan 2.0"
+  },
+  "borsa:transport-ԳՆԲԿ 25/1-985d3e27eb": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 630000,
+   "title": "BMW 745I"
+  },
+  "borsa:transport-ԴՏԿ 26/1-5e6929abeb": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 651000,
+   "title": "ԳԱԶ 3110"
+  },
+  "borsa:transport-ԵՐՆ 25/1-2437799bd6": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1820000,
+   "title": "Նիսսան Ալտիմա"
+  },
+  "borsa:transport-ԵՔԼ 01-607b3ccb4a": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 414196,
+   "title": "GAZ 52"
+  },
+  "borsa:transport-ԵՔԼ 01-76dcf0ecd1": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1203944,
+   "title": "Դոնգ Ֆենգ"
+  },
+  "borsa:transport-ԵՔԼ 23/5-9b143cdd4b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 470000,
+   "title": "ՎԱԶ 2106 մարդատար"
+  },
+  "borsa:transport-ԵրՏրս 23/1-0f6692efc9": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 220000,
+   "title": "GAZ 311000, հ/հ 035 LU 01, թող. տարեթիվը՝ 2003թ., նույն. համարը՝ XTH31100031191162: Աճուրդի մասնակցության համար սահմանվա"
+  },
+  "borsa:transport-ԿԲ 23-10-2f21e9eadf": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3800000,
+   "title": "Volkswagen Touareg 3.6"
+  },
+  "borsa:transport-ԿԲ 25-01-5bfe878b97": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 4800000,
+   "title": "KIA K3 EV"
+  },
+  "borsa:transport-ԿԴՄ 26/01/2-46c6129a72": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1073270,
+   "title": "Ավտոմեքենա KIA OPTIMA 2.0 ,"
+  },
+  "borsa:transport-ԿԴՄ 26/01/2-5734bbb238": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2614376,
+   "title": "Ավտոմեքենա թTOYOTA COROLLA 1.6 ,"
+  },
+  "borsa:transport-ԿԴՄ 26/01/2-81124252b1": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1901959,
+   "title": "Ավտոմեքենա TOYOTA CAMRY 2.4,"
+  },
+  "borsa:transport-ԿԿԱ 25/3-11d90321fb": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 7800000,
+   "title": "Ավտոմեքենա SKODA KODIAQ TSI, նույնականացման համարը՝ XW8LD2NS9KH405287, թողարկման տարեթիվը՝ 2018, հաշվառման համարը՝ 100 L"
+  },
+  "borsa:transport-ՀԿՑ 21/1-046ef2e41a": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1748304,
+   "title": "Զրահապատ ավտոմեքենա VOLKSWAGEN Caddy 1.6Լ, Հաշվ. համար.` 219SL01, Տարեթիվ՝ 2008, Նույն. համար՝ WV1ZZZ2KZ8X148131"
+  },
+  "borsa:transport-ՀԿՑ 21/1-83c1a62042": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 3309984,
+   "title": "Զրահապատ ավտոմեքենա RENAULT MASTER Ա/ՄԹ -105769Շ, Հաշվ. համար.` 041ԼՕ61, Տարեթիվ՝ 2011, Նույն. համար՝ VF1MAFEAA46338740"
+  },
+  "borsa:transport-ՀԿՑ 21/1-8dd9b32ba2": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2978986,
+   "title": "Զրահապատ ավտոմեքենա RENAULT MASTER Ա/ՄԹ -338741Հ, Հաշվ. համար.` 205LO61, Տարեթիվ՝ 2011, Նույն. համար՝ VF1MAFEAA46338743"
+  },
+  "borsa:transport-ՀԿՑ 21/1-a6f9dd4c24": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1120327,
+   "title": "Զրահապատ ավտոմեքենա VOLKSWAGEN Caddy 1.6Լ, Հաշվ. համար.` 262SL01, Տարեթիվ՝ 2008, Նույն. համար՝ WV1ZZZ2KZ8X148125"
+  },
+  "borsa:transport-ՀԿՑ 21/1-cddbcb74a7": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1862158,
+   "title": "Զրահապատ ավտոմեքենա VW T5 բազայի վրա VOLKSWAGEN, Հաշվ. համար.` 236SL01, Տարեթիվ՝ 2008, Նույն. համար՝ WV1ZZZ7HZ8H28H182"
+  },
+  "borsa:transport-ՀԿՑ 21/1-ebd87b9865": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1564726,
+   "title": "Զրահապատ ավտոմեքենա VOLKSWAGEN Caddy 1.6Լ, Հաշվ. համար.` 203SL01, Տարեթիվ՝ 2007, Նույն. համար՝ WV1ZZZ2K28X062516"
+  },
+  "borsa:transport-ՀԿՑ 21/1-ec3659226b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 631022,
+   "title": "Զրահապատ ավտոմեքենա ՈւԱԶ 23602 Լաուրա, Հաշվ. համար.` 536LS62, Տարեթիվ՝ 2011, Նույն. համար՝ X89197710B0EM4036"
+  },
+  "borsa:transport-ՀՀԸ 26/2-e8e6a53d33": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1300000,
+   "title": "FORD TRANSIT 2.5D"
+  },
+  "borsa:transport-ՀՀՌ 26/01-0ebfef60cc": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1300000,
+   "title": "NISSAN TIIDA"
+  },
+  "borsa:transport-ՄԳՈւ 26/12-30ea7522ee": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2592000,
+   "title": "HYUNDAI ELANTRA 2.0 I"
+  },
+  "borsa:transport-ՄԿ 26/4-1ca9bb4ab2": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 2316000,
+   "title": "CHEVROLET NIVA 212300-55 LC"
+  },
+  "borsa:transport-ՄԿ 26/5-fc284cff8b": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 5925150,
+   "title": "LAND ROVER RANGE ROVER EVOQUE 2.0 T"
+  },
+  "borsa:transport-ՆՀՀ 25/01-41d351c4b2": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 133000,
+   "title": "GAZ 3110"
+  },
+  "borsa:transport-ՆՀՀ 25/01-83dfc0f6a8": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 280000,
+   "title": "VAZ 21140"
+  },
+  "borsa:transport-ՆՀՀ 25/01-87bd7f2032": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 1519000,
+   "title": "OPEL FRONTERA 2.2 16V"
+  },
+  "borsa:transport-ՆՀՀ 25/01-9ec7567716": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 385000,
+   "title": "AUDI A6 2.4 I"
+  },
+  "borsa:transport-ՆՀՀ 25/01-c7a9b1a0cd": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 868000,
+   "title": "Ավտոբուս՝ Renault PS05A1"
+  },
+  "borsa:transport-ՉԽՎ 1-28a9bf362f": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 302400,
+   "title": "ԳԱԶ 31105"
+  },
+  "borsa:transport-ՏԼԱ 25/15-00a989b0d7": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 500000,
+   "title": "CHEVROLET AVEO 1.2"
+  },
+  "borsa:transport-ՏԼԱ 25/15-0f77290c88": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 200000,
+   "title": "GAZ 322132-220"
+  },
+  "borsa:transport-ՏԼԱ 25/15-22fbf07caa": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 480000,
+   "title": "SKODA OCTAVIA 1.2"
+  },
+  "borsa:transport-ՏԼԱ 25/15-8074bb7695": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 220000,
+   "title": "RENAULT MEGANE 1.4 I"
+  },
+  "borsa:transport-ՏԼԱ 25/15-99517486b6": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 250000,
+   "title": "Ford Mondeo 2.0"
+  },
+  "borsa:transport-ՏԼԱ 25/15-b4ac6c9fe3": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 230000,
+   "title": "CHEVROLET AVEO 1.4"
+  },
+  "borsa:transport-ՏԼԱ 26/06-c83e12f322": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 250000,
+   "title": "Chevrolet Aveo 1.2"
+  },
+  "borsa:transport-ՏԼԱ 26/2-00a989b0d7": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 300000,
+   "title": "CHEVROLET AVEO 1.2"
+  },
+  "borsa:transport-ՔՂՇ 23/1-110520a1f1": {
+   "active": true,
+   "first_seen": "2026-10-22T20:30:22+00:00",
+   "last_seen": "2026-10-22T20:30:22+00:00",
+   "posted": false,
+   "price": 300000,
+   "title": "Ավտոմեքենա թեթև մարդատար GAZ 3110-101, 2003թ., XTA31100031168250: Աճուրդի մասնակցության համար սահմանված է 20.000 (քսան հ"
+  }
+ },
+ "updated": "2026-10-22T20:30:22+00:00"
+}
