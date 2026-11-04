@@ -3280,6 +3280,14 @@
    "price": 31000000,
    "title": "Վարչական շենք, մակերեսը՝ 242,75 ք․մ. և 0,1 հա հողամաս (ընդհանուր բաժնային սեփականություն՝ բաժնեմասը կազմում է 24275/2227"
   },
+  "borsa:realty-ԱԲ- Բ 25/10-15666df1c7": {
+   "active": true,
+   "first_seen": "2026-11-04T20:31:12+00:00",
+   "last_seen": "2026-11-04T20:31:12+00:00",
+   "posted": true,
+   "price": 33000000,
+   "title": "TOYOTA LC300 3.3 D"
+  },
   "borsa:realty-ԱԲ- Բ 26/03-17197ab160": {
    "active": false,
    "first_seen": "2026-10-22T20:30:22+00:00",
@@ -3752,6 +3760,22 @@
    "price": 9250000,
    "title": "Հողամաս, մակերեսը՝ 0,1018 հա:"
   },
+  "borsa:realty-ԴՏԿ 26/1-5e6929abeb": {
+   "active": true,
+   "first_seen": "2026-11-04T20:30:15+00:00",
+   "last_seen": "2026-11-04T20:30:15+00:00",
+   "posted": true,
+   "price": 651000,
+   "title": "ԳԱԶ 3110"
+  },
+  "borsa:realty-ԵՐՆ 25/1-2437799bd6": {
+   "active": true,
+   "first_seen": "2026-11-04T20:31:08+00:00",
+   "last_seen": "2026-11-04T20:31:08+00:00",
+   "posted": true,
+   "price": 1820000,
+   "title": "Նիսսան Ալտիմա"
+  },
   "borsa:realty-ԿԴՄ 26/01/2-46c6129a72": {
    "active": true,
    "first_seen": "2026-11-04T12:13:48+00:00",
@@ -3775,6 +3799,14 @@
    "posted": true,
    "price": 1901959,
    "title": "Ավտոմեքենա TOYOTA CAMRY 2.4,"
+  },
+  "borsa:realty-ԿԿԱ 25/3-11d90321fb": {
+   "active": true,
+   "first_seen": "2026-11-04T20:30:27+00:00",
+   "last_seen": "2026-11-04T20:30:27+00:00",
+   "posted": true,
+   "price": 7800000,
+   "title": "Ավտոմեքենա SKODA KODIAQ TSI, նույնականացման համարը՝ XW8LD2NS9KH405287, թողարկման տարեթիվը՝ 2018, հաշվառման համարը՝ 100 L"
   },
   "borsa:realty-ՀԲԲ- Բ21/21-9e0d86bcfb": {
    "active": false,
@@ -3872,6 +3904,14 @@
    "price": 1300000,
    "title": "FORD TRANSIT 2.5D"
   },
+  "borsa:realty-ՀՀՌ 26/01-0ebfef60cc": {
+   "active": true,
+   "first_seen": "2026-11-04T20:30:19+00:00",
+   "last_seen": "2026-11-04T20:30:19+00:00",
+   "posted": true,
+   "price": 1300000,
+   "title": "NISSAN TIIDA"
+  },
   "borsa:realty-ՄԿ 26/4-1ca9bb4ab2": {
    "active": true,
    "first_seen": "2026-11-04T12:13:37+00:00",
@@ -3912,6 +3952,54 @@
    "price": 121250000,
    "title": "Բնակարան, մակերեսը՝ 110.3 ք.մ. և 114.7 ք.մ. մակերեսով ինքնակամ ձեղնահարկ:"
   },
+  "borsa:realty-ՏԼԱ 25/15-00a989b0d7": {
+   "active": true,
+   "first_seen": "2026-11-04T20:30:39+00:00",
+   "last_seen": "2026-11-04T20:30:52+00:00",
+   "posted": true,
+   "price": 250000,
+   "title": "CHEVROLET AVEO 1.2"
+  },
+  "borsa:realty-ՏԼԱ 25/15-0f77290c88": {
+   "active": true,
+   "first_seen": "2026-11-04T20:31:04+00:00",
+   "last_seen": "2026-11-04T20:31:04+00:00",
+   "posted": true,
+   "price": 200000,
+   "title": "GAZ 322132-220"
+  },
+  "borsa:realty-ՏԼԱ 25/15-22fbf07caa": {
+   "active": true,
+   "first_seen": "2026-11-04T20:30:56+00:00",
+   "last_seen": "2026-11-04T20:30:56+00:00",
+   "posted": true,
+   "price": 480000,
+   "title": "SKODA OCTAVIA 1.2"
+  },
+  "borsa:realty-ՏԼԱ 25/15-8074bb7695": {
+   "active": true,
+   "first_seen": "2026-11-04T20:31:00+00:00",
+   "last_seen": "2026-11-04T20:31:00+00:00",
+   "posted": true,
+   "price": 220000,
+   "title": "RENAULT MEGANE 1.4 I"
+  },
+  "borsa:realty-ՏԼԱ 25/15-99517486b6": {
+   "active": true,
+   "first_seen": "2026-11-04T20:30:31+00:00",
+   "last_seen": "2026-11-04T20:30:31+00:00",
+   "posted": true,
+   "price": 250000,
+   "title": "Ford Mondeo 2.0"
+  },
+  "borsa:realty-ՏԼԱ 25/15-b4ac6c9fe3": {
+   "active": true,
+   "first_seen": "2026-11-04T20:30:35+00:00",
+   "last_seen": "2026-11-04T20:30:35+00:00",
+   "posted": true,
+   "price": 230000,
+   "title": "CHEVROLET AVEO 1.4"
+  },
   "borsa:realty-ՏԼԱ 26/06-c83e12f322": {
    "active": true,
    "first_seen": "2026-11-04T12:13:25+00:00",
@@ -3919,6 +4007,14 @@
    "posted": true,
    "price": 250000,
    "title": "Chevrolet Aveo 1.2"
+  },
+  "borsa:realty-ՏԼԱ 26/2-00a989b0d7": {
+   "active": true,
+   "first_seen": "2026-11-04T20:30:23+00:00",
+   "last_seen": "2026-11-04T20:30:23+00:00",
+   "posted": true,
+   "price": 300000,
+   "title": "CHEVROLET AVEO 1.2"
   },
   "borsa:realty-ՓՄՁ 24/01-ef29e13247": {
    "active": false,
@@ -4337,5 +4433,5 @@
    "title": "Ավտոմեքենա թեթև մարդատար GAZ 3110-101, 2003թ., XTA31100031168250: Աճուրդի մասնակցության համար սահմանված է 20.000 (քսան հ"
   }
  },
- "updated": "2026-11-04T12:13:56+00:00"
+ "updated": "2026-11-04T20:31:12+00:00"
 }
