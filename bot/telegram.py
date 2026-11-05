@@ -57,7 +57,13 @@ def format_post(change: Change) -> str:
     if lot.description:
         lines.append(e(lot.description[:400]))
     lines.append("")
-    if change.kind == "price_drop" and change.old_price:
+    gold_mode = (lot.extra or {}).get("gold_mode")
+    if gold_mode == "bundle":
+        per_gram = (lot.extra or {}).get("per_gram")
+        lines.append(f"💰 <b>{money(lot.price)}</b> за всю партию" + (f" (≈ {money(per_gram)} за грамм)" if per_gram else ""))
+    elif gold_mode == "items":
+        lines.append(f"💰 от <b>{money(lot.price)}</b> за украшение")
+    elif change.kind == "price_drop" and change.old_price:
         lines.append(f"💰 <s>{money(change.old_price)}</s> → <b>{money(lot.price)}</b>")
     elif lot.start_price and lot.price and lot.start_price > lot.price:
         pct = round(100 * (lot.start_price - lot.price) / lot.start_price)

@@ -3,7 +3,7 @@ from pathlib import Path
 
 from bot.models import detect_region, guess_category, parse_price
 from bot.sources import amiobank, araratbank, ardshinbank, borsa, inecobank
-from bot.state import State
+from bot.state import Change, State
 from bot.telegram import format_post
 
 FX = Path(__file__).parent / "fixtures"
@@ -88,9 +88,19 @@ def test_borsa():
     assert cars[0].category == "car" and "Nissan Rogue" in cars[0].title
     gold = borsa.parse_gold(rows["gold"])
     vtb = next(l for l in gold if "ВТБ" in l.source_name)
-    assert vtb.price == 22_264_625          # цена из сводной строки аукциона
-    assert "2 предм" in vtb.title and "500–560" in vtb.description
+    assert vtb.price == 22_264_625          # вся партия одним лотом
+    assert "2 шт." in vtb.title and "только целиком" in vtb.title
+    assert "500–560" in vtb.description
+    assert vtb.extra["gold_mode"] == "bundle"
+    idb = next(l for l in gold if "ВТБ" not in l.source_name)
+    assert idb.extra["gold_mode"] == "items" and "по отдельности" in idb.title
+    assert idb.price == 90_000 and "кольцо, 3 г" in idb.description
     assert len(gold) == 2
+    vtb_post = format_post(Change("new", vtb))
+    assert "за всю партию" in vtb_post and "за грамм" not in vtb_post   # в тесте не вся партия
+    vtb.extra["per_gram"] = 26_000
+    assert "≈ 26 000 ֏ за грамм" in format_post(Change("new", vtb))
+    assert "от <b>90 000 ֏</b> за украшение" in format_post(Change("new", idb))
 
 
 def test_state_and_posts(tmp_path):
@@ -116,3 +126,8 @@ def test_state_and_posts(tmp_path):
 def test_region_prefers_marz_over_yerevan():
     assert detect_region("ՀՀ, ք. Երևան, Արմավիրի մարզ, ք. Արմավիր") == "Армавир"
     assert detect_region("ք. Երևան, Կենտրոն") == "Ереван"
+
+
+def test_village_voskevaz_is_not_gold():
+    assert guess_category("Արտադրական տարածք Վաճառվում են երկու արտադրական տարածքներ գյուղ Ոսկեվազում") == "commercial"
+    assert guess_category("ոսկյա իրեր") == "gold"
