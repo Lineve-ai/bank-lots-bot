@@ -8,6 +8,8 @@
   MAX_POSTS_PER_RUN    сколько постов максимум за один запуск (по умолчанию 15)
   FIRST_RUN_POSTS      сколько постов опубликовать при самом первом запуске (по умолчанию 5),
                        остальные лоты просто запоминаются, чтобы не завалить канал
+  BACKLOG_PER_RUN      сколько ещё не опубликованных лотов из запаса выкладывать
+                       за запуск (по умолчанию 4)
   SOURCES              список источников через запятую (по умолчанию все)
 """
 from __future__ import annotations
@@ -20,7 +22,7 @@ from pathlib import Path
 
 from .models import CATEGORIES
 from .sources import SOURCES
-from .state import State
+from .state import Change, State
 from .telegram import TelegramChannel, format_post
 
 STATE_PATH = Path(__file__).resolve().parent.parent / "data" / "state.json"
@@ -46,6 +48,41 @@ def collect(names: list[str]):
             report.append(f"❌ {name}: {e}")
             traceback.print_exc()
     return lots, ok, report
+
+
+BACKLOG_ORDER = ["apartment", "house", "car", "commercial", "land", "gold", "other"]
+
+
+def unposted(lots, state) -> list:
+    """Лоты, которые сейчас продаются, бот их знает, но ещё не публиковал."""
+    return [l for l in lots if l.price and state.lots.get(l.key, {}).get("posted") is False]
+
+
+def pick_backlog(lots, state, n: int, offset: int, exclude: set) -> list:
+    """Берём n лотов из запаса по очереди из разных категорий, чтобы посты
+    чередовались (квартира, дом, авто, коммерция, земля...). Лоты с фото — первыми."""
+    if n <= 0:
+        return []
+    groups: dict[str, list] = {}
+    seen = set(exclude)
+    for lot in unposted(lots, state):
+        if lot.key in seen:
+            continue
+        seen.add(lot.key)
+        groups.setdefault(lot.category if lot.category in BACKLOG_ORDER else "other", []).append(lot)
+    for items in groups.values():
+        items.sort(key=lambda l: (not l.photo, l.price or 0))
+    cats = [c for c in BACKLOG_ORDER if groups.get(c)]
+    if not cats:
+        return []
+    start = offset % len(cats)
+    cats = cats[start:] + cats[:start]
+    picked = []
+    while len(picked) < n and any(groups[c] for c in cats):
+        for c in cats:
+            if groups[c] and len(picked) < n:
+                picked.append(groups[c].pop(0))
+    return picked
 
 
 def run() -> int:
@@ -88,6 +125,26 @@ def run() -> int:
         for lot in lots:
             if lot.key not in state.lots:
                 state.remember(lot, posted=False)
+
+    # Запас: лоты, которые бот видел, но ещё не публиковал. Выкладываем понемногу,
+    # чтобы канал жил каждый день. Новые лоты и снижения цен идут первыми (выше).
+    backlog_posted = 0
+    if not first_run:
+        done = {c.lot.key for c in to_post}
+        offset = sum(1 for v in state.lots.values() if v.get("posted"))
+        for lot in pick_backlog(lots, state, env_int("BACKLOG_PER_RUN", 4), offset, exclude=done):
+            text = format_post(Change("new", lot))
+            if dry:
+                print("-" * 60 + "\n[из запаса]\n" + text)
+            else:
+                try:
+                    channel_api.post(text, lot.photo)
+                except Exception as e:
+                    print(f"Не удалось отправить {lot.key}: {e}")
+                    continue
+            state.remember(lot, posted=not dry)
+            backlog_posted += 1
+    backlog_left = len(unposted(lots, state))
     state.mark_seen(lots, sources_ok)
     if not dry:
         state.save()
@@ -99,6 +156,7 @@ def run() -> int:
         + [
             "",
             f"Всего лотов: {len(lots)} · новых: {new} · подешевели: {drops} · опубликовано: {posted}"
+            + (f" · из запаса: {backlog_posted} · в запасе осталось: {backlog_left}" if not first_run else "")
             + (" (тестовый режим, в канал ничего не ушло)" if dry else "")
             + (" · первый запуск: остальные лоты запомнены без публикации" if first_run else ""),
         ]
