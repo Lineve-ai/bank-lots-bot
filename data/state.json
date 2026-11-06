@@ -18,11 +18,16 @@
   },
   "amiobank:0852cf31-b8ee-4509-9c3f-f07d227230c5": {
    "active": true,
+   "cat": "apartment",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-06T20:02:31+00:00",
+   "msg": 163,
+   "posted": true,
+   "posted_at": "2026-11-07T00:02:31+04:00",
    "price": 69100000,
-   "title": "Բնակարաններ"
+   "ru": "Квартира 104 м², 4-комн. · Ереван",
+   "title": "Բնակարաններ",
+   "url": "https://amiobank.am/alienable-assets/immovable/0852cf31-b8ee-4509-9c3f-f07d227230c5"
   },
   "amiobank:15e7b27d-fdc4-46b9-8e17-099b62850360": {
    "active": true,
@@ -210,11 +215,16 @@
   },
   "amiobank:9e8dfe01-62aa-441e-b870-0ed7e6edc6ea": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-06T20:02:36+00:00",
+   "msg": 164,
+   "posted": true,
+   "posted_at": "2026-11-07T00:02:36+04:00",
    "price": 22440000,
-   "title": "Բնակելի տուն"
+   "ru": "Дом 252 м², участок 519 м² · Армавир",
+   "title": "Բնակելի տուն",
+   "url": "https://amiobank.am/alienable-assets/immovable/9e8dfe01-62aa-441e-b870-0ed7e6edc6ea"
   },
   "amiobank:9e970531-9557-4440-b400-57fd8741c95b": {
    "active": true,
@@ -3489,12 +3499,17 @@
    "title": "Բնակարան, մակերեսը՝ 35,8 ք․մ.:"
   },
   "borsa:realty-ԱՄԻՕ-24/02-bd781f9629": {
-   "active": false,
+   "active": true,
+   "cat": "other",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-06T20:02:27+00:00",
+   "msg": 162,
+   "posted": true,
+   "posted_at": "2026-11-07T00:02:27+04:00",
    "price": 69100000,
-   "title": "ԱՄԻՕ-24/02) 1,2 - վաճառքը՝ որպես մեկ միասնական համալիր"
+   "ru": "Объект",
+   "title": "ԱՄԻՕ-24/02) 1,2 - վաճառքը՝ որպես մեկ միասնական համալիր",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱՄԻՕ-24/07-9f9927b36f": {
    "active": false,
@@ -4466,11 +4481,16 @@
   },
   "borsa:transport-ՏԼԱ 25/15-b4ac6c9fe3": {
    "active": true,
+   "cat": "car",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-06T20:02:40+00:00",
+   "msg": 165,
+   "posted": true,
+   "posted_at": "2026-11-07T00:02:40+04:00",
    "price": 230000,
-   "title": "CHEVROLET AVEO 1.4"
+   "ru": "CHEVROLET AVEO 1.4 · 2010 г.",
+   "title": "CHEVROLET AVEO 1.4",
+   "url": "https://borsa.am/lots/transport.html?lang=hy"
   },
   "borsa:transport-ՏԼԱ 26/06-c83e12f322": {
    "active": true,
@@ -4503,6 +4523,19 @@
    "posted": true,
    "price": 14700,
    "title": "Аукционы золота на 07.11: аукционов — 6, лотов — 310"
+  },
+  "fastbank:gold-day-2026-11-08": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-11-06T20:02:23+00:00",
+   "last_seen": "2026-11-06T20:02:23+00:00",
+   "msg": 161,
+   "posted": true,
+   "posted_at": "2026-11-07T00:02:23+04:00",
+   "price": 8050,
+   "ru": "Аукционы золота на 08.11: аукционов — 6, лотов — 266",
+   "title": "Аукционы золота на 08.11: аукционов — 6, лотов — 266",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
   "grav:businesss-sale/business-taracq-ararat": {
    "active": true,
@@ -4609,5 +4642,6 @@
    "title": "Title"
   }
  },
- "updated": "2026-11-06T14:37:00+00:00"
+ "meta": {},
+ "updated": "2026-11-06T20:02:40+00:00"
 }
