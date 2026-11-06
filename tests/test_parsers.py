@@ -232,3 +232,74 @@ def test_grav_linked_with_exchange_auction():
     assert akhuryan.extra["auction_match"]["price"] == 18_700_000
     assert sum(1 for l in lots if "auction_match" in l.extra) == 1
     assert "уже на аукционе на бирже: стартовая цена 18 700 000 ֏" in format_post(Change("new", akhuryan))
+
+
+def test_fastbank_gold_day_digest():
+    from datetime import datetime
+    from bot.sources import fastbank_gold as fg
+    up = fg.parse_upcoming(read("fast_upcoming.html"))
+    assert [a["id"] for a in up] == [3894, 3900, 3893, 3898, 3907]
+    assert up[0]["participants"] == 8 and up[0]["start"] == datetime(2026, 11, 7, 12, 30)
+    # сегодня 06.11 -> анонс на 07.11; если сегодня 07.11 -> на 08.11
+    assert fg.next_auction_day(up, datetime(2026, 11, 6, 8, 17)).date().isoformat() == "2026-11-07"
+    assert fg.next_auction_day(up, datetime(2026, 11, 7, 8, 17)).date().isoformat() == "2026-11-08"
+    assert fg.next_auction_day(up, datetime(2026, 11, 9, 8, 17)) is None
+    cond, lots = fg.parse_lots(read("fast_lots_3894.html"))
+    assert cond == "В основном целые" and [l["price"] for l in lots] == [40_950, 884_500, 4_892_150]
+    assert lots[0]["category"] == "кольца" and lots[0]["num"] == "3894/1"
+    d = fg.parse_detail(read("fast_detail_169357.html"))
+    assert d == {"probe": 583, "per_gram": 27_300, "stones": False}
+    day = datetime(2026, 11, 7)
+    auctions = []
+    for aid, first in [(3893, 169326), (3894, 169357), (3898, 169574)]:
+        a = next(x for x in up if x["id"] == aid)
+        a["condition"], a["lots"] = fg.parse_lots(read(f"fast_lots_{aid}.html"))
+        a["details"] = [fg.parse_detail(read(f"fast_detail_{first}.html"))]
+        auctions.append(a)
+    lot = fg.build_day_post(day, auctions, 46787.0, "05.11.2026")
+    assert lot.source_id == "gold-day-2026-11-07" and lot.price == 30_050
+    assert lot.title == "Аукционы золота на 07.11: аукционов — 3, лотов — 6"
+    assert "Время торгов: 12:00–14:30" in lot.description
+    assert "В основном повреждённые — лотов: 3" in lot.description and "В основном целые — лотов: 3" in lot.description
+    assert "Самый доступный лот: кресты — 30 050 ֏" in lot.description
+    assert "до 16:00 06.11" in lot.description
+    # 27 300 / (46 787 × 0,583) = 100%, 29 407 / 27 277 = 108%
+    assert lot.extra["gold_check"].startswith("⚖️ Стартовые цены: 100–108% от стоимости золота по цене ЦБ — по цене металла")
+    post = format_post(Change("new", lot))
+    assert "💰 от <b>30 050 ֏</b> за лот" in post and "Fast Bank" in post
+
+
+def test_digest_not_tracked_for_price_drops(tmp_path):
+    from bot.models import Lot
+    st = State(tmp_path / "s.json")
+    lot = Lot(source="fastbank", source_name="x", source_id="gold-day-2026-11-07", category="gold",
+              title="t", price=30_050, url="u", extra={"no_price_tracking": True})
+    st.remember(lot, posted=True)
+    lot.price = 20_000
+    assert st.diff([lot]) == []
+
+
+def test_market_comparison():
+    from bot.market import area_m2, compare, district
+    from bot.models import Lot
+    assert district("ՀՀ, ք․ Երևան, Նորք-Մարաշ, Նոր") == "Норк-Мараш"
+    assert district("ՀՀ, ք․ Երևան, Նոր Նորք, Դ․ Մալյան փողոց") == "Нор Норк"
+    assert district("Երևան, Քանաքեռ-Զեյթուն Մյասնիկյան պողոտա 57/17") == "Канакер-Зейтун"
+    assert area_m2("Բնակարան, մակերեսը՝76 ք․մ.։") == 76
+    assert area_m2("Ընդհանուր մակերեսը կազմում է 95 ք,մ, ունի 4 սենյակ") == 95
+    assert area_m2("մակերեսը կազմում է 77,8 քմ.:") == 77.8
+    assert area_m2("Հողի մակերեսը 1010 ք.մ") is None          # не квартира
+    # реальный лот Америабанка на бирже: Нор Норк, 155,83 м², 43 000 000 ֏
+    lot = Lot(source="borsa", source_name="x", source_id="1", category="apartment",
+              title="Բնակարան, մակերեսը՝ 155,83 ք․մ. և ընդհանուր բաժնային սեփականություն",
+              price=43_000_000, url="u", region="Ереван",
+              address="ՀՀ, ք․ Երևան, Նոր Նորք, Դ․ Մալյան փողոց, 4/1 շենք, 13")
+    line = compare(lot)
+    # 43 000 000 / 155,83 = 275 942 ֏/м² против 550 000 -> −50%
+    assert line.startswith("📊 275 942 ֏ за м² (155.83 м²) — 🔥 дешевле рынка на 50% — такая скидка")
+    assert "Средняя по району Нор Норк: 550 000 ֏" in line
+    assert "📊" in format_post(Change("new", lot))
+    lot.region = "Ширак"
+    assert compare(lot) == ""                                      # регион — нет данных
+    lot.region, lot.category = "Ереван", "house"
+    assert compare(lot) == ""                                      # дома не сравниваем

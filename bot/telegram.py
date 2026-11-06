@@ -6,6 +6,7 @@ import time
 
 import requests
 
+from .market import compare as market_compare
 from .models import CATEGORIES, HASHTAGS, Lot, detect_flags
 from .state import Change
 
@@ -86,6 +87,9 @@ def format_post(change: Change) -> str:
     if match:
         price_txt = f": стартовая цена {money(match.get('price'))}" if match.get("price") else ""
         lines.append(f'🔨 Этот объект уже на аукционе на бирже{price_txt} — <a href="{e(match["url"], quote=True)}">смотреть</a>')
+    market = market_compare(lot)
+    if market:
+        lines.append(e(market))
     flags = detect_flags(" ".join([lot.title, lot.description, extra.get("text", "")]), lot.category)
     if flags:
         lines.append("⚠️ " + e(" · ".join(f[0].upper() + f[1:] for f in flags)))

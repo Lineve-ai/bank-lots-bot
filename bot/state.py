@@ -37,7 +37,8 @@ class State:
             known = self.lots.get(lot.key)
             if known is None:
                 changes.append(Change("new", lot))
-            elif lot.price and known.get("price") and lot.price < known["price"]:
+            elif (lot.price and known.get("price") and lot.price < known["price"]
+                  and not (lot.extra or {}).get("no_price_tracking")):
                 changes.append(Change("price_drop", lot, old_price=known["price"]))
         return changes
 
