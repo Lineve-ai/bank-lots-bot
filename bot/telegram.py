@@ -49,6 +49,9 @@ def format_post(change: Change) -> str:
         drop = (change.old_price or 0) - (lot.price or 0)
         pct = round(100 * drop / change.old_price) if change.old_price else 0
         lines.append(f"📉 <b>Цена снижена на {pct}%</b>")
+    badge = (lot.extra or {}).get("badge")
+    if badge:
+        lines.append(f"<b>{e(badge)}</b>")
     lines.append(f"{EMOJI.get(lot.category, '📦')} <b>{e(cat)}</b> · {e(lot.source_name)}")
     lines.append("")
     lines.append(f"<b>{e(lot.title)}</b>")
@@ -75,8 +78,14 @@ def format_post(change: Change) -> str:
     elif lot.start_price and lot.price and lot.start_price > lot.price:
         pct = round(100 * (lot.start_price - lot.price) / lot.start_price)
         lines.append(f"💰 <b>{money(lot.price)}</b> (начальная {money(lot.start_price)}, −{pct}%)")
+    elif extra.get("price_text"):
+        lines.append(f"💰 <b>{e(extra['price_text'])}</b>")
     else:
         lines.append(f"💰 <b>{money(lot.price)}</b>")
+    match = extra.get("auction_match")
+    if match:
+        price_txt = f": стартовая цена {money(match.get('price'))}" if match.get("price") else ""
+        lines.append(f'🔨 Этот объект уже на аукционе на бирже{price_txt} — <a href="{e(match["url"], quote=True)}">смотреть</a>')
     flags = detect_flags(" ".join([lot.title, lot.description, extra.get("text", "")]), lot.category)
     if flags:
         lines.append("⚠️ " + e(" · ".join(f[0].upper() + f[1:] for f in flags)))

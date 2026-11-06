@@ -163,3 +163,72 @@ def test_red_flags():
     assert detect_flags(d["car_ok"], "car") == []
     lot = borsa.parse_items([{"0": "ԱԲ- Բ 26/09) ", "2": d["selfbuilt"], "5": "100", "6": "100"}], "realty")[0]
     assert "⚠️ Самовольная постройка" in format_post(Change("new", lot))
+
+
+def _grav_page(item: dict) -> str:
+    """Страница grav.am в упрощённом виде: тот же порядок текста, что на сайте."""
+    import html as h
+    body = "".join(f"<div><p><span>{h.escape(l)}</span></p></div>" for l in item["lines"])
+    og = f'<meta property="og:image" content="{item["og"]}"/>' if item["og"] else ""
+    return (f"<html><head><title>{h.escape(item['title'])}</title>{og}</head><body>"
+            '<a href="https://www.grav.am/">Գլխավոր</a><a href="https://www.grav.am/contact">Կապ</a>'
+            f"<script>var x='Կապ մեզ հետ';</script>{body}<p>Grav.am © 2023</p></body></html>")
+
+
+def _grav_lots(usd=None):
+    from bot.sources import grav
+    pages = json.loads(read("grav_pages.json"))
+    lots = []
+    for path, items in pages.items():
+        list_html = "".join(f'<a href="https://www.grav.am{u}">Գնիր հիմա</a>' * 2 for u in items)
+        list_html += '<a href="https://www.grav.am/apartments">x</a><a href="https://www.grav.am/contact">y</a>'
+        links = grav.item_links(list_html)
+        assert [l.replace("https://www.grav.am", "") for l in links] == list(items)
+        for url in links:
+            lot = grav.parse_item(_grav_page(items[url.replace("https://www.grav.am", "")]), url, grav.LISTS[path], usd)
+            lots.append(lot)
+    return grav.dedupe(lots)
+
+
+def test_grav_items():
+    lots = {l.source_id: l for l in _grav_lots(usd=385.0)}
+    assert "cars/bmw-x6" not in lots                      # ссылка на BMW открывает грузовики IVECO
+    assert len(lots) == 6
+    avan = lots["flat-sale/flat-sale-avan"]
+    assert avan.category == "apartment" and avan.region == "Ереван" and avan.price is None
+    assert avan.address == "ք. Երևան, Ավան համայնքում" and "091703333" in avan.description
+    aza = lots["flat-sale/flat-sale-azatutyun"]
+    assert aza.address == "Ազատության պողոտա, 1/21 շենք, թիվ 6 բնակարան"
+    assert lots["flat-sale/private-house-sale-shengavit"].category == "house"
+    iveco = lots["cars/iveco-cars"]
+    assert iveco.category == "car" and iveco.description.count("Մաքսազերծված") == 1
+    assert iveco.extra["price_text"] == "от 38 000 $ (≈ 14,6 млн ֏)" and iveco.price is None
+    assert iveco.photo.startswith("https://static.wixstatic.com/")
+    gas = lots["businesss-sale/business-taracq-ararat"]
+    assert gas.category == "commercial" and gas.region == "Арарат"
+    post = format_post(Change("new", iveco))
+    assert post.startswith("<b>🔜 Скоро в продаже · витрина Америабанка</b>")
+    assert "💰 <b>от 38 000 $ (≈ 14,6 млн ֏)</b>" in post
+    assert "цена по запросу" in format_post(Change("new", avan))
+
+
+def test_grav_price_formats():
+    from bot.sources.grav import parse_price
+    assert parse_price("ԳԻՆԸ` 33,000,000 ՀՀ դրամ։", None) == (33_000_000, "")
+    assert parse_price("Գին` 250,000 ԱՄՆ դոլար", None) == (None, "250 000 $")
+    assert parse_price("Վաճառվում է բնակարան", 385.0) == (None, "")
+
+
+def test_grav_linked_with_exchange_auction():
+    from bot.sources import grav
+    lots = _grav_lots()
+    akhuryan = next(l for l in lots if "akhuryan" in l.source_id)
+    # реальный лот Америабанка на бирже — тот же дом в Ахуряне
+    borsa_lot = borsa.parse_items([{
+        "0": "ԱԲ- Բ 24/12)",
+        "2": "Բնակելի տուն, մակերեսը՝ 488,19 ք․մ․, 36,4 ք․մ․ ավտոտնակ և 0,101 հա հողամաս: Հասցե՝ ՀՀ, Շիրակի մարզ, համայնք Ախուրյան",
+        "5": "18700000", "6": "18700000"}], "realty")[0]
+    grav.link_with_auctions(lots, lots + [borsa_lot])
+    assert akhuryan.extra["auction_match"]["price"] == 18_700_000
+    assert sum(1 for l in lots if "auction_match" in l.extra) == 1
+    assert "уже на аукционе на бирже: стартовая цена 18 700 000 ֏" in format_post(Change("new", akhuryan))

@@ -98,6 +98,10 @@ def run() -> int:
     first_run = state.is_empty
 
     lots, sources_ok, report = collect(names)
+    grav_lots = [l for l in lots if l.source == "grav"]
+    if grav_lots:
+        from .sources import grav
+        grav.link_with_auctions(grav_lots, lots)
     changes = state.diff(lots)
     # сначала подешевевшие, потом новые
     changes.sort(key=lambda c: 0 if c.kind == "price_drop" else 1)
