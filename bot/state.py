@@ -24,8 +24,11 @@ class State:
     def __init__(self, path: Path):
         self.path = path
         self.lots: dict[str, dict] = {}
+        self.meta: dict = {}          # служебное: например, когда выходила подборка недели
         if path.exists():
-            self.lots = json.loads(path.read_text(encoding="utf-8")).get("lots", {})
+            data = json.loads(path.read_text(encoding="utf-8"))
+            self.lots = data.get("lots", {})
+            self.meta = data.get("meta", {})
 
     @property
     def is_empty(self) -> bool:
@@ -42,7 +45,7 @@ class State:
                 changes.append(Change("price_drop", lot, old_price=known["price"]))
         return changes
 
-    def remember(self, lot: Lot, *, posted: bool) -> None:
+    def remember(self, lot: Lot, *, posted: bool, info: dict | None = None) -> None:
         now = datetime.now(timezone.utc).isoformat(timespec="seconds")
         known = self.lots.get(lot.key)
         if known is None:
@@ -57,6 +60,8 @@ class State:
         else:
             known.update(price=lot.price, last_seen=now, active=True)
             known["posted"] = known.get("posted") or posted
+        if posted and info:
+            self.lots[lot.key].update(info)
 
     def mark_seen(self, lots: list[Lot], sources_ok: set[str]) -> None:
         """Лоты из успешно прочитанных источников, которых больше нет, помечаем снятыми."""
@@ -67,5 +72,5 @@ class State:
 
     def save(self) -> None:
         self.path.parent.mkdir(parents=True, exist_ok=True)
-        data = {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "lots": self.lots}
+        data = {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "meta": self.meta, "lots": self.lots}
         self.path.write_text(json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")

@@ -2,12 +2,14 @@
 from __future__ import annotations
 
 import html
+import re
 import time
 
 import requests
 
 from .market import compare as market_compare
 from .models import CATEGORIES, HASHTAGS, Lot, detect_flags
+from .ru import headline
 from .state import Change
 
 EMOJI = {
@@ -41,27 +43,49 @@ def money(value: int | None) -> str:
     return f"{value:,}".replace(",", " ") + " ֏"
 
 
+CAPTION_LIMIT = 1024   # столько символов Telegram разрешает в подписи к фото
+
+
+def plain_len(text: str) -> int:
+    return len(html.unescape(re.sub(r"<[^>]+>", "", text)))
+
+
 def format_post(change: Change) -> str:
+    """Пост целиком. Если у лота есть фото, текст ужимается до лимита подписи,
+    чтобы пост ушёл с фотографией (сокращается армянский оригинал)."""
+    for desc_limit in (400, 250, 120, 0):
+        text = _format(change, desc_limit)
+        if not change.lot.photo or plain_len(text) <= CAPTION_LIMIT:
+            return text
+    return text
+
+
+def _format(change: Change, desc_limit: int) -> str:
     lot = change.lot
     e = html.escape
+    extra = lot.extra or {}
     cat = CATEGORIES.get(lot.category, "Другое")
+    head = headline(lot)
     lines: list[str] = []
     if change.kind == "price_drop":
         drop = (change.old_price or 0) - (lot.price or 0)
         pct = round(100 * drop / change.old_price) if change.old_price else 0
         lines.append(f"📉 <b>Цена снижена на {pct}%</b>")
-    badge = (lot.extra or {}).get("badge")
+    badge = extra.get("badge")
     if badge:
         lines.append(f"<b>{e(badge)}</b>")
     lines.append(f"{EMOJI.get(lot.category, '📦')} <b>{e(cat)}</b> · {e(lot.source_name)}")
     lines.append("")
-    lines.append(f"<b>{e(lot.title)}</b>")
-    if lot.address and lot.address != lot.title:
-        lines.append(f"📍 {e(lot.address)}")
-    if lot.description:
-        lines.append(e(lot.description[:400]))
+    if head:
+        # русская выжимка сверху, армянский текст банка — в свёрнутой цитате ниже
+        lines.append(f"<b>{e(head)}</b>")
+    else:
+        lines.append(f"<b>{e(lot.title)}</b>")
+        if lot.address and lot.address != lot.title:
+            lines.append(f"📍 {e(lot.address)}")
+        if lot.description and desc_limit:
+            lines.append(e(_cut(lot.description, desc_limit)))
     lines.append("")
-    extra = lot.extra or {}
     gold_mode = extra.get("gold_mode")
     if gold_mode == "bundle":
         lines.append(f"💰 <b>{money(lot.price)}</b> за всю партию")
@@ -93,11 +117,18 @@ def format_post(change: Change) -> str:
     flags = detect_flags(" ".join([lot.title, lot.description, extra.get("text", "")]), lot.category)
     if flags:
         lines.append("⚠️ " + e(" · ".join(f[0].upper() + f[1:] for f in flags)))
-    auction = (lot.extra or {}).get("auction")
+    auction = auction_ru(extra.get("auction", ""))
     if auction:
         lines.append(f"🔨 {e(auction)}")
+    if head:
+        original = [lot.title]
+        if lot.address and lot.address not in lot.title:
+            original.append(lot.address)
+        if lot.description and desc_limit and lot.description not in (lot.title, lot.address):
+            original.append(_cut(lot.description, desc_limit))
+        lines.append("<blockquote expandable>🇦🇲 " + e("\n".join(original)) + "</blockquote>")
     lines.append(f'🔗 <a href="{e(lot.url, quote=True)}">Первоисточник</a>')
-    pdf = (lot.extra or {}).get("pdf")
+    pdf = extra.get("pdf")
     if pdf:
         lines.append(f'📄 <a href="{e(pdf, quote=True)}">Описание (PDF)</a>')
     tags = [HASHTAGS.get(lot.category, "#другое")]
@@ -107,6 +138,18 @@ def format_post(change: Change) -> str:
     lines.append(" ".join(tags))
     lines.append("<i>Информация с сайта продавца. Проверяйте условия у банка.</i>")
     return "\n".join(lines)
+
+
+def auction_ru(note: str) -> str:
+    """«Աճուրդը՝ 22.10.2026թ.-ից» -> «Аукцион с 22.10.2026», «…-ին» -> «Аукцион 19.10.2026»."""
+    m = re.search(r"Աճուրդ\w*\s*[՝:]?\s*(\d{1,2}\.\d{1,2}\.\d{4})\s*թ?\.?\s*-?\s*(ից|ին)?", note or "")
+    if not m:
+        return note
+    return ("Аукцион с " if m.group(2) == "ից" else "Аукцион ") + m.group(1)
+
+
+def _cut(text: str, limit: int) -> str:
+    return text if len(text) <= limit else text[:limit].rsplit(" ", 1)[0] + "…"
 
 
 class TelegramChannel:
@@ -130,16 +173,18 @@ class TelegramChannel:
             raise RuntimeError(f"Telegram {method}: {data.get('description')}")
         raise RuntimeError(f"Telegram {method}: слишком много повторов")
 
-    def post(self, text: str, photo: str = "") -> None:
-        if photo and len(text) <= 1024:
+    def post(self, text: str, photo: str = "") -> int | None:
+        """Публикует пост и возвращает номер сообщения в канале (для ссылок из подборки)."""
+        if photo and plain_len(text) <= CAPTION_LIMIT:
             try:
-                self._call("sendPhoto", {"chat_id": self.channel, "photo": photo, "caption": text, "parse_mode": "HTML"})
+                data = self._call("sendPhoto", {"chat_id": self.channel, "photo": photo, "caption": text, "parse_mode": "HTML"})
                 time.sleep(self.pause)
-                return
+                return (data.get("result") or {}).get("message_id")
             except RuntimeError:
                 pass  # фото не загрузилось — отправим текстом
-        self._call(
+        data = self._call(
             "sendMessage",
             {"chat_id": self.channel, "text": text, "parse_mode": "HTML", "disable_web_page_preview": "true"},
         )
         time.sleep(self.pause)
+        return (data.get("result") or {}).get("message_id")

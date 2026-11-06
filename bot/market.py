@@ -68,21 +68,30 @@ def area_m2(text: str) -> float | None:
     return None
 
 
-def compare(lot: Lot) -> str:
-    """Строка для поста или пустая строка, если сравнить не с чем."""
+def evaluate(lot: Lot) -> dict | None:
+    """{per_m2, avg, pct, area, district} или None, если сравнить не с чем."""
     if lot.category != "apartment" or not lot.price:
-        return ""
+        return None
     text = " ".join([lot.title, lot.address, lot.description, (lot.extra or {}).get("text", "")])
     # район ищем сначала в адресе — в описании может встретиться «Կենտրոնական փողոց» и т.п.
     name = district(lot.address) or district(lot.title) or district(text)
     if not name or (lot.region and lot.region != "Ереван"):
-        return ""
+        return None
     area = area_m2(text)
     if not area:
-        return ""
+        return None
     per_m2 = lot.price / area
     avg = YEREVAN_APARTMENT_M2[name]
-    pct = round((per_m2 / avg - 1) * 100)
+    return {"per_m2": per_m2, "avg": avg, "pct": round((per_m2 / avg - 1) * 100),
+            "area": area, "district": name}
+
+
+def compare(lot: Lot) -> str:
+    """Строка для поста или пустая строка, если сравнить не с чем."""
+    ev = evaluate(lot)
+    if not ev:
+        return ""
+    pct = ev["pct"]
     money = lambda v: f"{round(v):,}".replace(",", " ") + " ֏"
     if pct <= -35:
         verdict = f"🔥 дешевле рынка на {-pct}% — такая скидка редко бывает без причины, уточните у банка"
@@ -94,5 +103,5 @@ def compare(lot: Lot) -> str:
         verdict = "на уровне рынка"
     else:
         verdict = f"выше рынка на {pct}%"
-    return (f"📊 {money(per_m2)} за м² ({area:g} м²) — {verdict}. "
-            f"Средняя по району {name}: {money(avg)} за м² ({SOURCE_NOTE})")
+    return (f"📊 {money(ev['per_m2'])} за м² — {verdict}. "
+            f"Средняя по району {ev['district']}: {money(ev['avg'])} за м² ({SOURCE_NOTE})")

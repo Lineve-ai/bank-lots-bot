@@ -296,10 +296,73 @@ def test_market_comparison():
               address="ՀՀ, ք․ Երևան, Նոր Նորք, Դ․ Մալյան փողոց, 4/1 շենք, 13")
     line = compare(lot)
     # 43 000 000 / 155,83 = 275 942 ֏/м² против 550 000 -> −50%
-    assert line.startswith("📊 275 942 ֏ за м² (155.83 м²) — 🔥 дешевле рынка на 50% — такая скидка")
+    assert line.startswith("📊 275 942 ֏ за м² — 🔥 дешевле рынка на 50% — такая скидка")
     assert "Средняя по району Нор Норк: 550 000 ֏" in line
     assert "📊" in format_post(Change("new", lot))
     lot.region = "Ширак"
     assert compare(lot) == ""                                      # регион — нет данных
     lot.region, lot.category = "Ереван", "house"
     assert compare(lot) == ""                                      # дома не сравниваем
+
+
+def test_russian_headline():
+    from bot.ru import headline, translit
+    realty = borsa.parse_items(json.loads(read("borsa_rows.json"))["realty"], "realty")
+    heads = [headline(l) for l in realty]
+    assert "Кафе 465,3 м², участок 260 м² · Ванадзор (Лори)" in heads
+    assert "Дом 243,3 м², участок 212 м² · Ереван, Кентрон" in heads
+    assert "Квартира 76 м² · Вайк (Вайоц Дзор)" in heads
+    ararat = araratbank.parse(read("araratbank_apartment.html"), "apartment")[0]
+    assert headline(ararat) == "Квартира 95 м², 4-комн. · Гюмри (Ширак)"
+    car = borsa.parse_items(json.loads(read("borsa_rows.json"))["transport"], "transport")[0]
+    assert headline(car) == "Nissan Rogue 2.5 · 2015 г. · пробег 191 675 км"
+    land = ardshinbank.parse_region(read("ardshinbank_lori.html"), "lori")[3]
+    assert headline(land).startswith("Участок · с. Привол")          # село, а не община
+    house = amiobank.parse(read("amiobank_page1.html"))[0][0]
+    assert headline(house) == "Дом 252 м², участок 519 м² · Армавир"  # Ереван в адресе — ошибка банка
+    gas = next(l for l in _grav_lots() if "ararat" in l.source_id)
+    assert headline(gas) == "Заправка 578,1 м², участок 3 800 м² · Низами (Арарат)"  # не «Эчмиадзин» из названия трассы
+    assert translit("Ոսկեվազ") == "Воскеваз"
+
+
+def test_post_layout_russian_first():
+    from bot.telegram import CAPTION_LIMIT, auction_ru, plain_len
+    lot = araratbank.parse(read("araratbank_apartment.html"), "apartment")[0]
+    post = format_post(Change("new", lot))
+    head_pos = post.index("<b>Квартира 95 м², 4-комн. · Гюмри (Ширак)</b>")
+    quote_pos = post.index("<blockquote expandable>🇦🇲 ")
+    assert head_pos < post.index("💰") < quote_pos          # русское сверху, армянское в свёрнутой цитате
+    assert "Ղանդիլյան" in post[quote_pos:]
+    lot.description = "շատ երկար նկարագրություն " * 80        # длинный текст — обрезаем, чтобы фото не пропало
+    assert plain_len(format_post(Change("new", lot))) <= CAPTION_LIMIT
+    assert auction_ru("Աճուրդը՝ 22.10.2026թ.-ից") == "Аукцион с 22.10.2026"
+
+
+def test_weekly_digest():
+    from datetime import datetime
+    from bot import digest
+    from bot.models import Lot
+    sunday = datetime(2026, 11, 8, 11, 30, tzinfo=digest.YEREVAN)
+    assert digest.is_due({}, sunday)
+    assert not digest.is_due({"digest_week": "2026-W45"}, sunday)        # уже выходила на этой неделе
+    assert not digest.is_due({}, sunday.replace(hour=8))
+    assert not digest.is_due({}, datetime(2026, 11, 7, 14, 0, tzinfo=digest.YEREVAN))
+    nornork = Lot(source="borsa", source_name="x", source_id="1", category="apartment",
+                  title="Բնակարան, մակերեսը՝ 155,83 ք․մ.", price=43_000_000, url="https://borsa.am",
+                  region="Ереван", address="ՀՀ, ք․ Երևան, Նոր Նորք, Դ․ Մալյան փողոց")
+    info = digest.record(Change("new", nornork), 120, when=sunday.replace(day=5))
+    assert info["mkt"] == -50 and info["msg"] == 120 and info["ru"] == "Квартира 155,8 м² · Ереван, Нор Норк"
+    car = borsa.parse_items(json.loads(read("borsa_rows.json"))["transport"], "transport")[0]
+    drop = digest.record(Change("price_drop", car, old_price=3_000_000), 121, when=sunday.replace(day=6))
+    assert drop["drop"] == 10 and "posted_at" not in drop
+    lots = {
+        "a": {**info, "price": 43_000_000, "active": True},
+        "b": {**drop, "price": 2_700_000, "active": True},
+        "old": {"ru": "Старый лот", "cat": "car", "price": 1, "active": True, "posted_at": "2026-10-01T10:00:00+04:00"},
+    }
+    text = digest.build(lots, sunday, "@bank_lots_am")
+    assert text.startswith("🏆 <b>Лучшее за неделю</b> (01.11–08.11)")
+    assert 'href="https://t.me/bank_lots_am/120"' in text and "на 50% ниже рынка" in text
+    assert "−10%, теперь 2 700 000 ֏" in text
+    assert "Старый лот" not in text                                     # старше недели
+    assert digest.build({"a": lots["a"]}, sunday) is None              # мало данных — пропускаем

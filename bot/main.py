@@ -20,6 +20,7 @@ import traceback
 from collections import Counter
 from pathlib import Path
 
+from . import digest
 from .models import CATEGORIES
 from .sources import SOURCES
 from .state import Change, State
@@ -113,15 +114,16 @@ def run() -> int:
     posted = 0
     for change in to_post:
         text = format_post(change)
+        msg_id = None
         if dry:
             print("-" * 60 + "\n" + text)
         else:
             try:
-                channel_api.post(text, change.lot.photo)
+                msg_id = channel_api.post(text, change.lot.photo)
             except Exception as e:
                 print(f"Не удалось отправить {change.lot.key}: {e}")
                 continue
-        state.remember(change.lot, posted=not dry)
+        state.remember(change.lot, posted=not dry, info=digest.record(change, msg_id))
         posted += 1
 
     if first_run:
@@ -137,19 +139,41 @@ def run() -> int:
         done = {c.lot.key for c in to_post}
         offset = sum(1 for v in state.lots.values() if v.get("posted"))
         for lot in pick_backlog(lots, state, env_int("BACKLOG_PER_RUN", 4), offset, exclude=done):
-            text = format_post(Change("new", lot))
+            change = Change("new", lot)
+            text = format_post(change)
+            msg_id = None
             if dry:
                 print("-" * 60 + "\n[из запаса]\n" + text)
             else:
                 try:
-                    channel_api.post(text, lot.photo)
+                    msg_id = channel_api.post(text, lot.photo)
                 except Exception as e:
                     print(f"Не удалось отправить {lot.key}: {e}")
                     continue
-            state.remember(lot, posted=not dry)
+            state.remember(lot, posted=not dry, info=digest.record(change, msg_id))
             backlog_posted += 1
     backlog_left = len(unposted(lots, state))
     state.mark_seen(lots, sources_ok)
+
+    # Подборка «Лучшее за неделю»: в воскресенье после 11:00. В тестовом режиме —
+    # только показываем, как она выглядела бы сейчас.
+    digest_line = ""
+    now = digest.now_yerevan()
+    if dry or digest.is_due(state.meta, now):
+        text = digest.build(state.lots, now, channel)
+        if dry:
+            digest_line = "Подборка недели (пример, в канал не ушла):\n" + (text or "пока мало данных — нужна неделя публикаций")
+            print("-" * 60 + "\n" + digest_line)
+        elif text:
+            try:
+                channel_api.post(text)
+                digest_line = "🏆 Опубликована подборка «Лучшее за неделю»"
+            except Exception as e:
+                digest_line = f"Не удалось отправить подборку недели: {e}"
+        else:
+            digest_line = "Подборка недели пропущена: за неделю мало интересного"
+        if not dry:
+            state.meta["digest_week"] = now.strftime("%G-W%V")
     if not dry:
         state.save()
 
@@ -164,6 +188,7 @@ def run() -> int:
             + (" (тестовый режим, в канал ничего не ушло)" if dry else "")
             + (" · первый запуск: остальные лоты запомнены без публикации" if first_run else ""),
         ]
+        + (["", digest_line] if digest_line else [])
     )
     print("\n" + summary)
     step_summary = os.environ.get("GITHUB_STEP_SUMMARY")
