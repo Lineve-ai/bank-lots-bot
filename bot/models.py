@@ -108,3 +108,38 @@ def guess_category(text: str) -> str:
     if re.search(r"հողամաս|հողատարածք|հող|земл|участ", t):
         return "land"
     return "other"
+
+
+# Красные флажки: что в описании лота стоит знать до покупки.
+# (шаблон, текст предупреждения, для каких категорий; None = для всех)
+_FLAGS = [
+    (r"ինքնակամ", "самовольная постройка", None),
+    (r"կիսակառույց|անավարտ|незаверш|недостро", "недострой", None),
+    (r"քանդված", "частично разрушено или разобрано", None),
+    (r"վերանորոգման կարիք|требует ремонт", "нужен ремонт", ("apartment", "house", "commercial", "other")),
+    (r"երկու սեփականության", "два свидетельства о собственности", None),
+    (r"վթար", "после ДТП", ("car",)),
+    (r"անսարք", "есть неисправности", ("car",)),
+    (r"կապիտալ վերանորոգ", "нужен капитальный ремонт", ("car",)),
+    (r"ոչ լրակազմ|բացակայում են", "некомплектная", ("car",)),
+    (r"ապամոնտաժ", "частично разобрана", ("car",)),
+    (r"կոռոզի", "коррозия кузова", ("car",)),
+]
+
+# Доля земли под многоквартирным домом — это нормально, флажок не нужен
+_SHARED_LAND = re.compile(r"\(?\s*հողամասը\s+ընդհանուր\s+բաժնային\s+սեփականություն[^)]*\)?")
+
+
+def detect_flags(text: str, category: str) -> list[str]:
+    if not text:
+        return []
+    t = _SHARED_LAND.sub(" ", text.lower())
+    flags: list[str] = []
+    for pattern, label, cats in _FLAGS:
+        if (cats is None or category in cats) and re.search(pattern, t) and label not in flags:
+            flags.append(label)
+    if category != "car" and "բաժնեմաս" in t:
+        flags.append("продаётся доля, а не объект целиком")
+    if "нужен капитальный ремонт" in flags and "нужен ремонт" in flags:
+        flags.remove("нужен ремонт")
+    return flags

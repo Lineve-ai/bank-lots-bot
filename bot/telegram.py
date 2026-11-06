@@ -6,7 +6,7 @@ import time
 
 import requests
 
-from .models import CATEGORIES, HASHTAGS, Lot
+from .models import CATEGORIES, HASHTAGS, Lot, detect_flags
 from .state import Change
 
 EMOJI = {
@@ -57,12 +57,19 @@ def format_post(change: Change) -> str:
     if lot.description:
         lines.append(e(lot.description[:400]))
     lines.append("")
-    gold_mode = (lot.extra or {}).get("gold_mode")
+    extra = lot.extra or {}
+    gold_mode = extra.get("gold_mode")
     if gold_mode == "bundle":
-        per_gram = (lot.extra or {}).get("per_gram")
-        lines.append(f"💰 <b>{money(lot.price)}</b> за всю партию" + (f" (≈ {money(per_gram)} за грамм)" if per_gram else ""))
+        lines.append(f"💰 <b>{money(lot.price)}</b> за всю партию")
     elif gold_mode == "items":
-        lines.append(f"💰 от <b>{money(lot.price)}</b> за украшение")
+        lines.append(f"💰 от <b>{money(lot.price)}</b> за лот")
+    if gold_mode:
+        if extra.get("gold_check"):
+            lines.append(e(extra["gold_check"]))
+            rate_date = f" на {extra['rate_date']}" if extra.get("rate_date") else ""
+            lines.append(f"<i>Цена золота ЦБ{rate_date}: {money(round(extra['rate']))} за 1 г (999); считаем только изделия без камней</i>")
+        if extra.get("stones"):
+            lines.append(f"💎 Есть изделия с бриллиантами: {extra['stones']}")
     elif change.kind == "price_drop" and change.old_price:
         lines.append(f"💰 <s>{money(change.old_price)}</s> → <b>{money(lot.price)}</b>")
     elif lot.start_price and lot.price and lot.start_price > lot.price:
@@ -70,6 +77,9 @@ def format_post(change: Change) -> str:
         lines.append(f"💰 <b>{money(lot.price)}</b> (начальная {money(lot.start_price)}, −{pct}%)")
     else:
         lines.append(f"💰 <b>{money(lot.price)}</b>")
+    flags = detect_flags(" ".join([lot.title, lot.description, extra.get("text", "")]), lot.category)
+    if flags:
+        lines.append("⚠️ " + e(" · ".join(f[0].upper() + f[1:] for f in flags)))
     auction = (lot.extra or {}).get("auction")
     if auction:
         lines.append(f"🔨 {e(auction)}")

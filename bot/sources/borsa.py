@@ -10,7 +10,7 @@ import hashlib
 import re
 from collections import defaultdict
 
-from .. import http
+from .. import cba, http
 from ..models import Lot, clean, detect_region, guess_category, parse_price
 
 SOURCE = "borsa"
@@ -22,6 +22,7 @@ SELLERS = {
     "ԱԲ": "Америабанк",
     "ԿԲ": "Центральный банк",
     "ՎՏԲ": "ВТБ-Армения",
+    "ԱՄԻՕ": "АМИО Банк",
 }
 
 SECTIONS = {"realty": None, "transport": "car"}  # золото обрабатывается отдельно
@@ -89,7 +90,7 @@ def parse_items(rows: list[dict], section: str) -> list[Lot]:
                 start_price=start_price if start_price and start_price > current else None,
                 description=" · ".join(lines[1:])[:500] if category == "car" else "",
                 url=f"{BASE}/lots/{section}.html?lang=hy",
-                extra={"auction": auction_note, "date": r.get("date") or ""},
+                extra={"auction": auction_note, "text": clean(desc)},
             )
         )
     return lots
@@ -97,94 +98,192 @@ def parse_items(rows: list[dict], section: str) -> list[Lot]:
 
 def _item_name(text: str) -> str:
     """'կախազարդ, кулон' -> 'кулон'; без русского перевода — как есть."""
-    text = clean(text)
+    text = clean(text).split("/")[0]
     ru = [w.strip() for w in text.split(",") if re.search("[а-яА-Я]", w)]
-    return ", ".join(ru) if ru else text
+    return ", ".join(ru) if ru else clean(text)
 
 
-def _num(value) -> float:
-    try:
-        return float(str(value or "0").replace(",", "."))
-    except ValueError:
-        return 0.0
+def _floats(value) -> list[float]:
+    out = []
+    for part in str(value or "").split("/"):
+        try:
+            out.append(float(part.strip().replace(",", ".")))
+        except ValueError:
+            pass
+    return out
 
 
-def parse_gold(rows: list[dict]) -> list[Lot]:
-    """Сотни мелких украшений сводим в один пост на аукцион (продавец + дата).
+def _gold_seller(code: str) -> str:
+    m = re.match(r"[\s'’\"«]*([Ա-և]+)", code or "")
+    return m.group(1) if m else ""
 
-    Бывает два вида аукционов:
-    - вся партия продаётся одним лотом (в объявлении «որպես մեկ միասնական միավոր»);
-    - каждое украшение продаётся отдельно — тогда показываем цену самого дешёвого.
+
+_CODE_RE = re.compile(r"[Ա-և]+[\s\-_]*([\d][\d/_ ]*)")
+
+
+def _code_nums(code: str) -> list[tuple[int, ...]]:
+    """'ՎՏԲ_26_1781-ՎՏԲ_26_1822' -> [(26, 1781), (26, 1822)]; 'ԱՄԻՕ - 71/26' -> [(71, 26)]."""
+    return [tuple(int(n) for n in re.findall(r"\d+", m)) for m in _CODE_RE.findall(code or "")]
+
+
+def _gold_content(weights: list[float], probes_raw: str) -> tuple[float, bool]:
+    """Граммы чистого золота и признак «есть бриллианты».
+
+    Проба указывается через «/» для каждой части лота; бриллианты отмечены
+    чистотой камня (VS2, SI1...) — их вес в каратах в золото не считаем.
+    Если проб меньше, чем весов, берём самую низкую пробу (с запасом).
     """
-    groups: dict[tuple[str, str], dict] = defaultdict(
-        lambda: {"items": [], "summary_price": None, "bundle": False}
-    )
+    tokens = [t.strip() for t in str(probes_raw or "").split("/") if t.strip()]
+    stones = any(not t.isdigit() for t in tokens)
+    if len(tokens) == len(weights):
+        pairs = [(w, int(t)) for w, t in zip(weights, tokens) if t.isdigit()]
+    else:
+        nums = [int(t) for t in tokens if t.isdigit()]
+        low = min(nums) if nums else 0
+        gold_weights = weights[: max(len(weights) - (len(tokens) - len(nums)), 0)]
+        pairs = [(w, low) for w in gold_weights]
+    pure = sum(w * p / 1000 for w, p in pairs if 300 <= p <= 1000)
+    return pure, stones
+
+
+def _verdict(ratio: float) -> str:
+    pct = round(ratio * 100)
+    if ratio < 0.9:
+        return f"🔥 {pct}% от стоимости золота по цене ЦБ — дешевле металла"
+    if ratio <= 1.1:
+        return f"⚖️ {pct}% от стоимости золота по цене ЦБ — изделия по цене металла"
+    return f"{pct}% от стоимости золота по цене ЦБ — дороже металла на {pct - 100}%"
+
+
+def parse_gold(rows: list[dict], gold_rate: float | None = None, rate_date: str = "") -> list[Lot]:
+    """Сотни мелких украшений сводим в посты по аукционам.
+
+    - Партия «որպես մեկ միասնական միավոր» (одним лотом) — отдельный пост на партию,
+      лоты партии перечислены диапазонами в коде сводной строки.
+    - Остальные лоты продавца продаются по отдельности — один пост на продавца,
+      с ценой самого доступного лота.
+    Поле "date" у биржи — дата списка, а не торгов, поэтому в id его не используем.
+    """
+    bundles: list[dict] = []
+    items: list[dict] = []
     for r in rows:
         code = clean(r.get("0"))
+        text = r.get("2") or ""
         if not code:
             continue
-        prefix = re.split(r"[_\s]", code, maxsplit=1)[0]
-        g = groups[(prefix, r.get("date") or "")]
-        text = r.get("2") or ""
-        if "-" in code and "լոտերի աճուրդ" in text:
-            g["summary_price"] = parse_price(r.get("8"))
-            if "միասնական" in text:      # «որպես մեկ միասնական միավոր» — одним лотом
-                g["bundle"] = True
+        seller = _gold_seller(code)
+        if "լոտերի աճուրդ" in text:
+            nums = _code_nums(code)
+            ranges = [(nums[i], nums[i + 1]) for i in range(0, len(nums) - 1, 2)]
+            date = re.search(r"աճուրդը՝\s*(\d{2})\.(\d{2})[.․](\d{4})", text)
+            bundles.append({
+                "seller": seller,
+                "ranges": ranges,
+                "price": parse_price(r.get("8")),
+                "single": "միասնական" in text,
+                "date": f"{date.group(1)}.{date.group(2)}.{date.group(3)}" if date else "",
+                "items": [],
+            })
             continue
-        price = parse_price(r.get("8"))
-        probe = clean(r.get("6"))
-        g["items"].append({
+        weights = _floats(r.get("5")) or _floats(r.get("4"))
+        pure, stones = _gold_content(weights, r.get("6"))
+        stones = stones or bool(re.search(r"ադամանդ|бриллиант", text, re.I))
+        nums = _code_nums(code)
+        items.append({
+            "seller": seller,
+            "num": nums[0] if nums else (),
+            "code": code,
             "name": _item_name(text),
-            "grams": _num(r.get("5")) or _num(r.get("4")),
-            "price": price or 0,
-            "probe": int(probe) if probe.isdigit() else None,
+            "grams": sum(weights) if not stones else sum(weights[:1]),
+            "pure": pure,
+            "stones": stones,
+            "price": parse_price(r.get("8")) or 0,
+            "probes": [int(t) for t in re.findall(r"\d{3}", str(r.get("6") or "")) if 300 <= int(t) <= 1000],
         })
-    lots = []
-    for (prefix, date), g in groups.items():
-        items = g["items"]
-        if not items:
-            continue
-        seller = SELLERS.get(prefix, prefix)
-        probes = sorted({i["probe"] for i in items if i["probe"]})
-        probe_txt = (f"{probes[0]}–{probes[-1]}" if len(probes) > 1 else str(probes[0])) if probes else ""
-        date_txt = ".".join(reversed(date.split("-"))) if date else ""
-        grams = sum(i["grams"] for i in items)
-        total = g["summary_price"] or sum(i["price"] for i in items) or None
-        priced = [i for i in items if i["price"]]
-        details = [
-            f"Дата торгов: {date_txt}" if date_txt else "",
-            f"Проба: {probe_txt}" if probe_txt else "",
-        ]
-        if g["bundle"]:
-            title = f"Партия золотых украшений: {len(items)} шт. — продаётся только целиком"
-            per_gram = round(total / grams) if total and grams else None
-            if per_gram and not 5_000 <= per_gram <= 150_000:
-                per_gram = None   # явно неполные данные — лучше не показывать
-            details.append(f"Общий вес: {grams:.1f} г" if grams else "")
-            price = total
-            extra = {"date": date, "gold_mode": "bundle", "per_gram": per_gram}
-        else:
-            cheapest = min(priced, key=lambda i: i["price"]) if priced else None
-            title = f"Аукцион золотых украшений: {len(items)} шт. — можно купить по отдельности"
-            if cheapest:
-                g_txt = f", {cheapest['grams']:g} г" if cheapest["grams"] else ""
-                price_txt = f"{cheapest['price']:,}".replace(",", " ")
-                details.append(f"Самое доступное: {cheapest['name']}{g_txt} — {price_txt} ֏")
-            price = cheapest["price"] if cheapest else total
-            extra = {"date": date, "gold_mode": "items", "total": total}
-        lots.append(
-            Lot(
-                source=SOURCE,
-                source_name=f"{seller} (аукцион на бирже)",
-                source_id=f"gold-{prefix}-{date}",
-                category="gold",
-                title=title,
-                price=price,
-                description=" · ".join(x for x in details if x),
-                url=f"{BASE}/lots/gold.html?lang=hy",
-                extra=extra,
-            )
+
+    loose: dict[str, list[dict]] = defaultdict(list)
+    for it in items:
+        home = next(
+            (b for b in bundles if b["seller"] == it["seller"] and it["num"]
+             and any(lo <= it["num"] <= hi for lo, hi in b["ranges"])),
+            None,
         )
+        (home["items"] if home else loose[it["seller"]]).append(it)
+
+    def common(group: list[dict]) -> dict:
+        probes = sorted({p for i in group for p in i["probes"]})
+        gold_only = [i for i in group if not i["stones"] and i["pure"] and i["price"]]
+        ratio = None
+        if gold_rate and gold_only:
+            ratio = sum(i["price"] for i in gold_only) / (sum(i["pure"] for i in gold_only) * gold_rate)
+        return {
+            "probe_txt": (f"{probes[0]}–{probes[-1]}" if len(probes) > 1 else str(probes[0])) if probes else "",
+            "stones": sum(1 for i in group if i["stones"]),
+            "grams": sum(i["grams"] for i in group),
+            "ratio": ratio,
+        }
+
+    def num_txt(n: tuple) -> str:
+        return ".".join(str(x) for x in n)
+
+    lots: list[Lot] = []
+    for b in bundles:
+        group = b["items"]
+        if not group or not b["ranges"]:
+            continue
+        info = common(group)
+        seller_name = SELLERS.get(b["seller"], b["seller"])
+        single = b["single"]
+        details = [
+            f"Дата торгов: {b['date']}" if b["date"] else "",
+            f"Проба: {info['probe_txt']}" if info["probe_txt"] else "",
+            f"Вес: {info['grams']:.1f} г" if info["grams"] else "",
+        ]
+        lots.append(Lot(
+            source=SOURCE,
+            source_name=f"{seller_name} (аукцион на бирже)",
+            source_id=f"gold-{b['seller']}-{num_txt(b['ranges'][0][0])}-{num_txt(b['ranges'][-1][1])}",
+            category="gold",
+            title=(f"Партия золотых украшений (лотов: {len(group)}) — продаётся только целиком"
+                   if single else f"Аукцион золотых украшений (лотов: {len(group)})"),
+            price=b["price"] or sum(i["price"] for i in group) or None,
+            description=" · ".join(x for x in details if x),
+            url=f"{BASE}/lots/gold.html?lang=hy",
+            extra={
+                "gold_mode": "bundle" if single else "items",
+                "gold_check": _verdict(info["ratio"]) if info["ratio"] else "",
+                "stones": info["stones"],
+                "rate": gold_rate, "rate_date": rate_date,
+            },
+        ))
+    for seller, group in loose.items():
+        info = common(group)
+        seller_name = SELLERS.get(seller, seller)
+        priced = [i for i in group if i["price"]]
+        cheapest = min(priced, key=lambda i: i["price"]) if priced else None
+        details = [f"Проба: {info['probe_txt']}" if info["probe_txt"] else ""]
+        if cheapest:
+            g_txt = f", {cheapest['grams']:g} г" if cheapest["grams"] else ""
+            price_txt = f"{cheapest['price']:,}".replace(",", " ")
+            details.append(f"Самый доступный лот: {cheapest['name']}{g_txt} — {price_txt} ֏")
+        nums = sorted(i["num"] for i in group if i["num"])
+        span = f"{num_txt(nums[0])}-{num_txt(nums[-1])}" if nums else str(len(group))
+        lots.append(Lot(
+            source=SOURCE,
+            source_name=f"{seller_name} (аукцион на бирже)",
+            source_id=f"gold-{seller}-{span}",
+            category="gold",
+            title=f"Аукцион золотых украшений (лотов: {len(group)}) — продаются по отдельности",
+            price=cheapest["price"] if cheapest else None,
+            description=" · ".join(x for x in details if x),
+            url=f"{BASE}/lots/gold.html?lang=hy",
+            extra={
+                "gold_mode": "items",
+                "gold_check": _verdict(info["ratio"]) if info["ratio"] else "",
+                "stones": info["stones"],
+                "rate": gold_rate, "rate_date": rate_date,
+            },
+        ))
     return lots
 
 
@@ -192,5 +291,6 @@ def fetch() -> list[Lot]:
     lots: list[Lot] = []
     for section in SECTIONS:
         lots.extend(parse_items(fetch_rows(section), section))
-    lots.extend(parse_gold(fetch_rows("gold")))
+    rate, rate_date = cba.gold_rate()
+    lots.extend(parse_gold(fetch_rows("gold"), rate, rate_date))
     return lots

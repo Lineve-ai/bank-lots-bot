@@ -87,20 +87,7 @@ def test_borsa():
     assert len(cars) == 1   # служебная строка биржи пропущена
     assert cars[0].category == "car" and "Nissan Rogue" in cars[0].title
     gold = borsa.parse_gold(rows["gold"])
-    vtb = next(l for l in gold if "ВТБ" in l.source_name)
-    assert vtb.price == 22_264_625          # вся партия одним лотом
-    assert "2 шт." in vtb.title and "только целиком" in vtb.title
-    assert "500–560" in vtb.description
-    assert vtb.extra["gold_mode"] == "bundle"
-    idb = next(l for l in gold if "ВТБ" not in l.source_name)
-    assert idb.extra["gold_mode"] == "items" and "по отдельности" in idb.title
-    assert idb.price == 90_000 and "кольцо, 3 г" in idb.description
-    assert len(gold) == 2
-    vtb_post = format_post(Change("new", vtb))
-    assert "за всю партию" in vtb_post and "за грамм" not in vtb_post   # в тесте не вся партия
-    vtb.extra["per_gram"] = 26_000
-    assert "≈ 26 000 ֏ за грамм" in format_post(Change("new", vtb))
-    assert "от <b>90 000 ֏</b> за украшение" in format_post(Change("new", idb))
+    assert len(gold) == 2 and all(l.category == "gold" for l in gold)
 
 
 def test_state_and_posts(tmp_path):
@@ -131,3 +118,48 @@ def test_region_prefers_marz_over_yerevan():
 def test_village_voskevaz_is_not_gold():
     assert guess_category("Արտադրական տարածք Վաճառվում են երկու արտադրական տարածքներ գյուղ Ոսկեվազում") == "commercial"
     assert guess_category("ոսկյա իրեր") == "gold"
+
+
+def test_cba_rate():
+    from bot.cba import parse_gold_rate
+    assert parse_gold_rate(read("cba_xau.xml")) == (46787.0, "05.11.2026")
+    assert parse_gold_rate("<Rate>abc</Rate>") == (None, "")
+
+
+def test_gold_real_auctions():
+    rows = json.loads(read("borsa_gold_real.json"))
+    gold = {l.source_id: l for l in borsa.parse_gold(rows, 46787.0, "05.11.2026")}
+    assert set(gold) == {"gold-ՎՏԲ-26.1781-26.1822", "gold-ԱՄԻՕ-71.26-80.26", "gold-ԱԳԿ-217-219"}
+    vtb = gold["gold-ՎՏԲ-26.1781-26.1822"]
+    assert vtb.extra["gold_mode"] == "bundle" and "только целиком" in vtb.title
+    assert vtb.price == 30_086_498 and "Дата торгов: 06.11.2026" in vtb.description
+    assert vtb.extra["stones"] == 2                      # два лота с бриллиантами
+    # золото без камней: 5.8*.583 + 8.2*.583 + (61.9+4.0+2.8)*.583 (меньшая проба) = 48.215 г
+    # цена этих лотов 2 283 454 ֏ -> 2283454 / (48.215*46787) = 101%
+    assert "101%" in vtb.extra["gold_check"] and "по цене металла" in vtb.extra["gold_check"]
+    amio = gold["gold-ԱՄԻՕ-71.26-80.26"]
+    assert amio.source_name.startswith("АМИО Банк") and amio.extra["gold_mode"] == "bundle"
+    assert "29.10.2026" in amio.description and "(лотов: 4)" in amio.title
+    agk = gold["gold-ԱԳԿ-217-219"]                    # «'ԱԳԿ» и «ԱԳԿ» — один продавец
+    assert agk.extra["gold_mode"] == "items" and "по отдельности" in agk.title
+    assert agk.price == 84_000 and "мատанի" not in agk.description
+    post = format_post(Change("new", vtb))
+    assert "за всю партию" in post and "💎 Есть изделия с бриллиантами: 2" in post
+    assert "Цена золота ЦБ на 05.11.2026: 46 787 ֏ за 1 г" in post
+    # без цены ЦБ — пост без сравнения, но не ломается
+    no_rate = borsa.parse_gold(rows)[0]
+    assert no_rate.extra["gold_check"] == "" and "Цена золота ЦБ" not in format_post(Change("new", no_rate))
+
+
+def test_red_flags():
+    from bot.models import detect_flags
+    d = json.loads(read("real_descriptions.json"))
+    assert detect_flags(d["shared_land"], "apartment") == []          # общая земля дома — норма
+    assert detect_flags(d["half_house"], "house") == ["продаётся доля, а не объект целиком"]
+    assert detect_flags(d["selfbuilt"], "commercial") == ["самовольная постройка"]
+    assert detect_flags(d["unfinished"], "commercial") == ["недострой"]
+    bad = detect_flags(d["car_bad"], "car")
+    assert {"после ДТП", "есть неисправности", "нужен капитальный ремонт", "некомплектная", "коррозия кузова"} <= set(bad)
+    assert detect_flags(d["car_ok"], "car") == []
+    lot = borsa.parse_items([{"0": "ԱԲ- Բ 26/09) ", "2": d["selfbuilt"], "5": "100", "6": "100"}], "realty")[0]
+    assert "⚠️ Самовольная постройка" in format_post(Change("new", lot))
