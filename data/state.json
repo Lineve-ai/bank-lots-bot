@@ -27,8 +27,8 @@
   "amiobank:15e7b27d-fdc4-46b9-8e17-099b62850360": {
    "active": true,
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-06T12:27:16+00:00",
+   "posted": true,
    "price": 7500000,
    "title": "Բնակելի տուն"
   },
@@ -51,8 +51,8 @@
   "amiobank:1aebaaef-94fb-4020-86d4-fb802d60d5b8": {
    "active": true,
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-06T12:27:29+00:00",
+   "posted": true,
    "price": 4500000,
    "title": "Հողամաս"
   },
@@ -67,8 +67,8 @@
   "amiobank:4800c2b2-9704-4533-a7d9-c5b897403ac7": {
    "active": true,
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-06T12:27:25+00:00",
+   "posted": true,
    "price": 13200000,
    "title": "Խանութ"
   },
@@ -4451,8 +4451,8 @@
   "borsa:transport-ՏԼԱ 25/15-8074bb7695": {
    "active": true,
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-06T12:27:20+00:00",
+   "posted": true,
    "price": 220000,
    "title": "RENAULT MEGANE 1.4 I"
   },
@@ -4495,7 +4495,111 @@
    "posted": false,
    "price": 300000,
    "title": "Ավտոմեքենա թեթև մարդատար GAZ 3110-101, 2003թ., XTA31100031168250: Աճուրդի մասնակցության համար սահմանված է 20.000 (քսան հ"
+  },
+  "grav:businesss-sale/business-taracq-ararat": {
+   "active": true,
+   "first_seen": "2026-11-06T12:27:02+00:00",
+   "last_seen": "2026-11-06T12:27:02+00:00",
+   "posted": true,
+   "price": null,
+   "title": "Բիզնես տարածք Արարատի մարզում"
+  },
+  "grav:businesss-sale/handisutyunneri-srah-lori": {
+   "active": true,
+   "first_seen": "2026-11-06T12:27:06+00:00",
+   "last_seen": "2026-11-06T12:27:06+00:00",
+   "posted": true,
+   "price": null,
+   "title": "Հանդիսությունների սրահ Լոռիում"
+  },
+  "grav:businesss-sale/lori-gyulagarak": {
+   "active": true,
+   "first_seen": "2026-11-06T12:27:11+00:00",
+   "last_seen": "2026-11-06T12:27:11+00:00",
+   "posted": true,
+   "price": null,
+   "title": "Բիզնես տարածք Լոռու մարզում"
+  },
+  "grav:cars/iveco-cars": {
+   "active": true,
+   "first_seen": "2026-11-06T12:26:57+00:00",
+   "last_seen": "2026-11-06T12:26:57+00:00",
+   "posted": true,
+   "price": null,
+   "title": "Վաճառվում են IVECO STARLIS 460, IVECO STARLIS 480, IVEO MAGIRUS AS440T մակնիշի"
+  },
+  "grav:flat-sale/flat-sale-akhuryan": {
+   "active": true,
+   "first_seen": "2026-11-06T12:26:45+00:00",
+   "last_seen": "2026-11-06T12:26:45+00:00",
+   "posted": true,
+   "price": null,
+   "title": "Բնակարան Ախուրյան համայնքում"
+  },
+  "grav:flat-sale/flat-sale-avan": {
+   "active": true,
+   "first_seen": "2026-11-06T12:26:53+00:00",
+   "last_seen": "2026-11-06T12:26:53+00:00",
+   "posted": true,
+   "price": null,
+   "title": "Բնակարան Ավանում"
+  },
+  "grav:flat-sale/flat-sale-azatutyun": {
+   "active": true,
+   "first_seen": "2026-11-06T12:26:49+00:00",
+   "last_seen": "2026-11-06T12:26:49+00:00",
+   "posted": true,
+   "price": null,
+   "title": "Բնակարան Ազատության պողոտայում"
+  },
+  "grav:flat-sale/flat-sale-vanadzor": {
+   "active": true,
+   "first_seen": "2026-11-06T12:26:29+00:00",
+   "last_seen": "2026-11-06T12:26:29+00:00",
+   "posted": true,
+   "price": null,
+   "title": "Բնակարան Վանաձորում"
+  },
+  "grav:flat-sale/flat-sale-vanadzor-2": {
+   "active": true,
+   "first_seen": "2026-11-06T12:26:33+00:00",
+   "last_seen": "2026-11-06T12:26:33+00:00",
+   "posted": true,
+   "price": null,
+   "title": "Բնակարան Վանաձորում"
+  },
+  "grav:flat-sale/flat-sale-vanadzor-3": {
+   "active": true,
+   "first_seen": "2026-11-06T12:26:37+00:00",
+   "last_seen": "2026-11-06T12:26:37+00:00",
+   "posted": true,
+   "price": null,
+   "title": "Բնակարան Վանաձորում"
+  },
+  "grav:flat-sale/flat-sale-vanadzor-4": {
+   "active": true,
+   "first_seen": "2026-11-06T12:26:41+00:00",
+   "last_seen": "2026-11-06T12:26:41+00:00",
+   "posted": true,
+   "price": null,
+   "title": "Բնակարան Վանաձորում"
+  },
+  "grav:flat-sale/private-house-sale-shengavit": {
+   "active": true,
+   "first_seen": "2026-11-06T12:26:21+00:00",
+   "last_seen": "2026-11-06T12:26:21+00:00",
+   "posted": true,
+   "price": null,
+   "title": "Առանձնատուն Շենգավիթում"
+  },
+  "grav:flat-sale/private-house-sale-vanadzor": {
+   "active": true,
+   "first_seen": "2026-11-06T12:26:25+00:00",
+   "last_seen": "2026-11-06T12:26:25+00:00",
+   "posted": true,
+   "price": null,
+   "title": "Title"
   }
  },
- "updated": "2026-11-06T12:11:14+00:00"
+ "updated": "2026-11-06T12:27:29+00:00"
 }
