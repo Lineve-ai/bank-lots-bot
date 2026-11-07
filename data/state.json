@@ -300,19 +300,30 @@
   },
   "amiobank:f10f7722-ad44-4249-b79b-e8d8d0331ed5": {
    "active": true,
+   "cat": "apartment",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-07T11:10:29+00:00",
+   "mkt": 541,
+   "msg": 169,
+   "posted": true,
+   "posted_at": "2026-11-07T15:10:29+04:00",
    "price": 157500000,
-   "title": "Բնակարան"
+   "ru": "Квартира 475 м² · Ереван, Малатия-Себастия",
+   "title": "Բնակարան",
+   "url": "https://amiobank.am/alienable-assets/immovable/f10f7722-ad44-4249-b79b-e8d8d0331ed5"
   },
   "amiobank:f8921bb0-ba8c-484b-8f96-bfdabd866826": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-07T11:10:21+00:00",
+   "msg": 167,
+   "posted": true,
+   "posted_at": "2026-11-07T15:10:21+04:00",
    "price": 309510000,
-   "title": "Պանսիոնատ"
+   "ru": "Участок 6 400 м² · Раздан (Котайк)",
+   "title": "Պանսիոնատ",
+   "url": "https://amiobank.am/alienable-assets/immovable/f8921bb0-ba8c-484b-8f96-bfdabd866826"
   },
   "amiobank:fcd08a8f-844a-4587-8955-1cb3d8ff394d": {
    "active": true,
@@ -380,11 +391,16 @@
   },
   "araratbank:17597494492102": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-07T11:10:16+00:00",
+   "msg": 166,
+   "posted": true,
+   "posted_at": "2026-11-07T15:10:16+04:00",
    "price": 26000000,
-   "title": "Արարատի մարզ, համայնք Այգավան Ս.Դավթյան փողոց 9 շենք"
+   "ru": "Коммерческая недвижимость · Айгаван (Арарат)",
+   "title": "Արարատի մարզ, համայնք Այգավան Ս.Դավթյան փողոց 9 շենք",
+   "url": "https://www.araratbank.am/hy/otarvogh-guyq/industrial_buildings/"
   },
   "araratbank:17715770367318": {
    "active": true,
@@ -3395,12 +3411,17 @@
    "title": "Սպասարկման սրահ, մակերեսը՝ 135,11 ք.մ. և ընդհանուր բաժնային սեփականություն հանդիսացող 0,08925 հա հողամասի 1356/4126-րդ մ"
   },
   "borsa:realty-ԱԲ- Բ 26/03-90b43ff762": {
-   "active": false,
+   "active": true,
+   "cat": "other",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-07T11:10:24+00:00",
+   "msg": 168,
+   "posted": true,
+   "posted_at": "2026-11-07T15:10:24+04:00",
    "price": 146800000,
-   "title": "ԱԲ- Բ 26/03) 3.1 և 3.2 լոտերի վաճառքը՝ որպես մեկ միասնական համալիր"
+   "ru": "Объект",
+   "title": "ԱԲ- Բ 26/03) 3.1 և 3.2 լոտերի վաճառքը՝ որպես մեկ միասնական համալիր",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱԲ- Բ 26/03-e9b8bcd7f6": {
    "active": false,
@@ -4643,5 +4664,5 @@
   }
  },
  "meta": {},
- "updated": "2026-11-06T20:02:40+00:00"
+ "updated": "2026-11-07T11:10:29+00:00"
 }
