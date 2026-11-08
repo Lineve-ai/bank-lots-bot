@@ -39,7 +39,7 @@ _DISTRICTS = [
     (r"Նոր[\s\-–]*Նորք", "Нор Норк"),
     (r"Քանաքեռ", "Канакер-Зейтун"),
     (r"Մալաթիա|Սեբաստիա", "Малатия-Себастия"),
-    (r"Կենտրոն", "Кентрон"),
+    (r"Կենտրոն|փոքր կենտրոն", "Кентрон"),
     (r"Արաբկիր", "Арабкир"),
     (r"Դավ[թի]ա?շեն", "Давташен"),
     (r"Էրեբունի", "Эребуни"),
@@ -70,9 +70,11 @@ def area_m2(text: str) -> float | None:
 
 def evaluate(lot: Lot) -> dict | None:
     """{per_m2, avg, pct, area, district} или None, если сравнить не с чем."""
-    if lot.category != "apartment" or not lot.price:
+    extra = lot.extra or {}
+    price = lot.price or extra.get("price_amd_est")   # цена в $ — по курсу ЦБ
+    if lot.category != "apartment" or not price or extra.get("units"):
         return None
-    text = " ".join([lot.title, lot.address, lot.description, (lot.extra or {}).get("text", "")])
+    text = " ".join([lot.title, lot.address, lot.description, extra.get("text", "")])
     # район ищем сначала в адресе — в описании может встретиться «Կենտրոնական փողոց» и т.п.
     name = district(lot.address) or district(lot.title) or district(text)
     if not name or (lot.region and lot.region != "Ереван"):
@@ -80,10 +82,10 @@ def evaluate(lot: Lot) -> dict | None:
     area = area_m2(text)
     if not area:
         return None
-    per_m2 = lot.price / area
+    per_m2 = price / area
     avg = YEREVAN_APARTMENT_M2[name]
     return {"per_m2": per_m2, "avg": avg, "pct": round((per_m2 / avg - 1) * 100),
-            "area": area, "district": name}
+            "area": area, "district": name, "usd": not lot.price}
 
 
 def compare(lot: Lot) -> str:
@@ -103,5 +105,6 @@ def compare(lot: Lot) -> str:
         verdict = "на уровне рынка"
     else:
         verdict = f"выше рынка на {pct}%"
-    return (f"📊 {money(ev['per_m2'])} за м² — {verdict}. "
+    usd_note = " (цена в $ по курсу ЦБ)" if ev["usd"] else ""
+    return (f"📊 {money(ev['per_m2'])} за м²{usd_note} — {verdict}. "
             f"Средняя по району {ev['district']}: {money(ev['avg'])} за м² ({SOURCE_NOTE})")

@@ -51,7 +51,7 @@ def translit(word: str) -> str:
     return out[:1].upper() + out[1:]
 
 
-_VILLAGE = [re.compile(r"(?:գյուղ|գ\.)\s*([Ա-Ֆ][ա-ֆ\-]+)"), re.compile(r"([Ա-Ֆ][ա-ֆ\-]+)\s+գյուղ(?!ատնտես)")]
+_VILLAGE = [re.compile(r"(?:գյուղ|գ\.)\s*([Ա-Ֆ][ա-ֆ\-]+)"), re.compile(r"([Ա-Ֆ][ա-ֆ\-]+)\s+գ[յ]?ուղ(?!ատնտես)")]
 _COMMUNITY = [re.compile(r"համայնք\s+([Ա-Ֆ][ա-ֆ\-]+)"), re.compile(r"([Ա-Ֆ][ա-ֆ\-]+)\s+համայնք")]
 _STREET = re.compile(r"^[ի]?\s*(?:\S+\s+)?(?:խճուղի|փողոց|պողոտա|նրբանցք|թաղամաս)")
 
@@ -72,7 +72,7 @@ def place(lot: Lot) -> str:
     from .market import district     # внутри функции, чтобы не было циклического импорта
     texts = [lot.address, lot.title, lot.description]
     if lot.region == "Ереван":
-        d = district(lot.address) or district(lot.title)
+        d = district(lot.address) or district(lot.title) or district(lot.description)
         return f"Ереван, {d}" if d else "Ереван"
     for t in texts:                                  # село точнее всего
         for rx in _VILLAGE:
@@ -95,10 +95,12 @@ def place(lot: Lot) -> str:
 _NUM = r"(\d{1,6}(?:[.,]\d{1,5})?)"
 _M2 = re.compile(_NUM + r"\s*ք\s*[.,․]?\s*մ")
 _HA = re.compile(_NUM + r"\s*հա(?![ա-ֆ])")
-_LAND_M2 = re.compile(r"հողամաս\w*\s+մակերես\w*\s*[՝:`]?\s*" + _NUM + r"\s*ք\s*[.,․]?\s*մ")
+_LAND_M2 = re.compile(r"հող(?:ամաս)?\w*\s+մակերես\w*\s*[՝:`]?\s*" + _NUM + r"\s*ք\s*[.,․/]?\s*մ", re.I)
 
 
 def _num(raw: str) -> float:
+    if re.fullmatch(r"\d{1,3}\.\d{3}", raw):        # «1.000 քմ» — точка разделяет тысячи
+        return float(raw.replace(".", ""))
     return float(raw.replace(",", "."))
 
 
@@ -134,6 +136,8 @@ def land_text(m2: float) -> str:
 
 _COMMERCIAL = [
     (r"լցակայան|բենզալց", "заправка"), (r"հյուրանոց", "гостиница"),
+    (r"հանգստյան", "зона отдыха"), (r"ռեստորանային համալիր", "ресторанный комплекс"),
+    (r"ավազի հանք|հանք", "карьер"),
     (r"խանութ", "магазин"), (r"սրճարան", "кафе"), (r"ռեստորան", "ресторан"),
     (r"գրասենյակ", "офис"), (r"պահեստ", "склад"),
     (r"արտադր|գործարան", "производство"), (r"ավտոտնակ", "гараж"), (r"լվացում", "автомойка"),
@@ -143,12 +147,14 @@ _COMMERCIAL = [
 
 
 def _car(lot: Lot, text: str) -> str:
-    name = re.sub(r"^(?:Վաճառվում\s+(?:է|են)\s+|Ավտոմեքենա\s*[՝:]?\s*)", "", lot.title.split(",")[0]).strip()
+    name = re.sub(r"^(?:Վաճառվում\s+(?:է|են)\s+|Ավտոմեքենա\s*[՝:]?\s*)", "", lot.title.split(",")[0])
+    name = re.sub(r"\s*մակնիշի.*$|\s*տրանսպորտային միջոց.*$", "", name).strip()
     bits = [name]
-    year = re.search(r"(?<!\d)((?:19|20)\d{2})\s*թ", text)
+    year = (re.search(r"(?<!\d)((?:19|20)\d{2})\s*թ", text)
+            or re.search(r"տարեթիվ\w*\s*[`՝:]?\s*((?:19|20)\d{2})", text))
     if year:
         bits.append(f"{year.group(1)} г.")
-    km = re.search(r"(?:Վազք\w*|Пробег)\s*[՝:]?\s*([\d][\d\s.,]*)\s*(?:կմ|км)", text)
+    km = re.search(r"(?:Վազք\w*|Пробег)\s*[՝:`]?\s*(\d[\d\s.,]*\d)\s*(?:կմ|км)?", text)
     if km:
         digits = re.sub(r"\D", "", km.group(1))
         if digits:
@@ -168,6 +174,8 @@ def headline(lot: Lot) -> str:
     if not re.search(r"[Ա-ֆ]", lot.title):
         return ""
     where = place(lot)
+    if extra.get("units"):
+        return f"Несколько помещений в одном здании (объектов: {extra['units']}) · {where}"
     area = building_area(text)
     land = land_area(text)
     if lot.category == "apartment":

@@ -366,3 +366,55 @@ def test_weekly_digest():
     assert "−10%, теперь 2 700 000 ֏" in text
     assert "Старый лот" not in text                                     # старше недели
     assert digest.build({"a": lots["a"]}, sunday) is None              # мало данных — пропускаем
+
+
+def _grav_main_lots(usd=385.0):
+    from bot.sources import grav
+    lots = []
+    for path, items in json.loads(read("grav_main_pages.json")).items():
+        assert path in grav.LISTS and path not in grav.COMING_SOON
+        for u, item in items.items():
+            lots.append(grav.parse_item(_grav_page(item), "https://www.grav.am" + u, grav.LISTS[path], usd, grav.BADGE_SALE))
+    return {l.source_id: l for l in lots}
+
+
+def test_grav_main_sections():
+    from bot.market import compare
+    from bot.ru import headline
+    lots = _grav_main_lots()
+    shen = lots["appartement/shengavit"]
+    assert shen.price == 55_000_000 and shen.region == "Ереван"
+    assert "выше рынка на 27%" in compare(shen)
+    arg = lots["appartement/yerevan"]                       # «Գինը -» и «$215,000» на разных строках
+    assert arg.price is None and arg.extra["price_text"] == "215 000 $ (≈ 82,8 млн ֏)"
+    assert arg.region == "Ереван"                           # не «Арарат» из «вид на Арарат»
+    assert "(цена в $ по курсу ЦБ) — выше рынка на 10%" in compare(arg)
+    assert lots["appartement/anastas-mikoyan"].extra["price_amd_est"] == 63_525_000
+    gyumri = lots["appartement/gyumri"]
+    assert gyumri.extra["units"] == 4 and compare(gyumri) == ""
+    assert headline(gyumri).startswith("Несколько помещений в одном здании (объектов: 4)")
+    assert headline(lots["car/toyota-lc300"]) == "TOYOTA LC300 3.3 D · 2022 г. · пробег 38 699 км"
+    assert headline(lots["lands/yerevan"]) == "Участок 611 м² · Ереван, Нор Норк"
+    assert lots["lands/yerevan"].price == 74_000_000
+    post = format_post(Change("new", lots["appartement/malatia"]))
+    assert post.startswith("<b>🏦 Прямая продажа от Америабанка</b>")
+    assert "💰 <b>250 000 $ (≈ 96,2 млн ֏)</b>" in post
+
+
+def test_grav_twins_on_exchange_are_not_posted_twice():
+    from bot.sources import grav
+    lots = _grav_main_lots()
+    toyota, house = lots["car/toyota-lc300"], lots["private-house/erebuni-sari-tagh"]
+    exchange = borsa.parse_items([
+        {"0": "ԱԲ- Ա 26/03)", "2": "Ավտոմեքենա՝ TOYOTA LC 300 3.3 D Թողարկման տարեթիվը՝ 2022թ. Նույն. համարը՝ JTAAABJ704009882X",
+         "5": "33000000", "6": "33000000"},
+        {"0": "ԱԲ- Բ 26/11)", "2": "Բնակելի տուն, մակերեսը՝ 471,2 ք․մ․ և 0,06126 հա հողամաս: Հասցե՝ ՀՀ, ք․ Երևան, Էրեբունի",
+         "5": "120000000", "6": "120000000"},
+        {"0": "ԱԲ- Բ 26/12)", "2": "Բնակարան, մակերեսը՝ 64,5 ք․մ.։ Հասցե՝ ՀՀ, ք․ Երևան, Արաբկիր",
+         "5": "40000000", "6": "40000000"},
+    ], "realty")
+    twins = grav.link_with_auctions([toyota, house, lots["appartement/gyumri"]], exchange)
+    assert twins == {exchange[0].key, exchange[1].key}        # квартира в Арабкире — отдельный лот
+    assert toyota.extra["auction_match"]["price"] == 33_000_000   # VIN на grav.am обрезан — всё равно нашли
+    assert house.extra["auction_match"]["price"] == 120_000_000
+    assert "auction_match" not in lots["appartement/gyumri"].extra

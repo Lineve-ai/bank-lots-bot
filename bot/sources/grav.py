@@ -1,8 +1,11 @@
-"""grav.am — витрина заложенного имущества Америабанка, раздел «Շուտով վաճառքում»
-(«Скоро в продаже»). Это прямая продажа, не аукцион: обычно без цены, с контактом.
+"""grav.am — витрина имущества Америабанка. Это прямая продажа, не аукцион.
 
-Основные разделы grav.am не берём: они повторяют аукционы Америабанка на бирже,
-которые бот и так читает (например, Toyota LC300 и дом в Сари Тахе).
+Два вида разделов:
+  • основные (квартиры, дома, земля, машины, бизнес) — объекты с ценой,
+    часто в долларах; отдельные из них параллельно идут на аукцион на бирже;
+  • «Շուտով վաճառքում» («Скоро в продаже») — обычно без цены, с контактом.
+Если тот же объект есть на бирже (совпали площадь с дробью или VIN), в пост с grav.am
+добавляется строка про аукцион, а отдельный пост с биржи не публикуется.
 Сайт сделан на Wix, текст страницы есть в HTML без запуска JavaScript.
 """
 from __future__ import annotations
@@ -16,15 +19,25 @@ from .. import cba, http
 from ..models import Lot, clean, detect_region, guess_category
 
 SOURCE = "grav"
-NAME = "grav.am"
+NAME = "Америабанк · grav.am"
 BASE = "https://www.grav.am"
 
 # страница раздела -> категория (None = определить по названию)
 LISTS = {
+    "/apartments": "apartment",
+    "/privet-house": "house",
+    "/land-armenia": "land",
+    "/avto-cars": "car",
+    "/small-business": "commercial",
+    "/medium-business": "commercial",
+    # «Скоро в продаже»
     "/real-estate-sale": None,
     "/cars-sale": "car",
     "/business-sale": "commercial",
 }
+COMING_SOON = {"/real-estate-sale", "/cars-sale", "/business-sale"}
+BADGE_SALE = "🏦 Прямая продажа от Америабанка"
+BADGE_SOON = "🔜 Скоро в продаже · витрина Америабанка"
 
 _ITEM_LINK = re.compile(r"^https://www\.grav\.am/[^/]+/[^/?#]+$")
 
@@ -55,17 +68,29 @@ def _lines(html: str) -> tuple[list[str], str, str]:
     return lines[start + 1:end], title, photo
 
 
+_PRICE = re.compile(
+    r"գին[ը]?\s*[`՝:'’\-–]?\s*(սկսած\s*)?(\$\s*)?(\d[\d,\. ]*\d)\s*(ԱՄՆ դոլար|դոլար|\$|ՀՀ դրամ|դրամ)?",
+    re.I,
+)
+
+
+def _price_match(text: str) -> tuple[int, bool, str] | None:
+    """-> (число, в долларах ли, «от »/"") или None."""
+    for m in _PRICE.finditer(text or ""):
+        cur = m.group(4) or ("$" if m.group(2) else "")
+        if not cur:
+            continue
+        return int(re.sub(r"\D", "", m.group(3))), ("դոլար" in cur or "$" in cur), ("от " if m.group(1) else "")
+    return None
+
+
 def parse_price(text: str, usd: float | None) -> tuple[int | None, str]:
     """-> (цена в драмах для сравнения или None, как показать в посте)."""
-    m = re.search(
-        r"գին[ը]?\s*[`՝:'’]?\s*(սկսած\s*)?(\d[\d,\. ]*\d)\s*(ԱՄՆ դոլար|դոլար|\$|ՀՀ դրամ|դրամ)",
-        text, re.I,
-    )
-    if not m:
+    found = _price_match(text)
+    if not found:
         return None, ""
-    number = int(re.sub(r"\D", "", m.group(2)))
-    prefix = "от " if m.group(1) else ""
-    if "դոլար" in m.group(3) or "$" in m.group(3):
+    number, in_usd, prefix = found
+    if in_usd:
         shown = f"{prefix}{number:,} $".replace(",", " ")
         if usd:
             shown += f" (≈ {round(number * usd / 1_000_000, 1):g} млн ֏)".replace(".", ",")
@@ -74,7 +99,8 @@ def parse_price(text: str, usd: float | None) -> tuple[int | None, str]:
     return number, ""
 
 
-def parse_item(html: str, url: str, fixed_category: str | None, usd: float | None = None) -> Lot | None:
+def parse_item(html: str, url: str, fixed_category: str | None, usd: float | None = None,
+               badge: str = BADGE_SOON) -> Lot | None:
     lines, page_title, photo = _lines(html)
     if not lines:
         return None
@@ -97,6 +123,21 @@ def parse_item(html: str, url: str, fixed_category: str | None, usd: float | Non
     if category == "other":
         category = guess_category(description)
     slug = unquote(url.rstrip("/").split("/", 3)[-1])
+    extra = {
+        "badge": badge,
+        "price_text": price_text,
+        "text": description,
+        "page_title": page_title,
+    }
+    found = _price_match(description)
+    if found and found[1] and usd:
+        # примерная цена в драмах — только для сравнения с рынком, не для «снижений»
+        extra["price_amd_est"] = round(found[0] * usd)
+    units = len(re.findall(r"հասցեում գտնվող\s+\S+\s+\S", description))
+    if units >= 2:
+        extra["units"] = units              # на одной странице продаётся сразу несколько помещений
+    # регион — сначала по адресу и заголовку: в описании бывает «вид на Арарат»
+    region = detect_region(address, title) or detect_region(description)
     return Lot(
         source=SOURCE,
         source_name=NAME,
@@ -104,17 +145,12 @@ def parse_item(html: str, url: str, fixed_category: str | None, usd: float | Non
         category=category,
         title=title,
         address=address.strip(" ,"),
-        region=detect_region(address, title, description),
+        region=region,
         price=price,
         description=description[:500],
         photo=photo,
         url=url,
-        extra={
-            "badge": "🔜 Скоро в продаже · витрина Америабанка",
-            "price_text": price_text,
-            "text": description,
-            "page_title": page_title,
-        },
+        extra=extra,
     )
 
 
@@ -138,28 +174,51 @@ def _areas(text: str) -> set[str]:
     return {f"{a}.{b.rstrip('0') or '0'}" for a, b in _AREA.findall(text or "")}
 
 
-def link_with_auctions(grav_lots: list[Lot], others: list[Lot]) -> None:
-    """Если объект с grav.am уже выставлен на аукцион на бирже — пишем об этом в посте."""
-    index: dict[str, Lot] = {}
+_VIN = re.compile(r"\b[A-HJ-NPR-Z0-9]{11,17}\b")
+
+
+def _vins(text: str) -> set[str]:
+    return {v for v in _VIN.findall(text or "") if re.search(r"\d", v) and re.search(r"[A-Z]", v)}
+
+
+def link_with_auctions(grav_lots: list[Lot], others: list[Lot]) -> set[str]:
+    """Если объект с grav.am уже выставлен на аукцион на бирже — пишем об этом в посте.
+    Возвращает ключи лотов биржи, которые повторяют grav.am (их отдельно не публикуем)."""
+    by_area: dict[str, Lot] = {}
+    by_vin: dict[str, Lot] = {}
     for lot in others:
         if lot.source != "borsa":
             continue
-        for area in _areas((lot.extra or {}).get("text", "") + " " + lot.title):
-            index.setdefault(area, lot)
+        text = (lot.extra or {}).get("text", "") + " " + lot.title + " " + lot.description
+        for area in _areas(text):
+            by_area.setdefault(area, lot)
+        for vin in _vins(text):
+            by_vin.setdefault(vin, lot)
+    twins: set[str] = set()
     for lot in grav_lots:
-        for area in _areas(lot.description):
-            match = index.get(area)
-            if match:
-                lot.extra["auction_match"] = {"price": match.price, "url": match.url}
-                break
+        text = (lot.extra or {}).get("text", "") or lot.description
+        match = None
+        if lot.category == "car":
+            for vin in _vins(text):
+                # на grav.am VIN бывает обрезан на символ — сравниваем по началу
+                match = by_vin.get(vin) or next((l for v, l in by_vin.items() if v.startswith(vin) or vin.startswith(v)), None)
+                if match:
+                    break
+        elif not lot.extra.get("units"):
+            match = next((by_area[a] for a in _areas(text) if a in by_area), None)
+        if match:
+            lot.extra["auction_match"] = {"price": match.price, "url": match.url}
+            twins.add(match.key)
+    return twins
 
 
 def fetch() -> list[Lot]:
     usd = cba.usd_rate()
     lots: list[Lot] = []
     for path, category in LISTS.items():
+        badge = BADGE_SOON if path in COMING_SOON else BADGE_SALE
         for url in item_links(http.get(BASE + path).text):
-            lot = parse_item(http.get(url).text, url, category, usd)
+            lot = parse_item(http.get(url).text, url, category, usd, badge)
             if lot:
                 lots.append(lot)
     return dedupe(lots)

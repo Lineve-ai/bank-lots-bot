@@ -10,6 +10,9 @@
                        остальные лоты просто запоминаются, чтобы не завалить канал
   BACKLOG_PER_RUN      сколько ещё не опубликованных лотов из запаса выкладывать
                        за запуск (по умолчанию 4)
+  MAX_NEW_PER_SOURCE   сколько новых лотов одного источника публиковать за запуск
+                       (по умолчанию 5); остальные уходят в запас и выйдут позже —
+                       чтобы новый раздел сайта не завалил канал одним банком
   SOURCES              список источников через запятую (по умолчанию все)
 """
 from __future__ import annotations
@@ -56,7 +59,8 @@ BACKLOG_ORDER = ["apartment", "house", "car", "commercial", "land", "gold", "oth
 
 def unposted(lots, state) -> list:
     """Лоты, которые сейчас продаются, бот их знает, но ещё не публиковал."""
-    return [l for l in lots if l.price and state.lots.get(l.key, {}).get("posted") is False]
+    return [l for l in lots if (l.price or (l.extra or {}).get("price_text"))
+            and state.lots.get(l.key, {}).get("posted") is False]
 
 
 def pick_backlog(lots, state, n: int, offset: int, exclude: set) -> list:
@@ -100,15 +104,30 @@ def run() -> int:
 
     lots, sources_ok, report = collect(names)
     grav_lots = [l for l in lots if l.source == "grav"]
+    twins: set[str] = set()
     if grav_lots:
         from .sources import grav
-        grav.link_with_auctions(grav_lots, lots)
-    changes = state.diff(lots)
+        # лоты биржи, которые повторяют объявления grav.am: пост с grav.am лучше (фото, описание),
+        # а аукцион упоминается в нём строкой. Снижения цены на бирже всё равно публикуем.
+        twins = grav.link_with_auctions(grav_lots, lots)
+    changes = [c for c in state.diff(lots) if not (c.kind == "new" and c.lot.key in twins)]
     # сначала подешевевшие, потом новые
     changes.sort(key=lambda c: 0 if c.kind == "price_drop" else 1)
 
     limit = env_int("FIRST_RUN_POSTS", 5) if first_run else env_int("MAX_POSTS_PER_RUN", 15)
-    to_post = changes[:limit]
+    per_source = env_int("MAX_NEW_PER_SOURCE", 5)
+    to_post, overflow, by_source = [], [], Counter()
+    for change in changes:
+        if change.kind == "new":
+            by_source[change.lot.source] += 1
+            if by_source[change.lot.source] > per_source:
+                overflow.append(change.lot)
+                continue
+        to_post.append(change)
+    to_post = to_post[:limit]
+    if not first_run:
+        for lot in overflow:            # в запас: выйдут по BACKLOG_PER_RUN за запуск
+            state.remember(lot, posted=False)
     channel_api = None if dry else TelegramChannel(token, channel)
 
     posted = 0
@@ -136,7 +155,7 @@ def run() -> int:
     # чтобы канал жил каждый день. Новые лоты и снижения цен идут первыми (выше).
     backlog_posted = 0
     if not first_run:
-        done = {c.lot.key for c in to_post}
+        done = {c.lot.key for c in to_post} | twins | {l.key for l in overflow}
         offset = sum(1 for v in state.lots.values() if v.get("posted"))
         for lot in pick_backlog(lots, state, env_int("BACKLOG_PER_RUN", 4), offset, exclude=done):
             change = Change("new", lot)
