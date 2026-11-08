@@ -3713,12 +3713,17 @@
    "title": "Հիմք, մակերեսը՝ 221,0 ք․մ. և 0,122 հա հողամաս:"
   },
   "borsa:realty-ԱՄԻՕ-25/16-0dc31aeaca": {
-   "active": false,
+   "active": true,
+   "cat": "other",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-08T18:28:19+00:00",
+   "msg": 187,
+   "posted": true,
+   "posted_at": "2026-11-08T22:28:19+04:00",
    "price": 211849525,
-   "title": "ԱՄԻՕ-25/16) 1, 2 լոտերի վաճառքը՝ որպես մեկ միասնական համալիր"
+   "ru": "Объект",
+   "title": "ԱՄԻՕ-25/16) 1, 2 լոտերի վաճառքը՝ որպես մեկ միասնական համալիր",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱՄԻՕ-25/16-438454c806": {
    "active": false,
@@ -4613,11 +4618,17 @@
   },
   "grav:appartement/anastas-mikoyan": {
    "active": true,
+   "cat": "apartment",
    "first_seen": "2026-11-08T11:23:30+00:00",
-   "last_seen": "2026-11-08T11:23:30+00:00",
-   "posted": false,
+   "last_seen": "2026-11-08T18:28:23+00:00",
+   "mkt": -12,
+   "msg": 188,
+   "posted": true,
+   "posted_at": "2026-11-08T22:28:23+04:00",
    "price": null,
-   "title": "Բնակարան Երևանում"
+   "ru": "Квартира 110 м² · Ереван, Давташен",
+   "title": "Բնակարան Երևանում",
+   "url": "https://www.grav.am/appartement/anastas-mikoyan"
   },
   "grav:appartement/davit-bek-105": {
    "active": true,
@@ -4840,11 +4851,16 @@
   },
   "grav:lands/yerevan": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-11-08T11:23:30+00:00",
-   "last_seen": "2026-11-08T11:23:30+00:00",
-   "posted": false,
+   "last_seen": "2026-11-08T18:28:15+00:00",
+   "msg": 186,
+   "posted": true,
+   "posted_at": "2026-11-08T22:28:15+04:00",
    "price": 74000000,
-   "title": "Հողատարածք Երևանում"
+   "ru": "Участок 611 м² · Ереван, Нор Норк",
+   "title": "Հողատարածք Երևանում",
+   "url": "https://www.grav.am/lands/yerevan"
   },
   "grav:medium-businesss/avazi-hanq": {
    "active": true,
@@ -4952,11 +4968,16 @@
   },
   "grav:small-businesss/kotayk-aramus": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-11-08T11:23:30+00:00",
-   "last_seen": "2026-11-08T11:23:30+00:00",
-   "posted": false,
+   "last_seen": "2026-11-08T18:28:08+00:00",
+   "msg": 185,
+   "posted": true,
+   "posted_at": "2026-11-08T22:28:08+04:00",
    "price": null,
-   "title": "Գործող բիզնես Կոտայքի մարզում"
+   "ru": "Зона отдыха 69 м², участок 1 000 м² · с. Арамус (Котайк)",
+   "title": "Գործող բիզնես Կոտայքի մարզում",
+   "url": "https://www.grav.am/small-businesss/kotayk-aramus"
   },
   "grav:small-businesss/notataracq": {
    "active": true,
@@ -4978,5 +4999,5 @@
  "meta": {
   "digest_week": "2026-W45"
  },
- "updated": "2026-11-08T11:24:17+00:00"
+ "updated": "2026-11-08T18:28:23+00:00"
 }
