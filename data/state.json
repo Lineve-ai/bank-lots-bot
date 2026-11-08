@@ -388,11 +388,16 @@
   },
   "araratbank:1752252046132": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-08T11:24:09+00:00",
+   "msg": 182,
+   "posted": true,
+   "posted_at": "2026-11-08T15:24:09+04:00",
    "price": 32000000,
-   "title": "Լոռու մարզ, համայնք Վանաձոր ք, Տավրոս 19-րդ փողոց 13 բնակելի տուն"
+   "ru": "Дом · Ванадзор (Лори)",
+   "title": "Լոռու մարզ, համայնք Վանաձոր ք, Տավրոս 19-րդ փողոց 13 բնակելի տուն",
+   "url": "https://www.araratbank.am/hy/otarvogh-guyq/mansion/"
   },
   "araratbank:17597494492102": {
    "active": true,
@@ -782,11 +787,16 @@
   },
   "ardshinbank:aragatsotn-d0461979217a": {
    "active": true,
+   "cat": "apartment",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-08T11:24:04+00:00",
+   "msg": 181,
+   "posted": true,
+   "posted_at": "2026-11-08T15:24:04+04:00",
    "price": 1000000,
-   "title": "համայնք Արագածավան, Երկաթուղայինների թաղ. 2 փակուղի 13/1 շենք, թիվ 3 բնակարան - Ծ"
+   "ru": "Квартира · Арагацаван (Арагацотн)",
+   "title": "համայնք Արագածավան, Երկաթուղայինների թաղ. 2 փակուղի 13/1 շենք, թիվ 3 բնակարան - Ծ",
+   "url": "https://ardshinbank.am/Information/aragatsotn?lang=hy"
   },
   "ardshinbank:aragatsotn-d750f9d327ae": {
    "active": true,
@@ -3807,12 +3817,17 @@
    "title": "Տեխնիկական սպասարկման կետ , մակերեսը՝ 503,34 ք․մ և 0,1 հա հողամաս:"
   },
   "borsa:realty-ԱՄԻՕ-26/05-94acd6c055": {
-   "active": false,
+   "active": true,
+   "cat": "other",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-08T11:24:00+00:00",
+   "msg": 180,
+   "posted": true,
+   "posted_at": "2026-11-08T15:24:00+04:00",
    "price": 162000000,
-   "title": "Խաղասրահ՝ 271,37 ք․մ և 25,9 ք․մ․ ընդհանուր արտաքին մակերեսով ինքնակամ կառուցված շինություն:"
+   "ru": "Объект 271,4 м² · Ереван",
+   "title": "Խաղասրահ՝ 271,37 ք․մ և 25,9 ք․մ․ ընդհանուր արտաքին մակերեսով ինքնակամ կառուցված շինություն:",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱՄԻՕ-26/07-acd1df9881": {
    "active": false,
@@ -4509,11 +4524,16 @@
   },
   "borsa:transport-ՏԼԱ 25/15-99517486b6": {
    "active": true,
+   "cat": "car",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-08T11:24:13+00:00",
+   "msg": 183,
+   "posted": true,
+   "posted_at": "2026-11-08T15:24:13+04:00",
    "price": 250000,
-   "title": "Ford Mondeo 2.0"
+   "ru": "Ford Mondeo 2.0 · 2005 г.",
+   "title": "Ford Mondeo 2.0",
+   "url": "https://borsa.am/lots/transport.html?lang=hy"
   },
   "borsa:transport-ՏԼԱ 25/15-b4ac6c9fe3": {
    "active": true,
@@ -4578,6 +4598,110 @@
    "title": "Аукционы золота на 08.11: аукционов — 6, лотов — 266",
    "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
+  "fastbank:gold-day-2026-11-09": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-11-08T11:23:56+00:00",
+   "last_seen": "2026-11-08T11:23:56+00:00",
+   "msg": 179,
+   "posted": true,
+   "posted_at": "2026-11-08T15:23:56+04:00",
+   "price": 13650,
+   "ru": "Аукционы золота на 09.11: аукционов — 6, лотов — 237",
+   "title": "Аукционы золота на 09.11: аукционов — 6, лотов — 237",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
+  },
+  "grav:appartement/anastas-mikoyan": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": null,
+   "title": "Բնակարան Երևանում"
+  },
+  "grav:appartement/davit-bek-105": {
+   "active": true,
+   "cat": "apartment",
+   "first_seen": "2026-11-08T11:23:47+00:00",
+   "last_seen": "2026-11-08T11:23:47+00:00",
+   "msg": 177,
+   "posted": true,
+   "posted_at": "2026-11-08T15:23:47+04:00",
+   "price": 27000000,
+   "ru": "Квартира 57,5 м² · Ереван",
+   "title": "Բնակարան Երևանում",
+   "url": "https://www.grav.am/appartement/davit-bek-105"
+  },
+  "grav:appartement/gyumri": {
+   "active": true,
+   "cat": "apartment",
+   "first_seen": "2026-11-08T11:23:43+00:00",
+   "last_seen": "2026-11-08T11:23:43+00:00",
+   "msg": 176,
+   "posted": true,
+   "posted_at": "2026-11-08T15:23:43+04:00",
+   "price": null,
+   "ru": "Несколько помещений в одном здании (объектов: 10) · Гюмри (Ширак)",
+   "title": "Բնակարան Գյումրիում",
+   "url": "https://www.grav.am/appartement/gyumri"
+  },
+  "grav:appartement/malatia": {
+   "active": true,
+   "cat": "apartment",
+   "first_seen": "2026-11-08T11:23:34+00:00",
+   "last_seen": "2026-11-08T11:23:34+00:00",
+   "mkt": 91,
+   "msg": 174,
+   "posted": true,
+   "posted_at": "2026-11-08T15:23:34+04:00",
+   "price": null,
+   "ru": "Квартира 91 м² · Ереван, Малатия-Себастия",
+   "title": "Բնակարան Մալաթիա-Սեբաստիայում",
+   "url": "https://www.grav.am/appartement/malatia"
+  },
+  "grav:appartement/shengavit": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": 55000000,
+   "title": "Բնակարան Շենգավիթում"
+  },
+  "grav:appartement/tavush": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": null,
+   "title": "Բնակարան Տավուշում"
+  },
+  "grav:appartement/terevan": {
+   "active": true,
+   "cat": "apartment",
+   "first_seen": "2026-11-08T11:23:52+00:00",
+   "last_seen": "2026-11-08T11:23:52+00:00",
+   "msg": 178,
+   "posted": true,
+   "posted_at": "2026-11-08T15:23:52+04:00",
+   "price": null,
+   "ru": "Квартира 105 м², 3-комн. · Ереван",
+   "title": "Բնակարան Երևանում",
+   "url": "https://www.grav.am/appartement/terevan"
+  },
+  "grav:appartement/yerevan": {
+   "active": true,
+   "cat": "apartment",
+   "first_seen": "2026-11-08T11:23:39+00:00",
+   "last_seen": "2026-11-08T11:23:39+00:00",
+   "mkt": 3,
+   "msg": 175,
+   "posted": true,
+   "posted_at": "2026-11-08T15:23:39+04:00",
+   "price": null,
+   "ru": "Квартира 76 м², 3-комн. · Ереван, Кентрон",
+   "title": "Բնակարան Երևանում",
+   "url": "https://www.grav.am/appartement/yerevan"
+  },
   "grav:businesss-sale/business-taracq-ararat": {
    "active": true,
    "first_seen": "2026-11-06T12:27:02+00:00",
@@ -4601,6 +4725,14 @@
    "posted": true,
    "price": null,
    "title": "Բիզնես տարածք Լոռու մարզում"
+  },
+  "grav:car/toyota-lc300": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": 33000000,
+   "title": "Վաճառվում է TOYOTA LC300 3.3 D մակնիշի տրանսպորտային միջոց"
   },
   "grav:cars/iveco-cars": {
    "active": true,
@@ -4681,8 +4813,170 @@
    "posted": true,
    "price": null,
    "title": "Title"
+  },
+  "grav:lands/armavir": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": null,
+   "title": "Հողատարածք Արմավիրում"
+  },
+  "grav:lands/arzni": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": null,
+   "title": "Հողատարածք Աբովյանում"
+  },
+  "grav:lands/jraber": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": null,
+   "title": "Հողատարածք Ջրաբերում"
+  },
+  "grav:lands/yerevan": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": 74000000,
+   "title": "Հողատարածք Երևանում"
+  },
+  "grav:medium-businesss/avazi-hanq": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": null,
+   "title": "Վաճառվում է ավազի հանք"
+  },
+  "grav:medium-businesss/kotayq-": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": null,
+   "title": "Բիզնես տարածք Կոտայքի մարզում"
+  },
+  "grav:medium-businesss/syunik-1/1": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": null,
+   "title": "Բիզնես տարածք Սյունիքում"
+  },
+  "grav:medium-businesss/yerevan-mecarenci": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": null,
+   "title": "Բիզնես տարածք Մալաթիա-Սեբաստիա համայնքում"
+  },
+  "grav:private-house/erebuni-sari-tagh": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": null,
+   "title": "Առանձնատուն Էրեբունիում"
+  },
+  "grav:private-house/erevan-jrvezh": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": null,
+   "title": "Առանձնատուն Ջրվեժում"
+  },
+  "grav:private-house/nver-safaryan-avan": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": null,
+   "title": "Երկու հարկանի տուն Ավանում"
+  },
+  "grav:private-house/vanadzor": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": null,
+   "title": "Առանձնատուն Վանաձորրում"
+  },
+  "grav:private-house/yerevan-avan": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": null,
+   "title": "Առանձնատուն Ավանում"
+  },
+  "grav:private-house/yerevan-tairov": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": null,
+   "title": "Բնակելի տուն Երևանում"
+  },
+  "grav:small-businesss/bagratunyats-69": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": null,
+   "title": "Բիզնես տարածք Բագրատունյաց փ․"
+  },
+  "grav:small-businesss/hanrapetutyan-15": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": null,
+   "title": "Բիզնես տարածք Աբովյանում"
+  },
+  "grav:small-businesss/ijevan-ohanyan": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": null,
+   "title": "Բիզնես տարածք Իջևանում"
+  },
+  "grav:small-businesss/kotayk-aramus": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": null,
+   "title": "Գործող բիզնես Կոտայքի մարզում"
+  },
+  "grav:small-businesss/notataracq": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": null,
+   "title": "Բիզնես տարածք Նորագավիթում"
+  },
+  "grav:small-businesss/tavush-ijevan": {
+   "active": true,
+   "first_seen": "2026-11-08T11:23:30+00:00",
+   "last_seen": "2026-11-08T11:23:30+00:00",
+   "posted": false,
+   "price": null,
+   "title": "Բիզնես տարածք Տավուշում"
   }
  },
- "meta": {},
- "updated": "2026-11-07T18:08:41+00:00"
+ "meta": {
+  "digest_week": "2026-W45"
+ },
+ "updated": "2026-11-08T11:24:17+00:00"
 }
