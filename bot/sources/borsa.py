@@ -12,7 +12,7 @@ from collections import defaultdict
 
 from .. import cba, http
 from ..models import Lot, clean, detect_region, guess_category, parse_price
-from ..ru import building_area, land_area
+from ..ru import building_area, land_area, land_text
 
 SOURCE = "borsa"
 NAME = "Биржа borsa.am"
@@ -61,8 +61,17 @@ _PIECE_UNITS = {"", ".", "-", "հատ", "համալիր", "լոտ", "միավո�
 _M2_UNIT = re.compile(r"ք\s*[.․]?\s*մ|մ2|м2|м²")
 
 
-def _unit_price(r: dict, desc: str, category: str) -> tuple[int | None, int | None, str] | None:
-    """(цена лота, начальная цена, пояснение) с учётом единицы измерения.
+def _short_money(v: float) -> str:
+    """2 487 252 000 -> «≈2,49 млрд ֏», 45 300 000 -> «≈45,3 млн ֏»."""
+    if v >= 1e9:
+        return f"≈{v / 1e9:.2f}".replace(".", ",") + " млрд ֏"
+    if v >= 1e6:
+        return f"≈{v / 1e6:.1f}".replace(".", ",").replace(",0 ", " ") + " млн ֏"
+    return f"{round(v):,}".replace(",", " ") + " ֏"
+
+
+def _unit_price(r: dict, desc: str, category: str) -> tuple[int | None, int | None, str, str] | None:
+    """(цена лота целиком, начальная цена, цена для поста, пояснение) с учётом единицы измерения.
     None — лот не публикуем: аренда или незнакомая единица."""
     unit = clean(r.get("3")).lower()
     current, start = parse_price(r.get("6")), parse_price(r.get("5"))
@@ -74,19 +83,24 @@ def _unit_price(r: dict, desc: str, category: str) -> tuple[int | None, int | No
         return None
     if _M2_UNIT.search(unit):
         area = land_area(desc) if category == "land" else (building_area(desc) or land_area(desc))
-        per_m2 = f"{current:,}".replace(",", " ") + " ֏" if current else ""
+        per_m2 = (f"{current:,}".replace(",", " ") + " ֏ за 1 м²") if current else ""
         if not area:
-            return None, None, f"{per_m2} за 1 м² (площадь в описании не указана)"
-        area_txt = f"{area:,.1f}".replace(",", " ").replace(".", ",").removesuffix(",0")
+            return None, None, per_m2, "Площадь в описании не указана"
+        # Главное в посте — цена за метр: такие участки часто продают и частями.
+        # Цена лота целиком нужна боту, чтобы замечать снижения.
+        whole = "Весь участок" if category == "land" else "Вся площадь"
+        area_txt = land_text(area)            # как в заголовке поста: «12,4 га», «850 м²»
+        parts = " · продаётся целиком или частями" if "առանձին" in desc else ""
         return (round(current * area) if current else None,
                 round(start * area) if start else None,
-                f"На бирже цена указана за 1 м²: {per_m2} × {area_txt} м²")
+                per_m2,
+                f"{whole} {area_txt} — {_short_money(current * area)}{parts}" if current else "")
     if unit in _PIECE_UNITS:
         if unit == "հատ" and qty > 1 and qty.is_integer():
             n = int(qty)
-            return (current * n if current else None, start * n if start else None,
+            return (current * n if current else None, start * n if start else None, "",
                     f"{n} шт. по {current:,} ֏".replace(",", " ") if current else "")
-        return current, start, ""
+        return current, start, "", ""
     print(f"borsa: незнакомая единица измерения «{unit}» — лот пропущен: {clean(desc)[:80]}")
     return None
 
@@ -114,8 +128,8 @@ def parse_items(rows: list[dict], section: str) -> list[Lot]:
         priced = _unit_price(r, desc, category)
         if priced is None:
             continue
-        current, start_price, unit_note = priced
-        if not current and not unit_note:
+        current, start_price, price_text, unit_note = priced
+        if not current and not price_text:
             continue
         seller = _seller(code)
         lots.append(
@@ -132,8 +146,8 @@ def parse_items(rows: list[dict], section: str) -> list[Lot]:
                 description=" · ".join(lines[1:])[:500] if category == "car" else "",
                 url=f"{BASE}/lots/{section}.html?lang=hy",
                 extra={"auction": auction_note, "text": clean(desc),
-                       **({"price_note": unit_note} if unit_note and current else {}),
-                       **({"price_text": unit_note} if unit_note and not current else {})},
+                       **({"price_note": unit_note} if unit_note else {}),
+                       **({"price_text": price_text} if price_text else {})},
             )
         )
     return lots
