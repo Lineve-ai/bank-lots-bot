@@ -9,7 +9,7 @@ import math
 import re
 
 from .. import http
-from ..models import Lot, clean, detect_region, guess_category, parse_price
+from ..models import Lot, clean, detect_region, guess_category, parse_price, refine_category
 
 SOURCE = "amiobank"
 NAME = "АМИО Банк"
@@ -50,7 +50,7 @@ def parse(html: str) -> tuple[list[Lot], int]:
                 source=SOURCE,
                 source_name=NAME,
                 source_id=slug,
-                category=guess_category(f"{title} {desc}"),
+                category=refine_category(guess_category(f"{title} {desc}"), desc),
                 title=title,
                 address=address,
                 region=detect_region(address),

@@ -12,6 +12,7 @@ from collections import defaultdict
 
 from .. import cba, http
 from ..models import Lot, clean, detect_region, guess_category, parse_price
+from ..ru import building_area, land_area
 
 SOURCE = "borsa"
 NAME = "Биржа borsa.am"
@@ -55,6 +56,41 @@ def _hid(*parts: str) -> str:
     return hashlib.md5("|".join(parts).encode()).hexdigest()[:10]
 
 
+# Колонка «Չափ. միավոր» (единица измерения): цена в таблице — за одну единицу.
+_PIECE_UNITS = {"", ".", "-", "հատ", "համալիր", "լոտ", "միավոր", "կոմպլեկտ"}
+_M2_UNIT = re.compile(r"ք\s*[.․]?\s*մ|մ2|м2|м²")
+
+
+def _unit_price(r: dict, desc: str, category: str) -> tuple[int | None, int | None, str] | None:
+    """(цена лота, начальная цена, пояснение) с учётом единицы измерения.
+    None — лот не публикуем: аренда или незнакомая единица."""
+    unit = clean(r.get("3")).lower()
+    current, start = parse_price(r.get("6")), parse_price(r.get("5"))
+    try:
+        qty = float(str(r.get("4") or "1").replace(",", "."))
+    except ValueError:
+        qty = 1.0
+    if "ամիս" in unit or "տարի" in unit:          # аренда за месяц/год — это не продажа
+        return None
+    if _M2_UNIT.search(unit):
+        area = land_area(desc) if category == "land" else (building_area(desc) or land_area(desc))
+        per_m2 = f"{current:,}".replace(",", " ") + " ֏" if current else ""
+        if not area:
+            return None, None, f"{per_m2} за 1 м² (площадь в описании не указана)"
+        area_txt = f"{area:,.1f}".replace(",", " ").replace(".", ",").removesuffix(",0")
+        return (round(current * area) if current else None,
+                round(start * area) if start else None,
+                f"На бирже цена указана за 1 м²: {per_m2} × {area_txt} м²")
+    if unit in _PIECE_UNITS:
+        if unit == "հատ" and qty > 1 and qty.is_integer():
+            n = int(qty)
+            return (current * n if current else None, start * n if start else None,
+                    f"{n} шт. по {current:,} ֏".replace(",", " ") if current else "")
+        return current, start, ""
+    print(f"borsa: незнакомая единица измерения «{unit}» — лот пропущен: {clean(desc)[:80]}")
+    return None
+
+
 def parse_items(rows: list[dict], section: str) -> list[Lot]:
     lots: list[Lot] = []
     for r in rows:
@@ -75,7 +111,12 @@ def parse_items(rows: list[dict], section: str) -> list[Lot]:
         category = SECTIONS.get(section) or guess_category(title.split(",")[0])
         if category == "other":
             category = guess_category(desc)
-        start_price = parse_price(r.get("5"))
+        priced = _unit_price(r, desc, category)
+        if priced is None:
+            continue
+        current, start_price, unit_note = priced
+        if not current and not unit_note:
+            continue
         seller = _seller(code)
         lots.append(
             Lot(
@@ -87,10 +128,12 @@ def parse_items(rows: list[dict], section: str) -> list[Lot]:
                 address=address,
                 region=detect_region(address, desc),
                 price=current,
-                start_price=start_price if start_price and start_price > current else None,
+                start_price=start_price if start_price and current and start_price > current else None,
                 description=" · ".join(lines[1:])[:500] if category == "car" else "",
                 url=f"{BASE}/lots/{section}.html?lang=hy",
-                extra={"auction": auction_note, "text": clean(desc)},
+                extra={"auction": auction_note, "text": clean(desc),
+                       **({"price_note": unit_note} if unit_note and current else {}),
+                       **({"price_text": unit_note} if unit_note and not current else {})},
             )
         )
     return lots

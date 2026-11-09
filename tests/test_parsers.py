@@ -418,3 +418,127 @@ def test_grav_twins_on_exchange_are_not_posted_twice():
     assert toyota.extra["auction_match"]["price"] == 33_000_000   # VIN на grav.am обрезан — всё равно нашли
     assert house.extra["auction_match"]["price"] == 120_000_000
     assert "auction_match" not in lots["appartement/gyumri"].extra
+
+
+# ---------- bot_update_8 ----------
+
+def _row(desc, unit, qty, start, current):
+    return {"0": "ԱԲ- Բ 26/20) ", "1": "1", "2": desc, "3": unit, "4": qty, "5": start, "6": current, "date": "2026-11-06"}
+
+
+def test_borsa_units():
+    """Цена в таблице биржи — за единицу: «1ք.մ.» — за м², «ամիս» — аренда."""
+    land = _row("Հողատարածքներ, մակերեսը՝ 12,43626 հա:\nք․ Երևան, Շենգավիթ, Նորագավիթ թաղամաս",
+                "1ք.մ.", "1", "20000", "20000")
+    rent = _row("Տարածք կայարանի շենքում, մակերեսը՝ 261 ք․մ․:\nՀասցե՝ ք․ Երևան", "ամիս", "1", "593444", "593444")
+    odd = _row("Բնակարան, մակերեսը՝ 76 ք․մ.։\nՀասցե՝ ք․ Երևան", "տոննա", "1", "100", "100")
+    flat = _row("Բնակարան, մակերեսը՝ 76 ք․մ.։\nՀասցե՝ ք․ Երևան", "հատ", "1", "30000000", "25000000")
+    lots = borsa.parse_items([land, rent, odd, flat], "realty")
+    assert len(lots) == 2                         # аренда и незнакомая единица пропущены
+    plot, apt = lots
+    assert plot.category == "land" and plot.price == 2_487_252_000   # 20 000 ֏ × 124 362,6 м²
+    assert "за 1 м²" in plot.extra["price_note"]
+    text = format_post(Change("new", plot))
+    assert "2 487 252 000 ֏" in text and "20 000 ֏ × 124 362,6 м²" in text
+    assert apt.price == 25_000_000 and apt.start_price == 30_000_000
+
+
+def test_amiobank_house_in_apartment_section():
+    """АМИО кладёт частные дома в раздел «Բնակարան» — тип берём из описания."""
+    from bot.models import refine_category
+    desc = ("Վաճառվում է սեփական տուն Մալաթիա-Սեբաստիա համայնքում, ընդհանուր մակերեսը 475 ք.մ.: "
+            "Ունի նաև բնակելի տուն 47.5 ք.մ., օժանդակ շինություն 28 ք.մ., լողավազան 26.8 ք.մ.: "
+            "Հողամասի մակերեսը 1583 ք.մ.:")
+    assert refine_category("apartment", desc) == "house"
+    assert refine_category("apartment", "Բնակարան, 3 սենյակ, 76 ք.մ.") == "apartment"
+    lot = __import__("bot.models", fromlist=["Lot"]).Lot(
+        source="amiobank", source_name="АМИО Банк", source_id="x", category=refine_category("apartment", desc),
+        title="Բնակարան", price=157_500_000, url="https://amiobank.am/x",
+        address="ՀՀ, ք. Երևան, Մալաթիա-Սեբաստիա, Շահումյան, 6-րդ փողոց, 6/1 տուն", region="Ереван", description=desc)
+    text = format_post(Change("new", lot))
+    assert "#дом" in text and "участок 1 583 м²" in text
+    assert "рынка" not in text                    # дома с квартирами не сравниваем
+
+
+def test_ajurd_list_filters():
+    from bot.sources import ajurd
+    cards = ajurd.parse_list(read("ajurd_list_22.html"))
+    assert [c["id"] for c in cards] == ["27690", "27490", "20349", "18607", "27738"]
+    assert cards[1] == {"id": "27490", "title": "Բնակարան, Իջևան", "start": 10_060_200,
+                        "current": 10_160_200, "bids": 1, "round": 4}
+    kept = [c["id"] for c in cards if ajurd.keep(c)]
+    assert kept == ["27690", "27490", "18607"]    # 54-й круг и доля пашни отброшены
+
+
+def test_ajurd_apartment_post():
+    from bot.sources import ajurd
+    card = next(c for c in ajurd.parse_list(read("ajurd_list_22.html")) if c["id"] == "18607")
+    detail = ajurd.parse_detail(read("ajurd_lot_18607.html"))
+    assert detail["end"] == "16.11.2026 14:40" and detail["photo"].endswith("main_17159478856647496da4b54.jpg")
+    lot = ajurd.build_lot(card, detail, "apartment")
+    assert lot.region == "Ереван" and lot.price == 37_503_000 and lot.url.endswith("lot-item?i=18607")
+    text = format_post(Change("new", lot))
+    assert "Квартира 75,5 м², 3-комн. · Ереван, Арабкир" in text
+    assert "հարկ 1/5" in lot.description
+    assert "дешевле рынка на 34%" in text         # 496 728 ֏ за м² против 748 400
+    assert "Самовольная постройка" in text
+    assert "Торги до 16.11.2026 14:40 · 2-й круг торгов" in text
+    assert "harkadir.am" in text and "у банка" not in text
+    assert len(text) and ajurd.keep(card)
+
+
+def test_ajurd_house_car_gold():
+    from bot.sources import ajurd
+    house = ajurd.build_lot({"id": "27753", "title": "Բնակելի տուն, Թալին", "start": 9_030_000,
+                             "current": 9_030_000, "bids": 0, "round": 1},
+                            ajurd.parse_detail(read("ajurd_lot_27753.html")), "house")
+    t = format_post(Change("new", house))
+    assert "Дом 293,7 м², участок 1 255 м² · Талин (Арагацотн)" in t and "Недострой" in t
+    assert "первые торги" in t and "#Арагацотн" in t
+
+    car = ajurd.build_lot({"id": "27737", "title": "Ավտոմեքենա OPEL ASTRA 1.6", "start": 560_000,
+                           "current": 560_000, "bids": 0, "round": 1},
+                          ajurd.parse_detail(read("ajurd_lot_27737.html")), "car")
+    t = format_post(Change("new", car))
+    assert "OPEL ASTRA 1.6 · 1996 г." in t
+    assert "Оценка эксперта: 700 000 ֏ — старт ниже на 20%" in t
+    assert car.extra.get("no_price_tracking")     # дешёвые машины: снижения не публикуем
+
+    gold = ajurd.build_lot({"id": "27723", "title": "Ոսկյա շղթա", "start": 89_100,
+                            "current": 89_600, "bids": 1, "round": 1},
+                           ajurd.parse_detail(read("ajurd_lot_27723.html")), "gold", 50_000.0, "09.11.2026")
+    t = format_post(Change("new", gold))
+    assert "💰 <b>89 100 ֏</b>" in t and "проба 583, 3,4 г" in t
+    assert "от стоимости золота по цене ЦБ" in t and "ставок: 1, сейчас 89 600 ֏" in t
+
+
+def test_ajurd_cache(tmp_path, monkeypatch=None):
+    """Страницы лотов скачиваются один раз; новый круг торгов — перечитываем."""
+    from bot.sources import ajurd
+    calls = []
+
+    class Resp:
+        def __init__(self, text):
+            self.text = text
+
+    def fake_get(url, **kw):
+        calls.append(url)
+        if "section?itm=22" in url and url.endswith("page=1"):
+            return Resp(read("ajurd_list_22.html"))
+        if "lot-item" in url:
+            return Resp(read("ajurd_lot_18607.html"))
+        return Resp("")
+
+    old_get, old_sections = ajurd.http.get, ajurd.SECTIONS
+    ajurd.http.get, ajurd.SECTIONS = fake_get, [(22, 2, "apartment")]
+    try:
+        cache = tmp_path / "ajurd_cache.json"
+        lots = ajurd.fetch(cache)
+        assert [l.source_id for l in lots] == ["27690", "27490", "18607"]
+        details = [u for u in calls if "lot-item" in u]
+        assert len(details) == 3
+        calls.clear()
+        ajurd.fetch(cache)
+        assert not [u for u in calls if "lot-item" in u]   # второй раз — из кэша
+    finally:
+        ajurd.http.get, ajurd.SECTIONS = old_get, old_sections

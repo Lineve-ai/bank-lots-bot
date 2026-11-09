@@ -110,6 +110,18 @@ def guess_category(text: str) -> str:
     return "other"
 
 
+# Раздел сайта говорит «квартира», а в описании продаётся частный дом с участком
+_HOUSE_IN_TEXT = re.compile(r"սեփական տուն|առանձնատուն|առանձնատան|բնակելի տուն|տնամերձ հողամաս")
+
+
+def refine_category(category: str, description: str) -> str:
+    """Тип по описанию важнее типа из раздела сайта (АМИО кладёт дома в «Բնակարան»)."""
+    low = (description or "").lower()
+    if category == "apartment" and _HOUSE_IN_TEXT.search(low) and "բնակարան" not in low:
+        return "house"
+    return category
+
+
 # Красные флажки: что в описании лота стоит знать до покупки.
 # (шаблон, текст предупреждения, для каких категорий; None = для всех)
 _FLAGS = [

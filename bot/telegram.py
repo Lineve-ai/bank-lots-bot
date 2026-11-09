@@ -91,11 +91,14 @@ def _format(change: Change, desc_limit: int) -> str:
         lines.append(f"💰 <b>{money(lot.price)}</b> за всю партию")
     elif gold_mode == "items":
         lines.append(f"💰 от <b>{money(lot.price)}</b> за лот")
+    elif gold_mode == "single":
+        lines.append(f"💰 <b>{money(lot.price)}</b>")
     if gold_mode:
         if extra.get("gold_check"):
             lines.append(e(extra["gold_check"]))
             rate_date = f" на {extra['rate_date']}" if extra.get("rate_date") else ""
-            lines.append(f"<i>Цена золота ЦБ{rate_date}: {money(round(extra['rate']))} за 1 г (999); считаем только изделия без камней</i>")
+            only = "" if gold_mode == "single" else "; считаем только изделия без камней"
+            lines.append(f"<i>Цена золота ЦБ{rate_date}: {money(round(extra['rate']))} за 1 г (999){only}</i>")
         if extra.get("stones"):
             lines.append(f"💎 Есть изделия с бриллиантами: {extra['stones']}")
     elif change.kind == "price_drop" and change.old_price:
@@ -107,6 +110,8 @@ def _format(change: Change, desc_limit: int) -> str:
         lines.append(f"💰 <b>{e(extra['price_text'])}</b>")
     else:
         lines.append(f"💰 <b>{money(lot.price)}</b>")
+    if extra.get("price_note"):
+        lines.append(e(extra["price_note"]))
     match = extra.get("auction_match")
     if match:
         price_txt = f": стартовая цена {money(match.get('price'))}" if match.get("price") else ""
@@ -136,7 +141,7 @@ def _format(change: Change, desc_limit: int) -> str:
         tags.append(REGION_TAGS[lot.region])
     lines.append("")
     lines.append(" ".join(tags))
-    lines.append("<i>Информация с сайта продавца. Проверяйте условия у банка.</i>")
+    lines.append(f"<i>{e(extra.get('footer') or 'Информация с сайта продавца. Проверяйте условия у банка.')}</i>")
     return "\n".join(lines)
 
 
