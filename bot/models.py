@@ -138,8 +138,24 @@ _FLAGS = [
     (r"կոռոզի", "коррозия кузова", ("car",)),
 ]
 
-# Доля земли под многоквартирным домом — это нормально, флажок не нужен
-_SHARED_LAND = re.compile(r"\(?\s*հողամասը\s+ընդհանուր\s+բաժնային\s+սեփականություն[^)]*\)?")
+# Доля земли под многоквартирным домом и доля в общем имуществе дома (подъезд, крыша) —
+# это есть почти у любой квартиры, флажок «продаётся доля» из-за них не нужен
+_SHARED_LAND = re.compile(
+    r"\(?\s*հողամասը\s+ընդհանուր\s+բաժնային\s+սեփականություն[^)]*\)?"
+    r"|ընդհանուր\s+բաժնային\s+սեփականութ[^։:]{0,160}?բաժնեմաս\w*\s*(?:[՝:]|կազմում\s+է)?\s*[\d\s/]*"
+)
+# Продаётся доля: «բաժնեմաս» или «1/2 բաժին», «½ բաժին»
+_SHARE = re.compile(r"բաժնեմաս|(?:\d+\s*/\s*\d+|[½⅓¼¾])\s*(?:-?\s*րդ\s*)?բաժ")
+# В квартире или доме есть дети / зарегистрированы люди — с выселением и проверкой залога больше хлопот
+_MINORS = re.compile(r"անչափահաս|երեխա(?:ն|ներ|յի)?(?![ա-ֆ])|մանկահասակ")
+_RESIDENTS = re.compile(
+    r"(?:հաշվառված|գրանցված|բնակվում|ապրում)\s+(?:է|են)\s+(?:\d+|մեկ|երկու|երեք|չորս|հինգ|վեց)?\s*"
+    r"(?:անձ|քաղաքացի|մարդ|ընտանիք|բնակիչ)"
+)
+SHARE_FLAG = ("продаётся доля, а не объект целиком: пользоваться и распоряжаться "
+              "придётся по договорённости с совладельцами")
+MINORS_FLAG = "среди собственников или жильцов есть дети — уточните, вся ли квартира в залоге"
+RESIDENTS_FLAG = "в объекте зарегистрированы или живут люди — возможны сложности с выселением"
 
 
 def detect_flags(text: str, category: str) -> list[str]:
@@ -150,8 +166,13 @@ def detect_flags(text: str, category: str) -> list[str]:
     for pattern, label, cats in _FLAGS:
         if (cats is None or category in cats) and re.search(pattern, t) and label not in flags:
             flags.append(label)
-    if category != "car" and "բաժնեմաս" in t:
-        flags.append("продаётся доля, а не объект целиком")
+    if category != "car" and _SHARE.search(t):
+        flags.append(SHARE_FLAG)
+    if category in ("apartment", "house", "other"):
+        if _MINORS.search(t):
+            flags.append(MINORS_FLAG)
+        if _RESIDENTS.search(t):
+            flags.append(RESIDENTS_FLAG)
     if "нужен капитальный ремонт" in flags and "нужен ремонт" in flags:
         flags.remove("нужен ремонт")
     return flags

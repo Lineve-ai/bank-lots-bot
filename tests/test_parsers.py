@@ -152,10 +152,11 @@ def test_gold_real_auctions():
 
 
 def test_red_flags():
+    from bot.models import SHARE_FLAG
     from bot.models import detect_flags
     d = json.loads(read("real_descriptions.json"))
     assert detect_flags(d["shared_land"], "apartment") == []          # общая земля дома — норма
-    assert detect_flags(d["half_house"], "house") == ["продаётся доля, а не объект целиком"]
+    assert detect_flags(d["half_house"], "house") == [SHARE_FLAG]
     assert detect_flags(d["selfbuilt"], "commercial") == ["самовольная постройка"]
     assert detect_flags(d["unfinished"], "commercial") == ["недострой"]
     bad = detect_flags(d["car_bad"], "car")
@@ -561,3 +562,16 @@ def test_short_money_in_millions():
     assert _short_money(157_500_000) == "≈158 млн ֏"
     assert _short_money(45_300_000) == "≈45,3 млн ֏"
     assert _short_money(12_000_000) == "≈12 млн ֏"
+
+
+def test_share_children_residents_flags():
+    from bot.models import MINORS_FLAG, RESIDENTS_FLAG, SHARE_FLAG, detect_flags
+    common = ("Բնակարան, 3 սենյակ։ Բազմաբնակարան շենքի ընդհանուր բաժնային սեփականության գույքի նկատմամբ "
+              "սեփականատիրոջ բաժնեմասը կազմում է 4640/24085։ Գույքը ծանրաբեռնված է բանկի օգտին։")
+    assert detect_flags(common, "apartment") == []          # доля в общем имуществе дома — не флажок
+    assert detect_flags("Բնակելի տան 1/2 բաժին, 120 ք.մ.", "house") == [SHARE_FLAG]
+    assert detect_flags("Բնակարանի ½ բաժնեմաս", "apartment") == [SHARE_FLAG]
+    kids = "Սեփականատերերից երկուսը անչափահաս են։ Բնակարանում հաշվառված են 4 անձ։"
+    assert detect_flags(kids, "apartment") == [MINORS_FLAG, RESIDENTS_FLAG]
+    assert detect_flags("շինությունը հաշվառված է որպես ինքնակամ շինություն", "house") == ["самовольная постройка"]
+    assert detect_flags("Ավտոմեքենա, հաշվառված է 2 անձ", "car") == []
