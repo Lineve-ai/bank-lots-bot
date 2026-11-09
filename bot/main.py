@@ -60,6 +60,7 @@ BACKLOG_ORDER = ["apartment", "house", "car", "commercial", "land", "gold", "oth
 def unposted(lots, state) -> list:
     """Лоты, которые сейчас продаются, бот их знает, но ещё не публиковал."""
     return [l for l in lots if (l.price or (l.extra or {}).get("price_text"))
+            and not (l.extra or {}).get("skip_new")
             and state.lots.get(l.key, {}).get("posted") is False]
 
 
@@ -110,7 +111,9 @@ def run() -> int:
         # лоты биржи, которые повторяют объявления grav.am: пост с grav.am лучше (фото, описание),
         # а аукцион упоминается в нём строкой. Снижения цены на бирже всё равно публикуем.
         twins = grav.link_with_auctions(grav_lots, lots)
-    changes = [c for c in state.diff(lots) if not (c.kind == "new" and c.lot.key in twins)]
+    # skip_new: лот сейчас не стоит публиковать как новый (например, торги кончаются сегодня)
+    changes = [c for c in state.diff(lots)
+               if not (c.kind == "new" and (c.lot.key in twins or (c.lot.extra or {}).get("skip_new")))]
     # сначала подешевевшие, потом новые
     changes.sort(key=lambda c: 0 if c.kind == "price_drop" else 1)
 

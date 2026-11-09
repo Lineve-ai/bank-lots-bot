@@ -17,7 +17,7 @@ from __future__ import annotations
 import html as htmllib
 import json
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from .. import cba, http
@@ -42,7 +42,8 @@ SECTIONS = [
 
 MAX_ROUND = 15              # дальше цена не снижается — лот «завис»
 MAX_DETAILS_PER_RUN = 120   # остальные новые лоты подтянутся на следующих запусках
-CHEAP_CAR = 1_500_000       # снижения цены у дешёвых машин не публикуем — их слишком много
+CHEAP_CAR = 1_500_000
+YEREVAN = timezone(timedelta(hours=4))       # снижения цены у дешёвых машин не публикуем — их слишком много
 
 
 def _num(text: str) -> float | None:
@@ -167,6 +168,15 @@ def _summary(category: str, d: dict) -> str:
     return f"{head}. {d['text']}" if head and d["text"] else (head or d["text"])
 
 
+def ends_soon(end: str, now: datetime | None = None, hours: int = 24) -> bool:
+    """Торги заканчиваются меньше чем через сутки — новичкам не успеть зарегистрироваться."""
+    try:
+        moment = datetime.strptime(end, "%d.%m.%Y %H:%M").replace(tzinfo=YEREVAN)
+    except ValueError:
+        return False
+    return moment - (now or datetime.now(timezone.utc)) < timedelta(hours=hours)
+
+
 def _round_text(n: int) -> str:
     if n <= 1:
         return "первые торги"
@@ -206,6 +216,8 @@ def build_lot(card: dict, detail: dict, category: str, gold_rate: float | None =
             from .borsa import _verdict
             extra.update(gold_check=_verdict(price / (weight * probe / 1000 * gold_rate)),
                          rate=gold_rate, rate_date=rate_date)
+    if detail["end"] and ends_soon(detail["end"]):
+        extra["skip_new"] = True          # не публикуем как новинку; вернётся следующим кругом
     if category in ("land", "gold") or (category == "car" and (price or 0) < CHEAP_CAR):
         extra["no_price_tracking"] = True
     return Lot(

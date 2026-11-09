@@ -542,3 +542,12 @@ def test_ajurd_cache(tmp_path, monkeypatch=None):
         assert not [u for u in calls if "lot-item" in u]   # второй раз — из кэша
     finally:
         ajurd.http.get, ajurd.SECTIONS = old_get, old_sections
+
+
+def test_ajurd_ends_soon():
+    from datetime import datetime, timezone
+    from bot.sources import ajurd
+    now = datetime(2026, 11, 9, 9, 0, tzinfo=timezone.utc)          # 13:00 в Ереване
+    assert ajurd.ends_soon("09.11.2026 15:05", now)
+    assert not ajurd.ends_soon("16.11.2026 15:05", now)
+    assert not ajurd.ends_soon("", now)
