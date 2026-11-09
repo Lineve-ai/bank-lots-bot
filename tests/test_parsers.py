@@ -440,7 +440,7 @@ def test_borsa_units():
     assert plot.category == "land" and plot.price == 2_487_252_000   # 20 000 ֏ × 124 362,6 м²
     text = format_post(Change("new", plot))
     assert "💰 <b>20 000 ֏ за 1 м²</b>" in text
-    assert "Весь участок 12,4 га — ≈2,49 млрд ֏ · продаётся целиком или частями" in text
+    assert "Весь участок 12,4 га — ≈2 487 млн ֏ · продаётся целиком или частями" in text
     assert "Ереван, Шенгавит" in text
     assert apt.price == 25_000_000 and apt.start_price == 30_000_000
 
@@ -553,3 +553,11 @@ def test_ajurd_ends_soon():
     assert ajurd.ends_soon("09.11.2026 15:05", now)
     assert not ajurd.ends_soon("16.11.2026 15:05", now)
     assert not ajurd.ends_soon("", now)
+
+
+def test_short_money_in_millions():
+    from bot.sources.borsa import _short_money
+    assert _short_money(2_487_252_000) == "≈2 487 млн ֏"
+    assert _short_money(157_500_000) == "≈158 млн ֏"
+    assert _short_money(45_300_000) == "≈45,3 млн ֏"
+    assert _short_money(12_000_000) == "≈12 млн ֏"
