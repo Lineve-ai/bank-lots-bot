@@ -42,11 +42,16 @@
   },
   "ajurd:26610": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
+   "last_seen": "2026-11-09T23:05:54+00:00",
+   "msg": 209,
+   "posted": true,
+   "posted_at": "2026-11-10T03:05:54+04:00",
    "price": 995564,
-   "title": "Բնակելի տուն, Կախակն"
+   "ru": "Дом 84,1 м², участок 9 500 м² · Кахакн (Гегаркуник)",
+   "title": "Բնակելի տուն, Կախակն",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26610"
   },
   "ajurd:26641": {
    "active": true,
@@ -409,7 +414,7 @@
    "title": "Ավտոմեքենա BMW 525 I"
   },
   "ajurd:27619": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-09T13:00:00+00:00",
    "last_seen": "2026-11-09T13:00:00+00:00",
    "posted": false,
@@ -466,11 +471,16 @@
   },
   "ajurd:27672": {
    "active": true,
+   "cat": "apartment",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
+   "last_seen": "2026-11-09T23:05:49+00:00",
+   "msg": 208,
+   "posted": true,
+   "posted_at": "2026-11-10T03:05:49+04:00",
    "price": 6750000,
-   "title": "Բնակարան, Քաջարան"
+   "ru": "Квартира 53,7 м² · Каджаран (Сюник)",
+   "title": "Բնակարան, Քաջարան",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27672"
   },
   "ajurd:27683": {
    "active": true,
@@ -589,11 +599,16 @@
   },
   "ajurd:27716": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
+   "last_seen": "2026-11-09T23:05:41+00:00",
+   "msg": 206,
+   "posted": true,
+   "posted_at": "2026-11-10T03:05:41+04:00",
    "price": 26100,
-   "title": "Ոսկյա մատանի"
+   "ru": "Ոսկյա մատանի",
+   "title": "Ոսկյա մատանի",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27716"
   },
   "ajurd:27717": {
    "active": true,
@@ -4391,12 +4406,17 @@
    "title": "Գլխավոր մասնաշենք, մակերեսը՝ 2092,49 ք․մ․, 193,54 ք․մ․ հանք անցում, 461,85 ք․մ․ հանքանյութի պահեստ, 12,41 ք․մ․ էլ-ենթակա"
   },
   "borsa:realty-ԱՄԻՕ-24/18-6c7a470fd3": {
-   "active": false,
+   "active": true,
+   "cat": "other",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-09T23:05:45+00:00",
+   "msg": 207,
+   "posted": true,
+   "posted_at": "2026-11-10T03:05:45+04:00",
    "price": 292752000,
-   "title": "Շարժական գույք (300 անվանում)"
+   "ru": "Объект",
+   "title": "Շարժական գույք (300 անվանում)",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱՄԻՕ-24/18-e110d12b58": {
    "active": false,
@@ -5460,6 +5480,19 @@
    "title": "Аукционы золота на 10.11: аукционов — 6, лотов — 280",
    "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
+  "fastbank:gold-day-2026-11-11": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-11-09T23:05:36+00:00",
+   "last_seen": "2026-11-09T23:05:36+00:00",
+   "msg": 205,
+   "posted": true,
+   "posted_at": "2026-11-10T03:05:36+04:00",
+   "price": 14700,
+   "ru": "Аукционы золота на 11.11: аукционов — 6, лотов — 311",
+   "title": "Аукционы золота на 11.11: аукционов — 6, лотов — 311",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
+  },
   "grav:appartement/anastas-mikoyan": {
    "active": true,
    "cat": "apartment",
@@ -5859,5 +5892,5 @@
  "meta": {
   "digest_week": "2026-W45"
  },
- "updated": "2026-11-09T13:01:08+00:00"
+ "updated": "2026-11-09T23:05:54+00:00"
 }
