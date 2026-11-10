@@ -293,11 +293,16 @@
   },
   "ajurd:27225": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
+   "last_seen": "2026-11-10T20:34:59+00:00",
+   "msg": 226,
+   "posted": true,
+   "posted_at": "2026-11-11T00:34:59+04:00",
    "price": 597872,
-   "title": "Անասնագոմ, Լուսակունք"
+   "ru": "Коммерческая недвижимость 48,5 м², участок 850 м² · с. Лусакаунк (Гегаркуник)",
+   "title": "Անասնագոմ, Լուսակունք",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27225"
   },
   "ajurd:27227": {
    "active": true,
@@ -703,11 +708,16 @@
   },
   "ajurd:27717": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
+   "last_seen": "2026-11-10T20:35:08+00:00",
+   "msg": 228,
+   "posted": true,
+   "posted_at": "2026-11-11T00:35:08+04:00",
    "price": 52200,
-   "title": "Ոսկյա մատանի"
+   "ru": "Ոսկյա մատանի",
+   "title": "Ոսկյա մատանի",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27717"
   },
   "ajurd:27718": {
    "active": true,
@@ -786,11 +796,16 @@
   },
   "ajurd:27739": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
+   "last_seen": "2026-11-10T20:35:03+00:00",
+   "msg": 227,
+   "posted": true,
+   "posted_at": "2026-11-11T00:35:03+04:00",
    "price": 375000,
-   "title": "Հողամաս, Գորիս"
+   "ru": "Участок 27 м² · Горис (Сюник)",
+   "title": "Հողամաս, Գորիս",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27739"
   },
   "ajurd:27741": {
    "active": true,
@@ -4258,12 +4273,17 @@
    "title": "Արտադրամաս, մակերեսը՝ 40,7 ք.մ., 6,76 ք․մ․ շինություն, 5,3 ք․մ․ շինություն, 12,92 ք․մ․ շինություն, 10,64 ք․մ․ շինություն"
   },
   "borsa:realty-ԱԲ- Բ 22/13-286c75e992": {
-   "active": false,
+   "active": true,
+   "cat": "other",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-10T20:35:12+00:00",
+   "msg": 229,
+   "posted": true,
+   "posted_at": "2026-11-11T00:35:12+04:00",
    "price": 393000000,
-   "title": "ԱԲ- Բ 22/13) 1.1 և 1.2 լոտերի վաճառքը՝ որպես մեկ միասնական համալիր."
+   "ru": "Объект",
+   "title": "ԱԲ- Բ 22/13) 1.1 և 1.2 լոտերի վաճառքը՝ որպես մեկ միասնական համալիր.",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱԲ- Բ 23/6-9abb49c7e2": {
    "active": false,
@@ -5701,6 +5721,19 @@
    "title": "Аукционы золота на 11.11: аукционов — 6, лотов — 311",
    "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
+  "fastbank:gold-day-2026-11-12": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-11-10T20:34:55+00:00",
+   "last_seen": "2026-11-10T20:34:55+00:00",
+   "msg": 225,
+   "posted": true,
+   "posted_at": "2026-11-11T00:34:55+04:00",
+   "price": 8050,
+   "ru": "Аукционы золота на 12.11: аукционов — 6, лотов — 229",
+   "title": "Аукционы золота на 12.11: аукционов — 6, лотов — 229",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
+  },
   "grav:appartement/anastas-mikoyan": {
    "active": true,
    "cat": "apartment",
@@ -6100,5 +6133,5 @@
  "meta": {
   "digest_week": "2026-W45"
  },
- "updated": "2026-11-10T12:48:06+00:00"
+ "updated": "2026-11-10T20:35:12+00:00"
 }
