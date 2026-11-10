@@ -83,11 +83,17 @@ def parse_lots(html: str) -> tuple[str, list[dict]]:
         num = card.select_one(".list-item")
         title = card.select_one("h6.title")
         cat = clean(title.get_text()) if title else ""
+        # «Վերագնահատված N» — банк сам помечает лот, выставленный повторно после переоценки
+        over = card.select_one(".overrated")
+        over_n = re.search(r"Վերագնահատված\s*(\d+)", over.get_text()) if over else None
+        bids = card.select_one(".total-bids")
         lots.append({
             "id": int(re.search(r"lot-details/(\d+)", link["href"]).group(1)),
             "num": clean(num.get_text()).replace("Լոտ N", "").strip() if num else "",
             "category": CATEGORY_RU.get(cat, cat),
             "price": parse_price(amount.get_text()) or 0,
+            "reappraised": int(over_n.group(1)) if over_n else 0,
+            "bids": int(re.sub(r"\D", "", bids.get_text()) or 0) if bids else 0,
         })
     return condition, lots
 
@@ -106,6 +112,17 @@ def parse_detail(html: str) -> dict | None:
         "per_gram": int(m.group(2).replace(",", "")),
         "stones": "ադամանդ" in text.split("Լոտի մեջ")[0].lower(),
     }
+
+
+def parse_composition(html: str) -> str:
+    """Состав лота — «583:1.1» или «583:12.35+750:3.1». Отпечаток, чтобы узнать лот под новым номером."""
+    box = _soup(html).select_one(".product-details-content")
+    if not box:
+        return ""
+    text = clean(box.get_text(" "))
+    part = text.split("ըստ հարգերի", 1)[-1].split("փոխակերպված", 1)[0]
+    pairs = sorted((int(p), float(w)) for p, w in re.findall(r"(\d{3})\s*-\s*(\d+(?:\.\d+)?)\s*գրամ", part))
+    return "+".join(f"{p}:{w:g}" for p, w in pairs)
 
 
 def ratio_text(ratios: list[float]) -> str:
@@ -191,5 +208,12 @@ def fetch(now: datetime | None = None) -> list[Lot]:
     if any(not a["lots"] for a in auctions) and now.hour < 12:
         return []
     rate, rate_date = cba.gold_rate()
+    # Тихий журнал лотов: переоценивает ли банк непроданное и дешевеет ли оно. Без постов.
+    try:
+        from . import fastbank_log
+        fastbank_log.record(day, auctions, rate,
+                            lambda lot_id: http.get(f"{BASE}/hy/gold-auction/lot-details/{lot_id}").text)
+    except Exception as exc:
+        print(f"fastbank журнал: ошибка {exc}")
     post = build_day_post(day, auctions, rate, rate_date)
     return [post] if post else []

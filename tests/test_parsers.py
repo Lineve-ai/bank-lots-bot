@@ -644,3 +644,24 @@ def test_ajurd_results_site_down():
     def boom(i):
         raise OSError("timeout")
     assert R.update(data, {}, boom) == 0 and "1" in data["tracking"]
+
+
+def test_fastbank_log(tmp_path):
+    from datetime import datetime
+    from bot.sources import fastbank_gold as fg, fastbank_log as fl
+    cond, lots = fg.parse_lots(read("fast_lots_3898.html"))
+    assert [l["reappraised"] for l in lots][:2] == [1, 1] and lots[0]["bids"] == 0
+    _, fresh = fg.parse_lots(read("fast_lots_3894.html"))
+    assert fresh[0]["reappraised"] == 0
+    assert fg.parse_composition(read("fast_detail_169574.html")) == "583:2.7"
+    pages = {"169574": read("fast_detail_169574.html"), "169357": read("fast_detail_169357.html")}
+    auctions = [{"id": 3898, "condition": cond, "lots": lots[:1]}, {"id": 3894, "condition": "", "lots": fresh[:1]}]
+    log = tmp_path / "fb.json"
+    assert fl.record(datetime(2026, 11, 7), auctions, 46787.0, pages.__getitem__, log) == 2
+    data = fl.load(log)
+    assert data["lots"]["169574"]["pct_cba"] == 107.8 and data["lots"]["169357"]["pct_cba"] == 100.1
+    text = fl.summary(data)
+    assert "впервые: 1 лотов, цена за грамм — медиана 100% от ЦБ" in text
+    assert "переоценён 1 раз: 1 лотов, цена за грамм — медиана 108% от ЦБ" in text
+    # второй запуск: страницы уже открыты — не открываем снова
+    assert fl.record(datetime(2026, 11, 7), auctions, 46787.0, pages.__getitem__, log) == 0
