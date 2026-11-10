@@ -8,33 +8,22 @@ jobs:
     steps:
       - run: |
           cat > p.py <<'PY'
-          import re, sys, urllib.request
+          import re, urllib.request
           def get(u):
               r = urllib.request.urlopen(urllib.request.Request("https://www.ajurd.am/" + u, headers={"User-Agent": "Mozilla/5.0"}), timeout=40)
               return r.geturl(), re.sub(r"\s+", " ", r.read().decode("utf-8", "replace"))
-          for u in ["announcements/expired", "announcements/expired?page=2", "announcements/pending", "hy/announcements/expired?itm=35&l=1"]:
-              url, h = get(u)
-              found = re.search(r"Գտնվել է\s*\d+", h)
-              cards = re.findall(r'<div class="auction-item-3">.*?(?=<div class="auction-item-3">|<div class="pagination|$)', h)
-              print("=====", u, "->", url, len(h), found.group(0) if found else None, "cards", len(cards))
-              pag = sorted(set(re.findall(r'href="([^"]*page=\d+[^"]*)"', h)))[:4]
-              print("PAG", pag)
-              forms = re.findall(r'<select name="[^"]+"', h)[:10]
-              print("FORMS", forms)
-              for c in cards[:3]:
-                  print("CARD", c[:1800])
-          for i in ["27743"]:
+          for i in ["27490", "27729", "27723"]:
               url, h = get("lot-item?i=" + i)
-              s = h.find('<div class="lotInfo">'); e = h.find("</table>", s)
-              print("===== LOT", i, url); print(h[s:e + 8][:3500])
-          url, h = get("announcements/expired")
-          ids = re.findall(r"lot-item\?i=(\d+)", h)
-          if ids:
-              url, h = get("lot-item?i=" + ids[0])
-              s = h.find('<div class="lotInfo">'); e = h.find("</table>", s)
-              print("===== EXPIRED LOT", ids[0]); print(h[s:e + 8][:3000])
-              b = h.find("view_bid"); print("BIDLINK", h[b - 200:b + 300])
-              js = re.findall(r'<script[^>]*src="([^"]*function[^"]*)"', h); print("JS", js)
+              s = h.find('<ul class="lotInfoUl">'); e = h.find("</ul>", s)
+              print("===== LOT", i, url, "|", re.sub(r"<[^>]+>", " ", h[s:e])[:600])
+              for w in ["Վաճառված", "վաճառվել", "Հաղթող", "Ավարտված", "Չկայացած", "Կասեցված", "Ավարտվել"]:
+                  if w in h: print("   has", w, h[h.find(w)-150:h.find(w)+150])
+          for u in ["report", "direct-sold", "hy/announcements/expired"]:
+              url, h = get(u)
+              print("=====", u, url, len(h))
+              m = h.find('class="pagination'); print("PAGIN", h[m:m+900] if m > 0 else None)
+              s = h.find('<div class="lotWrapper'); 
+              body = re.sub(r"<[^>]+>", " ", h[h.find("</header>"):])
+              print("TEXT", re.sub(r"\s+", " ", body)[:2500])
           PY
           python3 p.py
-          curl -sSL -A "Mozilla/5.0" https://www.ajurd.am/components/com_auction/access/js/function.js?v=2 | tr -s ' \n' ' ' | grep -o '.\{0,200\}view_bid.\{0,600\}' | head -3
