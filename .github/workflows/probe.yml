@@ -1,0 +1,21 @@
+name: probe-ajurd
+on:
+  push:
+    branches: [probe-ajurd]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          mkdir out
+          UA='Mozilla/5.0 (compatible; bank-lots-bot)'
+          for u in "announcements/expired" "announcements/expired?page=2" "announcements/pending" "announcements/expired?itm=35&l=1" "announcements/section?itm=35&l=1&type=expired"; do
+            f="out/$(echo "$u" | tr '/?&=' '____').html"
+            curl -sS -m 30 -A "$UA" "https://www.ajurd.am/$u" -o "$f" -w "$u %{http_code} %{size_download}\n"
+          done
+          curl -sS -m 30 -A "$UA" "https://www.ajurd.am/lot-item?i=27743" -o out/lot_27743.html -w "27743 %{http_code}\n"
+          curl -sS -m 30 -A "$UA" "https://www.ajurd.am/lot-item?i=26100" -o out/lot_26100.html -w "26100 %{http_code}\n"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ajurd
+          path: out
