@@ -7,15 +7,34 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          mkdir out
-          UA='Mozilla/5.0 (compatible; bank-lots-bot)'
-          for u in "announcements/expired" "announcements/expired?page=2" "announcements/pending" "announcements/expired?itm=35&l=1" "announcements/section?itm=35&l=1&type=expired"; do
-            f="out/$(echo "$u" | tr '/?&=' '____').html"
-            curl -sS -m 30 -A "$UA" "https://www.ajurd.am/$u" -o "$f" -w "$u %{http_code} %{size_download}\n"
-          done
-          curl -sS -m 30 -A "$UA" "https://www.ajurd.am/lot-item?i=27743" -o out/lot_27743.html -w "27743 %{http_code}\n"
-          curl -sS -m 30 -A "$UA" "https://www.ajurd.am/lot-item?i=26100" -o out/lot_26100.html -w "26100 %{http_code}\n"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ajurd
-          path: out
+          cat > p.py <<'PY'
+          import re, sys, urllib.request
+          def get(u):
+              r = urllib.request.urlopen(urllib.request.Request("https://www.ajurd.am/" + u, headers={"User-Agent": "Mozilla/5.0"}), timeout=40)
+              return r.geturl(), re.sub(r"\s+", " ", r.read().decode("utf-8", "replace"))
+          for u in ["announcements/expired", "announcements/expired?page=2", "announcements/pending", "hy/announcements/expired?itm=35&l=1"]:
+              url, h = get(u)
+              found = re.search(r"Գտնվել է\s*\d+", h)
+              cards = re.findall(r'<div class="auction-item-3">.*?(?=<div class="auction-item-3">|<div class="pagination|$)', h)
+              print("=====", u, "->", url, len(h), found.group(0) if found else None, "cards", len(cards))
+              pag = sorted(set(re.findall(r'href="([^"]*page=\d+[^"]*)"', h)))[:4]
+              print("PAG", pag)
+              forms = re.findall(r'<select name="[^"]+"', h)[:10]
+              print("FORMS", forms)
+              for c in cards[:3]:
+                  print("CARD", c[:1800])
+          for i in ["27743"]:
+              url, h = get("lot-item?i=" + i)
+              s = h.find('<div class="lotInfo">'); e = h.find("</table>", s)
+              print("===== LOT", i, url); print(h[s:e + 8][:3500])
+          url, h = get("announcements/expired")
+          ids = re.findall(r"lot-item\?i=(\d+)", h)
+          if ids:
+              url, h = get("lot-item?i=" + ids[0])
+              s = h.find('<div class="lotInfo">'); e = h.find("</table>", s)
+              print("===== EXPIRED LOT", ids[0]); print(h[s:e + 8][:3000])
+              b = h.find("view_bid"); print("BIDLINK", h[b - 200:b + 300])
+              js = re.findall(r'<script[^>]*src="([^"]*function[^"]*)"', h); print("JS", js)
+          PY
+          python3 p.py
+          curl -sSL -A "Mozilla/5.0" https://www.ajurd.am/components/com_auction/access/js/function.js?v=2 | tr -s ' \n' ' ' | grep -o '.\{0,200\}view_bid.\{0,600\}' | head -3
