@@ -2,11 +2,52 @@
  "lots": {
   "ajurd:18607": {
    "active": true,
+   "cat": "apartment",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
+   "last_seen": "2026-11-10T12:48:00+00:00",
+   "mkt": -34,
+   "msg": 223,
+   "posted": true,
+   "posted_at": "2026-11-10T16:48:00+04:00",
    "price": 37503000,
-   "title": "ԲՆԱԿԱՐԱՆ, ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ"
+   "ru": "Квартира 75,5 м², 3-комн. · Ереван, Арабкир",
+   "title": "ԲՆԱԿԱՐԱՆ, ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=18607"
+  },
+  "ajurd:22489": {
+   "active": true,
+   "first_seen": "2026-11-10T12:46:57+00:00",
+   "last_seen": "2026-11-10T12:46:57+00:00",
+   "posted": false,
+   "price": 41478750,
+   "title": "ԲՆԱԿԵԼԻ ՏՈՒՆ, ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ"
+  },
+  "ajurd:22490": {
+   "active": true,
+   "cat": "house",
+   "first_seen": "2026-11-10T12:47:48+00:00",
+   "last_seen": "2026-11-10T12:47:48+00:00",
+   "msg": 220,
+   "posted": true,
+   "posted_at": "2026-11-10T16:47:48+04:00",
+   "price": 27114750,
+   "ru": "Дом 38,1 м², участок 61 м² · Ереван, Кентрон",
+   "title": "ԲՆԱԿԵԼԻ ՏՈՒՆ, ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=22490"
+  },
+  "ajurd:26318": {
+   "active": true,
+   "cat": "apartment",
+   "first_seen": "2026-11-10T12:47:26+00:00",
+   "last_seen": "2026-11-10T12:47:26+00:00",
+   "mkt": -42,
+   "msg": 216,
+   "posted": true,
+   "posted_at": "2026-11-10T16:47:26+04:00",
+   "price": 31417500,
+   "ru": "Квартира 72,4 м², 2-комн. · Ереван, Арабкир",
+   "title": "ԲՆԱԿԱՐԱՆ, ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26318"
   },
   "ajurd:26398": {
    "active": true,
@@ -77,6 +118,14 @@
    "price": 101674,
    "title": "Բեռնատար ավտոմեքենա IZH 27151"
   },
+  "ajurd:26703": {
+   "active": true,
+   "first_seen": "2026-11-10T12:46:57+00:00",
+   "last_seen": "2026-11-10T12:46:57+00:00",
+   "posted": false,
+   "price": 485780,
+   "title": "Ավտոմեքենա SUBARU FORESTER 2.0"
+  },
   "ajurd:26754": {
    "active": true,
    "first_seen": "2026-11-09T13:00:00+00:00",
@@ -143,11 +192,16 @@
   },
   "ajurd:26935": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
+   "last_seen": "2026-11-10T12:48:06+00:00",
+   "msg": 224,
+   "posted": true,
+   "posted_at": "2026-11-10T16:48:06+04:00",
    "price": 1487463,
-   "title": "Բնակելի տուն, Սոթք"
+   "ru": "Дом 97,5 м², участок 2 077 м² · с. Сотк (Гегаркуник)",
+   "title": "Բնակելի տուն, Սոթք",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26935"
   },
   "ajurd:26938": {
    "active": true,
@@ -406,7 +460,7 @@
    "title": "Բեռնատար ավտոմեքենա VOLKSWAGEN CADDY 1.4 D"
   },
   "ajurd:27609": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-09T13:00:00+00:00",
    "last_seen": "2026-11-09T13:00:00+00:00",
    "posted": false,
@@ -481,6 +535,14 @@
    "ru": "Квартира 53,7 м² · Каджаран (Сюник)",
    "title": "Բնակարան, Քաջարան",
    "url": "https://www.ajurd.am/hy/lot-item?i=27672"
+  },
+  "ajurd:27678": {
+   "active": true,
+   "first_seen": "2026-11-10T12:46:57+00:00",
+   "last_seen": "2026-11-10T12:46:57+00:00",
+   "posted": false,
+   "price": 457200,
+   "title": "Ավտոմեքենա VAZ 21099"
   },
   "ajurd:27683": {
    "active": true,
@@ -557,6 +619,14 @@
    "title": "Բնակարան, Վայք",
    "url": "https://www.ajurd.am/hy/lot-item?i=27696"
   },
+  "ajurd:27699": {
+   "active": true,
+   "first_seen": "2026-11-10T12:46:57+00:00",
+   "last_seen": "2026-11-10T12:46:57+00:00",
+   "posted": false,
+   "price": 15120000,
+   "title": "Ավտոմեքենա LIXIANG L7 PRO"
+  },
   "ajurd:27702": {
    "active": true,
    "first_seen": "2026-11-09T13:00:00+00:00",
@@ -573,6 +643,14 @@
    "price": 3600000,
    "title": "Բեռնատար ավտոմեքենա FORD TRANSIT 2.2TD"
   },
+  "ajurd:27704": {
+   "active": true,
+   "first_seen": "2026-11-10T12:46:57+00:00",
+   "last_seen": "2026-11-10T12:46:57+00:00",
+   "posted": false,
+   "price": 2315250,
+   "title": "Հողամաս, Զորավան"
+  },
   "ajurd:27708": {
    "active": true,
    "first_seen": "2026-11-09T13:00:00+00:00",
@@ -580,6 +658,19 @@
    "posted": false,
    "price": 15255000,
    "title": "Բնակելի տուն, Վանաշեն"
+  },
+  "ajurd:27709": {
+   "active": true,
+   "cat": "house",
+   "first_seen": "2026-11-10T12:47:41+00:00",
+   "last_seen": "2026-11-10T12:47:41+00:00",
+   "msg": 219,
+   "posted": true,
+   "posted_at": "2026-11-10T16:47:41+04:00",
+   "price": 13972500,
+   "ru": "Дом 273,9 м², участок 1 116 м² · с. Норатус (Гегаркуник)",
+   "title": "Բնակելի տուն, Նորատուս",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27709"
   },
   "ajurd:27711": {
    "active": true,
@@ -618,13 +709,26 @@
    "price": 52200,
    "title": "Ոսկյա մատանի"
   },
+  "ajurd:27718": {
+   "active": true,
+   "first_seen": "2026-11-10T12:46:57+00:00",
+   "last_seen": "2026-11-10T12:46:57+00:00",
+   "posted": false,
+   "price": 4000000,
+   "title": "Ավտոմեքենա FORD TRANSIT 2.4 TD"
+  },
   "ajurd:27720": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
+   "last_seen": "2026-11-10T12:47:52+00:00",
+   "msg": 221,
+   "posted": true,
+   "posted_at": "2026-11-10T16:47:52+04:00",
    "price": 44100,
-   "title": "Ոսկյա մատանի"
+   "ru": "Ոսկյա մատանի",
+   "title": "Ոսկյա մատանի",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27720"
   },
   "ajurd:27721": {
    "active": true,
@@ -704,6 +808,19 @@
    "price": 13936000,
    "title": "Անասնաշենք, Տափերական"
   },
+  "ajurd:27745": {
+   "active": true,
+   "cat": "house",
+   "first_seen": "2026-11-10T12:47:37+00:00",
+   "last_seen": "2026-11-10T12:47:37+00:00",
+   "msg": 218,
+   "posted": true,
+   "posted_at": "2026-11-10T16:47:37+04:00",
+   "price": 10612500,
+   "ru": "Дом 175,4 м² · Даларик (Армавир)",
+   "title": "Բնակելի տուն, Դալարիկ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27745"
+  },
   "ajurd:27748": {
    "active": true,
    "first_seen": "2026-11-09T13:00:00+00:00",
@@ -761,6 +878,19 @@
    "posted": false,
    "price": 14710817,
    "title": "Բնակելի տուն, Արթիկ"
+  },
+  "ajurd:27782": {
+   "active": true,
+   "cat": "house",
+   "first_seen": "2026-11-10T12:47:32+00:00",
+   "last_seen": "2026-11-10T12:47:32+00:00",
+   "msg": 217,
+   "posted": true,
+   "posted_at": "2026-11-10T16:47:32+04:00",
+   "price": 30900000,
+   "ru": "Дом 340 м², участок 1 122 м² · Гораван (Арарат)",
+   "title": "Բնակելի տուն, Գոռավան",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27782"
   },
   "amiobank:02ef7405-d867-4781-a910-1bbd9bb8dbc9": {
    "active": true,
@@ -3758,12 +3888,25 @@
    "title": "Аукцион золотых украшений (лотов: 220) — продаются по отдельности"
   },
   "borsa:gold-ԱԳԿ-165-223": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-09T13:00:00+00:00",
    "last_seen": "2026-11-09T13:00:00+00:00",
    "posted": false,
    "price": 7233,
    "title": "Аукцион золотых украшений (лотов: 223) — продаются по отдельности"
+  },
+  "borsa:gold-ԱԳԿ-165-225": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-11-10T12:47:20+00:00",
+   "last_seen": "2026-11-10T12:47:20+00:00",
+   "msg": 215,
+   "posted": true,
+   "posted_at": "2026-11-10T16:47:20+04:00",
+   "price": 7233,
+   "ru": "Аукцион золотых украшений (лотов: 161) — продаются по отдельности",
+   "title": "Аукцион золотых украшений (лотов: 161) — продаются по отдельности",
+   "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:gold-ԱԳԿ-2026-10-22": {
    "active": false,
@@ -3925,6 +4068,14 @@
    "price": 81647480,
    "title": "Аукцион золотых украшений, 1 предм."
   },
+  "borsa:gold-ԿՎԲ-26.11-26.11": {
+   "active": true,
+   "first_seen": "2026-11-10T12:46:57+00:00",
+   "last_seen": "2026-11-10T12:46:57+00:00",
+   "posted": false,
+   "price": 81510,
+   "title": "Аукцион золотых украшений (лотов: 21) — продаются по отдельности"
+  },
   "borsa:gold-ՀԷԲ-2026-10-27": {
    "active": false,
    "first_seen": "2026-10-27T09:53:19+00:00",
@@ -4012,6 +4163,19 @@
    "posted": true,
    "price": 30086498,
    "title": "Партия золотых украшений (лотов: 42) — продаётся только целиком"
+  },
+  "borsa:gold-ՎՏԲ-26.1823-26.1858": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-11-10T12:47:16+00:00",
+   "last_seen": "2026-11-10T12:47:16+00:00",
+   "msg": 214,
+   "posted": true,
+   "posted_at": "2026-11-10T16:47:16+04:00",
+   "price": 23384548,
+   "ru": "Партия золотых украшений (лотов: 35) — продаётся только целиком",
+   "title": "Партия золотых украшений (лотов: 35) — продаётся только целиком",
+   "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:realty-ԱԲ 19/12-87ba6b354f": {
    "active": false,
@@ -4278,12 +4442,12 @@
    "active": true,
    "cat": "commercial",
    "drop": 10,
-   "drop_at": "2026-11-09T17:00:04+04:00",
+   "drop_at": "2026-11-10T16:47:01+04:00",
    "first_seen": "2026-10-27T09:53:15+00:00",
-   "last_seen": "2026-11-09T13:00:04+00:00",
-   "msg": 189,
+   "last_seen": "2026-11-10T12:47:01+00:00",
+   "msg": 210,
    "posted": true,
-   "price": 31394385,
+   "price": 28254947,
    "ru": "Коммерческая недвижимость 68,9 м², участок 212 м² · Ереван, Арабкир",
    "title": "Տարածք, մակերեսը՝ 68,9 ք․մ, 34,2 ք․մ․ ինքնակամ կառուցված շինություն և 0,02116 հա հողամաս:",
    "url": "https://borsa.am/lots/realty.html?lang=hy"
@@ -4374,12 +4538,17 @@
    "title": "Պանսիոնատ, մակերեսը՝ 8557,36 ք.մ. և 0,64 հա հողամաս:"
   },
   "borsa:realty-ԱՄԻՕ-24/17-4afc63e139": {
-   "active": false,
+   "active": true,
+   "cat": "other",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-10T12:47:56+00:00",
+   "msg": 222,
+   "posted": true,
+   "posted_at": "2026-11-10T16:47:56+04:00",
    "price": 309510000,
-   "title": "ԱՄԻՕ-24/17) 1, 2 - վաճառքը՝ որպես մեկ միասնական համալիր"
+   "ru": "Объект",
+   "title": "ԱՄԻՕ-24/17) 1, 2 - վաճառքը՝ որպես մեկ միասնական համալիր",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱՄԻՕ-24/17-59d7b84812": {
    "active": false,
@@ -5160,8 +5329,21 @@
    "title": "Автомобиль грузопассажирский MITSUBISHI-L200/ Բեռնամարդատար MITSUBISHI-L200, Инвентарный номер объекта- 51010050, VIN- M",
    "url": "https://borsa.am/lots/transport.html?lang=hy"
   },
-  "borsa:transport-ՀԿԵ 26/5/2-a48d513dfc": {
+  "borsa:transport-ՀԿԵ 26/5/2-7cb3d47fe9": {
    "active": true,
+   "cat": "car",
+   "first_seen": "2026-11-10T12:47:09+00:00",
+   "last_seen": "2026-11-10T12:47:09+00:00",
+   "msg": 212,
+   "posted": true,
+   "posted_at": "2026-11-10T16:47:09+04:00",
+   "price": 3150000,
+   "ru": "Прицеп фургон Fruehauf ONCR 39-327 SEMITRAILER / Կիսակցորդ Ֆուրգոն Fruehauf ONCR 39-327 SE",
+   "title": "Прицеп фургон Fruehauf ONCR 39-327 SEMITRAILER / Կիսակցորդ Ֆուրգոն Fruehauf ONCR 39-327 SEMITRAILER, Инвентарный номер о",
+   "url": "https://borsa.am/lots/transport.html?lang=hy"
+  },
+  "borsa:transport-ՀԿԵ 26/5/2-a48d513dfc": {
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-09T13:00:23+00:00",
    "last_seen": "2026-11-09T13:00:23+00:00",
@@ -5174,7 +5356,7 @@
    "url": "https://borsa.am/lots/transport.html?lang=hy"
   },
   "borsa:transport-ՀԿԵ 26/5/2-a60f557c14": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-09T13:00:20+00:00",
    "last_seen": "2026-11-09T13:00:20+00:00",
@@ -5184,6 +5366,19 @@
    "price": 3150000,
    "ru": "Прицеп фургон Fruehauf ONCR 39-327 SEMITRAILER / Կիսակցորդ Ֆուրգոն Fruehauf ONCR 39-327 SE",
    "title": "Прицеп фургон Fruehauf ONCR 39-327 SEMITRAILER / Կիսակցորդ Ֆուրգոն Fruehauf ONCR 39-327 SEMITRAILER , VIN- XMH0NCR003NF6",
+   "url": "https://borsa.am/lots/transport.html?lang=hy"
+  },
+  "borsa:transport-ՀԿԵ 26/5/2-cf80efe751": {
+   "active": true,
+   "cat": "car",
+   "first_seen": "2026-11-10T12:47:12+00:00",
+   "last_seen": "2026-11-10T12:47:12+00:00",
+   "msg": 213,
+   "posted": true,
+   "posted_at": "2026-11-10T16:47:12+04:00",
+   "price": 1350000,
+   "ru": "Прицеп контейнеровоз Blumhardt SAL 40.27/136E SEMITRAILER / Կիսակցորդ կոնտեյներատար Blumha",
+   "title": "Прицеп контейнеровоз Blumhardt SAL 40.27/136E SEMITRAILER / Կիսակցորդ կոնտեյներատար Blumhardt SAL 40.27/136E SEMITRAILER",
    "url": "https://borsa.am/lots/transport.html?lang=hy"
   },
   "borsa:transport-ՀԿՑ 21/1-046ef2e41a": {
@@ -5281,6 +5476,19 @@
    "posted": true,
    "price": 2550000,
    "title": "HYUNDAI ELANTRA 2.0 I"
+  },
+  "borsa:transport-ՄԳՈւ 26/13-d56c672aaf": {
+   "active": true,
+   "cat": "car",
+   "first_seen": "2026-11-10T12:47:05+00:00",
+   "last_seen": "2026-11-10T12:47:05+00:00",
+   "msg": 211,
+   "posted": true,
+   "posted_at": "2026-11-10T16:47:05+04:00",
+   "price": 5870000,
+   "ru": "CADILLAC XT5 LUXURY 3.6 · 2016 г.",
+   "title": "CADILLAC XT5 LUXURY 3.6",
+   "url": "https://borsa.am/lots/transport.html?lang=hy"
   },
   "borsa:transport-ՄԿ 26/4-1ca9bb4ab2": {
    "active": true,
@@ -5892,5 +6100,5 @@
  "meta": {
   "digest_week": "2026-W45"
  },
- "updated": "2026-11-09T23:05:54+00:00"
+ "updated": "2026-11-10T12:48:06+00:00"
 }
