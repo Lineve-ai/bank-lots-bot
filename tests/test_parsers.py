@@ -536,12 +536,12 @@ def test_ajurd_cache(tmp_path, monkeypatch=None):
     ajurd.http.get, ajurd.SECTIONS = fake_get, [(22, 2, "apartment")]
     try:
         cache = tmp_path / "ajurd_cache.json"
-        lots = ajurd.fetch(cache)
+        lots = ajurd.fetch(cache, tmp_path / "res.json")
         assert [l.source_id for l in lots] == ["27690", "27490", "18607"]
         details = [u for u in calls if "lot-item" in u]
         assert len(details) == 3
         calls.clear()
-        ajurd.fetch(cache)
+        ajurd.fetch(cache, tmp_path / "res.json")
         assert not [u for u in calls if "lot-item" in u]   # второй раз — из кэша
     finally:
         ajurd.http.get, ajurd.SECTIONS = old_get, old_sections
@@ -572,3 +572,75 @@ def test_share_flag():
     assert detect_flags("Բնակելի տան 1/2 բաժին, 120 ք.մ.", "house") == [SHARE_FLAG]
     assert detect_flags("Բնակարանի ½ բաժնեմաս", "apartment") == [SHARE_FLAG]
     assert detect_flags("շինությունը հաշվառված է որպես ինքնակամ շինություն", "house") == ["самовольная постройка"]
+
+
+# ---------- итоги торгов ajurd.am (страницы — как на сайте 10.11.2026) ----------
+
+def _lot_page(items: str) -> str:
+    return f'<div class="lotInfo"> <h1>x</h1> <ul class="lotInfoUl"> {items} </ul> <table></table>'
+
+
+def _li_html(label, value, link=False):
+    span = f'<span>{value}</span>'
+    if link:
+        span = f'<a data-id="1" id="view_bid"> {span}</a>'
+    return f'<li><i class="fas"></i> <strong>{label}</strong> {span}</li>'
+
+
+PAGE_RELISTED = _lot_page(_li_html("Առաջարկներ", "17 առաջարկ", True) + _li_html("Մեկնարկային գին", "10,060,200 դրամ")
+                          + _li_html("Ընթացիկ առաջարկ", "11,760,200 դրամ") + _li_html("Սկիզբը:", "17-11-2026 15:19")
+                          + _li_html("Աճուրդ:", "4"))
+PAGE_WITHDRAWN = _lot_page(_li_html("Առաջարկներ", "0 առաջարկ") + _li_html("Մեկնարկային գին", "6,895,003 դրամ")
+                           + _li_html("Ընթացիկ առաջարկ", "6,895,003 դրամ") + _li_html("Աճուրդ:", "1")
+                           + _li_html("Լոտացուցակից հանման պատճառը:", "Կատարողական վարույթը կարճվել է"))
+PAGE_SOLD_GOLD = _lot_page(_li_html("Առաջարկներ", "6 առաջարկ", True) + _li_html("Գնահատման գին", "99,000 դրամ")
+                           + _li_html("Մեկնարկային գին", "89,100 դրամ") + _li_html("Ընթացիկ առաջարկ", "101,600 դրամ")
+                           + _li_html("Սկիզբը/Ավարտը:", "02-11-2026 12:37 / 12-11-2026 12:37") + _li_html("Աճուրդ:", "1"))
+PAGE_NO_BIDS = _lot_page(_li_html("Առաջարկներ", "0 առաջարկ") + _li_html("Մեկնարկային գին", "2,832,000 դրամ")
+                         + _li_html("Ընթացիկ առաջարկ", "2,832,000 դրամ") + _li_html("Սկիզբը:", "12-11-2026 14:58")
+                         + _li_html("Աճուրդ:", "1"))
+
+
+def test_ajurd_outcomes():
+    from datetime import datetime, timezone
+    from bot.sources.ajurd_results import parse_outcome
+    after = datetime(2026, 11, 13, 9, 0, tzinfo=timezone.utc)
+    before = datetime(2026, 11, 10, 9, 0, tzinfo=timezone.utc)
+    assert parse_outcome(PAGE_RELISTED, after)["outcome"] == "relisted"
+    w = parse_outcome(PAGE_WITHDRAWN, after)
+    assert w["outcome"] == "withdrawn" and "կարճվել" in w["reason"]
+    s = parse_outcome(PAGE_SOLD_GOLD, after)
+    assert s["outcome"] == "sold" and s["final"] == 101_600 and s["bids"] == 6
+    assert parse_outcome(PAGE_SOLD_GOLD, before)["outcome"] == "active"
+    assert parse_outcome(PAGE_NO_BIDS, after)["outcome"] == "no_bids"
+
+
+def test_ajurd_results_update():
+    from datetime import datetime, timezone
+    from bot.sources import ajurd_results as R
+    now = datetime(2026, 11, 13, 9, 0, tzinfo=timezone.utc)
+    data = {"tracking": {}, "done": []}
+    gold = {"category": "gold", "title": "Ոսկյա շղթա", "start": 89_100, "current": 89_600, "bids": 1,
+            "round": 1, "appraisal": 99_000, "end": "12.11.2026 12:37", "weight": 3.4, "probe": 583.0}
+    flat = {"category": "apartment", "title": "Բնակարան, Իջևան", "start": 10_060_200, "current": 10_160_200,
+            "bids": 1, "round": 4, "area": 60.0}
+    R.update(data, {"27723": gold, "27490": flat}, lambda i: "", 47_648.0, now)
+    assert set(data["tracking"]) == {"27723", "27490"} and not data["done"]
+    pages = {"27723": PAGE_SOLD_GOLD, "27490": PAGE_RELISTED}
+    assert R.update(data, {}, pages.__getitem__, 47_648.0, now) == 2
+    assert not data["tracking"]
+    sold = next(d for d in data["done"] if d["id"] == "27723")
+    assert sold["outcome"] == "sold" and sold["final_pct_start"] == 114.0
+    assert sold["start_pct_metal"] == 94.3 and sold["final_pct_metal"] == 107.6   # 3,4 г × 0,583 × 47 648 ֏
+    text = R.summary(data)
+    assert "gold: sold 1" in text and "медиана 107.6%" in text
+
+
+def test_ajurd_results_site_down():
+    from bot.sources import ajurd_results as R
+    data = {"tracking": {"1": {"category": "car", "title": "x", "start": 1, "current": 1, "bids": 0, "round": 1}},
+            "done": []}
+
+    def boom(i):
+        raise OSError("timeout")
+    assert R.update(data, {}, boom) == 0 and "1" in data["tracking"]

@@ -261,8 +261,10 @@ def fetch_cards(itm: int, level: int) -> list[dict]:
     return cards
 
 
-def fetch(cache_path: Path = CACHE_PATH) -> list[Lot]:
+def fetch(cache_path: Path = CACHE_PATH, results_path: Path | None = None) -> list[Lot]:
+    from . import ajurd_results
     cache = _load_cache(cache_path)
+    active: dict = {}
     fresh: dict = {}
     lots: list[Lot] = []
     fetched = 0
@@ -290,6 +292,16 @@ def fetch(cache_path: Path = CACHE_PATH) -> list[Lot]:
                 else:
                     detail = dict(detail, end="")   # дата окончания устарела — не показываем
             fresh[card["id"]] = detail
+            active[card["id"]] = ajurd_results.snapshot(card, detail, category)
             lots.append(build_lot(card, detail, category, rate, rate_date))
     _save_cache(cache_path, fresh)   # лоты, которые сняли с торгов, из кэша уходят
+    # Итоги торгов: тихо, без постов. Ошибка здесь не должна мешать публикации.
+    try:
+        rpath = results_path or ajurd_results.RESULTS_PATH
+        data = ajurd_results.load(rpath)
+        n = ajurd_results.update(data, active, lambda i: http.get(f"{BASE}/lot-item?i={i}").text, rate)
+        ajurd_results.save(data, rpath)
+        print(f"ajurd итоги: записано {n}, отслеживается {len(data['tracking'])}, всего итогов {len(data['done'])}")
+    except Exception as exc:
+        print(f"ajurd итоги: ошибка {exc}")
     return lots
