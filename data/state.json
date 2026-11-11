@@ -117,11 +117,16 @@
   },
   "ajurd:26672": {
    "active": true,
+   "cat": "car",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
+   "last_seen": "2026-11-11T20:20:02+00:00",
+   "msg": 247,
+   "posted": true,
+   "posted_at": "2026-11-12T00:20:02+04:00",
    "price": 101674,
-   "title": "Բեռնատար ավտոմեքենա IZH 27151"
+   "ru": "Բեռնատար ավտոմեքենա IZH 27151 · 1990 г.",
+   "title": "Բեռնատար ավտոմեքենա IZH 27151",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26672"
   },
   "ajurd:26703": {
    "active": true,
@@ -247,11 +252,16 @@
   },
   "ajurd:26999": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
+   "last_seen": "2026-11-11T20:19:57+00:00",
+   "msg": 246,
+   "posted": true,
+   "posted_at": "2026-11-12T00:19:57+04:00",
    "price": 3164257,
-   "title": "Բնակելի տուն, Խնձորեսկ"
+   "ru": "Дом 272,7 м², участок 1 840 м² · Сюник",
+   "title": "Բնակելի տուն, Խնձորեսկ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26999"
   },
   "ajurd:27007": {
    "active": true,
@@ -295,11 +305,16 @@
   },
   "ajurd:27168": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
+   "last_seen": "2026-11-11T20:20:06+00:00",
+   "msg": 248,
+   "posted": true,
+   "posted_at": "2026-11-12T00:20:06+04:00",
    "price": 8635917,
-   "title": "Տարածք, Կապան"
+   "ru": "Магазин 18,4 м² · Капан (Сюник)",
+   "title": "Տարածք, Կապան",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27168"
   },
   "ajurd:27225": {
    "active": true,
@@ -894,11 +909,16 @@
   },
   "ajurd:27726": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
+   "last_seen": "2026-11-11T20:20:10+00:00",
+   "msg": 249,
+   "posted": true,
+   "posted_at": "2026-11-12T00:20:10+04:00",
    "price": 1992000,
-   "title": "Հողամաս, Բամբակաշատ"
+   "ru": "Участок 990 м² · Армавир",
+   "title": "Հողամաս, Բամբակաշատ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27726"
   },
   "ajurd:27728": {
    "active": true,
@@ -923,7 +943,7 @@
    "title": "Ավտոմեքենա OPEL ASTRA 1.6"
   },
   "ajurd:27739": {
-   "active": true,
+   "active": false,
    "cat": "land",
    "first_seen": "2026-11-09T13:00:00+00:00",
    "last_seen": "2026-11-10T20:35:03+00:00",
@@ -5964,6 +5984,19 @@
    "title": "Аукционы золота на 12.11: аукционов — 6, лотов — 229",
    "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
+  "fastbank:gold-day-2026-11-13": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-11-11T20:19:53+00:00",
+   "last_seen": "2026-11-11T20:19:53+00:00",
+   "msg": 245,
+   "posted": true,
+   "posted_at": "2026-11-12T00:19:53+04:00",
+   "price": 13650,
+   "ru": "Аукционы золота на 13.11: аукционов — 6, лотов — 217",
+   "title": "Аукционы золота на 13.11: аукционов — 6, лотов — 217",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
+  },
   "grav:appartement/anastas-mikoyan": {
    "active": true,
    "cat": "apartment",
@@ -6363,5 +6396,5 @@
  "meta": {
   "digest_week": "2026-W45"
  },
- "updated": "2026-11-11T12:01:10+00:00"
+ "updated": "2026-11-11T20:20:10+00:00"
 }

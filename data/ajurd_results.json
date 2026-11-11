@@ -55,6 +55,34 @@
    "round": 2,
    "start": 68917500,
    "title": "ԲՆԱԿԵԼԻ ՏՈՒՆ, ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ"
+  },
+  {
+   "appraisal": null,
+   "area": 26.7,
+   "bids": 0,
+   "category": "land",
+   "checked": "2026-11-11",
+   "city": "Սյունիք",
+   "community": "Գորիս",
+   "current": 375000,
+   "end": "16.11.2026 14:33",
+   "final": 375000,
+   "id": "27739",
+   "last_seen": "2026-11-11",
+   "next_start_price": null,
+   "outcome": "withdrawn",
+   "raw": {
+    "bids": "0 առաջարկ",
+    "current": "375,000 դրամ",
+    "dates": "",
+    "reason": "Կատարման ենթակա ակտի կատարումը տարաժամկետվել է",
+    "round": "1",
+    "start": "375,000 դրամ"
+   },
+   "reason": "Կատարման ենթակա ակտի կատարումը տարաժամկետվել է",
+   "round": 1,
+   "start": 375000,
+   "title": "Հողամաս, Գորիս"
   }
  ],
  "tracking": {
@@ -1450,20 +1478,6 @@
    "round": 1,
    "start": 560000,
    "title": "Ավտոմեքենա OPEL ASTRA 1.6"
-  },
-  "27739": {
-   "appraisal": null,
-   "area": 26.7,
-   "bids": 0,
-   "category": "land",
-   "city": "Սյունիք",
-   "community": "Գորիս",
-   "current": 375000,
-   "end": "16.11.2026 14:33",
-   "last_seen": "2026-11-11",
-   "round": 1,
-   "start": 375000,
-   "title": "Հողամաս, Գորիս"
   },
   "27741": {
    "appraisal": 13503170,
