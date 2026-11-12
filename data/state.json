@@ -252,11 +252,16 @@
   },
   "ajurd:26838": {
    "active": true,
+   "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
+   "last_seen": "2026-11-12T20:56:43+00:00",
+   "msg": 265,
+   "posted": true,
+   "posted_at": "2026-11-13T00:56:43+04:00",
    "price": 90378,
-   "title": "Ավտոմեքենա VAZ 2109"
+   "ru": "VAZ 2109 · 1988 г.",
+   "title": "Ավտոմեքենա VAZ 2109",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26838"
   },
   "ajurd:26848": {
    "active": true,
@@ -324,11 +329,16 @@
   },
   "ajurd:26892": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
+   "last_seen": "2026-11-12T20:56:39+00:00",
+   "msg": 264,
+   "posted": true,
+   "posted_at": "2026-11-13T00:56:39+04:00",
    "price": 1329773,
-   "title": "Բնակելի տուն, Սարիգյուղ"
+   "ru": "Дом 154,6 м², участок 736 м² · Саригюг (Тавуш)",
+   "title": "Բնակելի տուն, Սարիգյուղ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26892"
   },
   "ajurd:26900": {
    "active": true,
@@ -1480,11 +1490,16 @@
   },
   "ajurd:27743": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-11-11T12:00:06+00:00",
-   "last_seen": "2026-11-11T12:00:06+00:00",
-   "posted": false,
+   "last_seen": "2026-11-12T20:56:29+00:00",
+   "msg": 262,
+   "posted": true,
+   "posted_at": "2026-11-13T00:56:29+04:00",
    "price": 300000,
-   "title": "Ոսկյա մատանի (ջարդոն)"
+   "ru": "Ոսկյա մատանի (ջարդոն)",
+   "title": "Ոսկյա մատանի (ջարդոն)",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27743"
   },
   "ajurd:27744": {
    "active": false,
@@ -3625,11 +3640,16 @@
   },
   "ardshinbank:syunik-b7cb03295075": {
    "active": true,
+   "cat": "apartment",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-12T20:56:33+00:00",
+   "msg": 263,
+   "posted": true,
+   "posted_at": "2026-11-13T00:56:33+04:00",
    "price": 6000000,
-   "title": "համայնք Սիսիան,Իսրայել Օրի 9 շենք, 7/1 բնակարան"
+   "ru": "Квартира · Сисиан (Сюник)",
+   "title": "համայնք Սիսիան,Իսրայել Օրի 9 շենք, 7/1 բնակարան",
+   "url": "https://ardshinbank.am/Information/syunik?lang=hy"
   },
   "ardshinbank:syunik-c4d1ab5316ae": {
    "active": true,
@@ -6556,6 +6576,19 @@
    "title": "Аукционы золота на 13.11: аукционов — 6, лотов — 217",
    "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
+  "fastbank:gold-day-2026-11-14": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-11-12T20:56:24+00:00",
+   "last_seen": "2026-11-12T20:56:24+00:00",
+   "msg": 261,
+   "posted": true,
+   "posted_at": "2026-11-13T00:56:24+04:00",
+   "price": 1000,
+   "ru": "Аукционы золота на 14.11: аукционов — 6, лотов — 263",
+   "title": "Аукционы золота на 14.11: аукционов — 6, лотов — 263",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
+  },
   "grav:appartement/anastas-mikoyan": {
    "active": true,
    "cat": "apartment",
@@ -6955,5 +6988,5 @@
  "meta": {
   "digest_week": "2026-W45"
  },
- "updated": "2026-11-12T12:54:36+00:00"
+ "updated": "2026-11-12T20:56:43+00:00"
 }

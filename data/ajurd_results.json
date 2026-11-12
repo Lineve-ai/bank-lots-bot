@@ -2294,11 +2294,11 @@
   "27685": {
    "appraisal": 1379400,
    "area": null,
-   "bids": 0,
+   "bids": 1,
    "category": "car",
    "city": "",
    "community": "",
-   "current": 993168,
+   "current": 1003168,
    "end": "13.11.2026 14:59",
    "last_seen": "2026-11-12",
    "round": 2,
