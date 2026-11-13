@@ -608,6 +608,34 @@
    "round": 2,
    "start": 1296000,
    "title": "Ավտոմեքենա NISSAN TEANA 2.3"
+  },
+  {
+   "appraisal": 830000,
+   "area": null,
+   "bids": 34,
+   "category": "car",
+   "checked": "2026-11-13",
+   "city": "",
+   "community": "",
+   "current": 278000,
+   "end": "13.11.2026 14:54",
+   "final": 278000,
+   "id": "26876",
+   "last_seen": "2026-11-13",
+   "next_start_price": 231522,
+   "outcome": "relisted",
+   "raw": {
+    "bids": "34 առաջարկ",
+    "current": "278,000 դրամ",
+    "dates": "23-11-2026 16:21",
+    "reason": "",
+    "round": "12",
+    "start": "231,522 դրամ"
+   },
+   "reason": "",
+   "round": 12,
+   "start": 231522,
+   "title": "Ավտոմեքենա VAZ 21093"
   }
  ],
  "tracking": {
@@ -1058,20 +1086,6 @@
    "round": 13,
    "start": 429294,
    "title": "Ավտոմեքենա MITSUBISHI COLT PLUS 1․5"
-  },
-  "26876": {
-   "appraisal": 830000,
-   "area": null,
-   "bids": 34,
-   "category": "car",
-   "city": "",
-   "community": "",
-   "current": 278000,
-   "end": "13.11.2026 14:54",
-   "last_seen": "2026-11-13",
-   "round": 12,
-   "start": 231522,
-   "title": "Ավտոմեքենա VAZ 21093"
   },
   "26877": {
    "appraisal": 4500000,
