@@ -125,11 +125,16 @@
   },
   "ajurd:26606": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
+   "last_seen": "2026-11-13T12:22:04+00:00",
+   "msg": 274,
+   "posted": true,
+   "posted_at": "2026-11-13T16:22:04+04:00",
    "price": 308837,
-   "title": "Հողամաս, Սիսիան"
+   "ru": "Участок 600 м² · Сисиан (Сюник)",
+   "title": "Հողամաս, Սիսիան",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26606"
   },
   "ajurd:26610": {
    "active": true,
@@ -358,11 +363,16 @@
   },
   "ajurd:26920": {
    "active": true,
+   "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
+   "last_seen": "2026-11-13T12:21:55+00:00",
+   "msg": 272,
+   "posted": true,
+   "posted_at": "2026-11-13T16:21:55+04:00",
    "price": 112971,
-   "title": "Ավտոմեքենա OPEL VECTRA 1.8"
+   "ru": "OPEL VECTRA 1.8 · 1994 г.",
+   "title": "Ավտոմեքենա OPEL VECTRA 1.8",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26920"
   },
   "ajurd:26933": {
    "active": true,
@@ -432,11 +442,16 @@
   },
   "ajurd:26987": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
+   "last_seen": "2026-11-13T12:22:00+00:00",
+   "msg": 273,
+   "posted": true,
+   "posted_at": "2026-11-13T16:22:00+04:00",
    "price": 1234049,
-   "title": "ՀԱՆԳՍՏԻ ՏՆԱԿ, ՍԵՎԱՆ"
+   "ru": "Коммерческая недвижимость 47 м², участок 54 м² · Севан (Гегаркуник)",
+   "title": "ՀԱՆԳՍՏԻ ՏՆԱԿ, ՍԵՎԱՆ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26987"
   },
   "ajurd:26997": {
    "active": true,
@@ -565,11 +580,16 @@
   },
   "ajurd:27147": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
+   "last_seen": "2026-11-13T12:21:50+00:00",
+   "msg": 271,
+   "posted": true,
+   "posted_at": "2026-11-13T16:21:50+04:00",
    "price": 2025887,
-   "title": "Բնակելի տուն, Քաջարան"
+   "ru": "Дом 68,2 м², участок 900 м² · Каджаран (Сюник)",
+   "title": "Բնակելի տուն, Քաջարան",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27147"
   },
   "ajurd:27154": {
    "active": true,
@@ -753,6 +773,19 @@
    "posted": false,
    "price": 330674,
    "title": "Ավտոմեքենա VAZ 2106"
+  },
+  "ajurd:27385": {
+   "active": true,
+   "cat": "house",
+   "first_seen": "2026-11-13T12:21:32+00:00",
+   "last_seen": "2026-11-13T12:21:32+00:00",
+   "msg": 268,
+   "posted": true,
+   "posted_at": "2026-11-13T16:21:32+04:00",
+   "price": 6317909,
+   "ru": "Дом 218 м², участок 611 м² · Армавир",
+   "title": "Բնակելի տուն, Արմավիր",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27385"
   },
   "ajurd:27388": {
    "active": true,
@@ -1049,7 +1082,7 @@
    "title": "ԲՆԱԿԵԼԻ ՏՈՒՆ, ԵՐԵՎԱՆ, ԷՐԵԲՈՒՆԻ"
   },
   "ajurd:27631": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-09T13:00:00+00:00",
    "last_seen": "2026-11-09T13:00:00+00:00",
    "posted": false,
@@ -1205,7 +1238,7 @@
    "title": "Բնակելի տուն, Ոսկեհատ"
   },
   "ajurd:27685": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-09T13:00:00+00:00",
    "last_seen": "2026-11-09T13:00:00+00:00",
    "posted": false,
@@ -1213,7 +1246,7 @@
    "title": "Ավտոմեքենա BMW 320 CI"
   },
   "ajurd:27687": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-09T13:00:00+00:00",
    "last_seen": "2026-11-09T13:00:00+00:00",
    "posted": false,
@@ -1221,7 +1254,7 @@
    "title": "Ավտոմեքենա OPEL VECTRA 1.6"
   },
   "ajurd:27689": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-09T13:00:00+00:00",
    "last_seen": "2026-11-09T13:00:00+00:00",
    "posted": false,
@@ -1243,7 +1276,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27690"
   },
   "ajurd:27692": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-09T13:00:00+00:00",
    "last_seen": "2026-11-09T13:00:00+00:00",
    "posted": false,
@@ -1432,6 +1465,19 @@
    "price": 89100,
    "title": "Ոսկյա շղթա"
   },
+  "ajurd:27724": {
+   "active": true,
+   "cat": "car",
+   "first_seen": "2026-11-13T12:21:40+00:00",
+   "last_seen": "2026-11-13T12:21:40+00:00",
+   "msg": 269,
+   "posted": true,
+   "posted_at": "2026-11-13T16:21:40+04:00",
+   "price": 1040000,
+   "ru": "VAZ 211440 · 2010 г.",
+   "title": "Ավտոմեքենա VAZ 211440",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27724"
+  },
   "ajurd:27726": {
    "active": true,
    "cat": "land",
@@ -1588,6 +1634,19 @@
    "price": 14710817,
    "title": "Բնակելի տուն, Արթիկ"
   },
+  "ajurd:27779": {
+   "active": true,
+   "cat": "house",
+   "first_seen": "2026-11-13T12:21:28+00:00",
+   "last_seen": "2026-11-13T12:21:28+00:00",
+   "msg": 267,
+   "posted": true,
+   "posted_at": "2026-11-13T16:21:28+04:00",
+   "price": 15386250,
+   "ru": "Дом 109,8 м², участок 434 м² · Абовян (Котайк)",
+   "title": "Բնակելի տուն, Աբովյան",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27779"
+  },
   "ajurd:27782": {
    "active": true,
    "cat": "house",
@@ -1600,6 +1659,19 @@
    "ru": "Дом 340 м², участок 1 122 м² · Гораван (Арарат)",
    "title": "Բնակելի տուն, Գոռավան",
    "url": "https://www.ajurd.am/hy/lot-item?i=27782"
+  },
+  "ajurd:27783": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-11-13T12:21:45+00:00",
+   "last_seen": "2026-11-13T12:21:45+00:00",
+   "msg": 270,
+   "posted": true,
+   "posted_at": "2026-11-13T16:21:45+04:00",
+   "price": 408600,
+   "ru": "Ոսկյա շղթա",
+   "title": "Ոսկյա շղթա",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27783"
   },
   "amiobank:02ef7405-d867-4781-a910-1bbd9bb8dbc9": {
    "active": true,
@@ -5865,6 +5937,19 @@
    "price": 121250000,
    "title": "Բնակարան, մակերեսը՝ 110.3 ք.մ. և 114.7 ք.մ. մակերեսով ինքնակամ ձեղնահարկ:"
   },
+  "borsa:realty-ՍԱԲԿ Ֆ 26/1-48f94bb1fb": {
+   "active": true,
+   "cat": "other",
+   "first_seen": "2026-11-13T12:21:23+00:00",
+   "last_seen": "2026-11-13T12:21:23+00:00",
+   "msg": 266,
+   "posted": true,
+   "posted_at": "2026-11-13T16:21:23+04:00",
+   "price": 640000,
+   "ru": "Объект 317,3 м² · Ереван, Шенгавит",
+   "title": "Շինություն, մակերեսը՝ 317,3 ք․մ․: Նշված է մեկ ամսվա վարձավճարի մեկնարկային գինը: Վարձակալության պայմանագրի ժամկետը՝ առնվ",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
+  },
   "borsa:realty-ՏԼԱ 25/15-00a989b0d7": {
    "active": false,
    "first_seen": "2026-11-04T20:30:39+00:00",
@@ -6988,5 +7073,5 @@
  "meta": {
   "digest_week": "2026-W45"
  },
- "updated": "2026-11-12T20:56:43+00:00"
+ "updated": "2026-11-13T12:22:04+00:00"
 }
