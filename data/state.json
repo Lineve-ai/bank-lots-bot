@@ -410,11 +410,16 @@
   },
   "ajurd:26940": {
    "active": true,
+   "cat": "car",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
+   "last_seen": "2026-11-14T11:36:02+00:00",
+   "msg": 282,
+   "posted": true,
+   "posted_at": "2026-11-14T15:36:02+04:00",
    "price": 141215,
-   "title": "Ավտոմեքենա VAZ 21099"
+   "ru": "VAZ 21099 · 2001 г.",
+   "title": "Ավտոմեքենա VAZ 21099",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26940"
   },
   "ajurd:26943": {
    "active": true,
@@ -1353,11 +1358,16 @@
   },
   "ajurd:27704": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-11-10T12:46:57+00:00",
-   "last_seen": "2026-11-10T12:46:57+00:00",
-   "posted": false,
+   "last_seen": "2026-11-14T11:36:11+00:00",
+   "msg": 284,
+   "posted": true,
+   "posted_at": "2026-11-14T15:36:11+04:00",
    "price": 2315250,
-   "title": "Հողամաս, Զորավան"
+   "ru": "Участок 600 м² · с. Зораван (Котайк)",
+   "title": "Հողամաս, Զորավան",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27704"
   },
   "ajurd:27708": {
    "active": true,
@@ -1884,11 +1894,16 @@
   },
   "amiobank:85a32ff0-1930-4949-9f98-e6189a52c71a": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-14T11:36:07+00:00",
+   "msg": 283,
+   "posted": true,
+   "posted_at": "2026-11-14T15:36:07+04:00",
    "price": 47900000,
-   "title": "Տարածք"
+   "ru": "Нежилое помещение 103,4 м² · Ереван",
+   "title": "Տարածք",
+   "url": "https://amiobank.am/alienable-assets/immovable/85a32ff0-1930-4949-9f98-e6189a52c71a"
   },
   "amiobank:94a8ccf3-25e7-40b5-8fe6-020665226b4b": {
    "active": true,
@@ -3215,11 +3230,16 @@
   },
   "ardshinbank:kotayk-fe45e427674b": {
    "active": true,
+   "cat": "apartment",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-14T11:36:15+00:00",
+   "msg": 285,
+   "posted": true,
+   "posted_at": "2026-11-14T15:36:15+04:00",
    "price": 7000000,
-   "title": "համայնք Նաիրի, քաղաք Եղվարդ, Երկաթգծի կայարան, 1/4"
+   "ru": "Квартира · Наири (Котайк)",
+   "title": "համայնք Նաիրի, քաղաք Եղվարդ, Երկաթգծի կայարան, 1/4",
+   "url": "https://ardshinbank.am/Information/kotayk?lang=hy"
   },
   "ardshinbank:lori-0174006c4711": {
    "active": true,
@@ -7132,5 +7152,5 @@
  "meta": {
   "digest_week": "2026-W45"
  },
- "updated": "2026-11-13T20:36:58+00:00"
+ "updated": "2026-11-14T11:36:15+00:00"
 }
