@@ -117,11 +117,16 @@
   },
   "ajurd:26596": {
    "active": true,
+   "cat": "car",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
+   "last_seen": "2026-11-14T18:50:49+00:00",
+   "msg": 287,
+   "posted": true,
+   "posted_at": "2026-11-14T22:50:49+04:00",
    "price": 163183,
-   "title": "Ավտոմեքենա VAZ 21061"
+   "ru": "VAZ 21061 · 1988 г.",
+   "title": "Ավտոմեքենա VAZ 21061",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26596"
   },
   "ajurd:26606": {
    "active": true,
@@ -812,11 +817,16 @@
   },
   "ajurd:27393": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
+   "last_seen": "2026-11-14T18:50:44+00:00",
+   "msg": 286,
+   "posted": true,
+   "posted_at": "2026-11-14T22:50:44+04:00",
    "price": 7425000,
-   "title": "Բնակելի տուն, Փանիկ"
+   "ru": "Дом 141,7 м², участок 900 м² · с. Паник (Ширак)",
+   "title": "Բնակելի տուն, Փանիկ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27393"
   },
   "ajurd:27411": {
    "active": true,
@@ -958,11 +968,16 @@
   },
   "ajurd:27561": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
+   "last_seen": "2026-11-14T18:50:58+00:00",
+   "msg": 289,
+   "posted": true,
+   "posted_at": "2026-11-14T22:50:58+04:00",
    "price": 2423925,
-   "title": "Հողամաս, Ագարակավան"
+   "ru": "Участок 3 162 м² · Агаракаван (Арагацотн)",
+   "title": "Հողամաս, Ագարակավան",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27561"
   },
   "ajurd:27563": {
    "active": true,
@@ -1907,11 +1922,16 @@
   },
   "amiobank:94a8ccf3-25e7-40b5-8fe6-020665226b4b": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-14T18:50:53+00:00",
+   "msg": 288,
+   "posted": true,
+   "posted_at": "2026-11-14T22:50:53+04:00",
    "price": 51030000,
-   "title": "Արտադրական տարածք"
+   "ru": "Производство 1 060 м², участок 655 га · Гавар (Гегаркуник)",
+   "title": "Արտադրական տարածք",
+   "url": "https://amiobank.am/alienable-assets/immovable/94a8ccf3-25e7-40b5-8fe6-020665226b4b"
   },
   "amiobank:99d0e4c7-5d68-4c6d-9c2c-a94af3ea5ef8": {
    "active": true,
@@ -7152,5 +7172,5 @@
  "meta": {
   "digest_week": "2026-W45"
  },
- "updated": "2026-11-14T11:36:15+00:00"
+ "updated": "2026-11-14T18:50:58+00:00"
 }
