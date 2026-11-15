@@ -293,11 +293,16 @@
   },
   "ajurd:26852": {
    "active": true,
+   "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
+   "last_seen": "2026-11-15T19:29:56+00:00",
+   "msg": 298,
+   "posted": true,
+   "posted_at": "2026-11-15T23:29:56+04:00",
    "price": 180756,
-   "title": "Ավտոմեքենա BMW 520I"
+   "ru": "BMW 520I · 1990 г.",
+   "title": "Ավտոմեքենա BMW 520I",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26852"
   },
   "ajurd:26855": {
    "active": true,
@@ -1573,11 +1578,16 @@
   },
   "ajurd:27741": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
+   "last_seen": "2026-11-15T19:29:52+00:00",
+   "msg": 297,
+   "posted": true,
+   "posted_at": "2026-11-15T23:29:52+04:00",
    "price": 10802536,
-   "title": "Բնակելի տուն, Գառնի"
+   "ru": "Дом 250,9 м², участок 456 м² · с. Гарни (Котайк)",
+   "title": "Բնակելի տուն, Գառնի",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27741"
   },
   "ajurd:27743": {
    "active": true,
@@ -1733,11 +1743,16 @@
   },
   "amiobank:07bbacf1-ff85-4b6d-9eef-128c51517536": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-15T19:30:01+00:00",
+   "msg": 299,
+   "posted": true,
+   "posted_at": "2026-11-15T23:30:01+04:00",
    "price": 72000000,
-   "title": "Արտադրական տարածք"
+   "ru": "Производство 3 353 м², участок 4 496 м² · с. Дарпас (Лори)",
+   "title": "Արտադրական տարածք",
+   "url": "https://amiobank.am/alienable-assets/immovable/07bbacf1-ff85-4b6d-9eef-128c51517536"
   },
   "amiobank:0852cf31-b8ee-4509-9c3f-f07d227230c5": {
    "active": true,
@@ -3691,11 +3706,16 @@
   },
   "ardshinbank:shirak-e7a36f5fad59": {
    "active": true,
+   "cat": "apartment",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-15T19:29:48+00:00",
+   "msg": 296,
+   "posted": true,
+   "posted_at": "2026-11-15T23:29:48+04:00",
    "price": 7000000,
-   "title": "Մարզ Շիրակ, համայնք Արթիկ Արթիկ ք. Աբովյան փողոց 5 շենք, 44 բնակարան"
+   "ru": "Квартира · Артик (Ширак)",
+   "title": "Մարզ Շիրակ, համայնք Արթիկ Արթիկ ք. Աբովյան փողոց 5 շենք, 44 բնակարան",
+   "url": "https://ardshinbank.am/Information/shirak?lang=hy"
   },
   "ardshinbank:shirak-f0a82e718911": {
    "active": true,
@@ -7205,5 +7225,5 @@
  "meta": {
   "digest_week": "2026-W46"
  },
- "updated": "2026-11-15T12:03:01+00:00"
+ "updated": "2026-11-15T19:30:01+00:00"
 }
