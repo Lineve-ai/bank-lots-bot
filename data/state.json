@@ -37,11 +37,16 @@
   },
   "ajurd:24530": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
+   "last_seen": "2026-11-15T12:02:44+00:00",
+   "msg": 291,
+   "posted": true,
+   "posted_at": "2026-11-15T16:02:44+04:00",
    "price": 8775000,
-   "title": "Բնակելի տուն, Կարմիրգյուղ"
+   "ru": "Дом 233 м² · Кармиргюг (Гегаркуник)",
+   "title": "Բնակելի տուն, Կարմիրգյուղ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=24530"
   },
   "ajurd:26318": {
    "active": true,
@@ -499,11 +504,16 @@
   },
   "ajurd:27015": {
    "active": true,
+   "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
+   "last_seen": "2026-11-15T12:02:47+00:00",
+   "msg": 292,
+   "posted": true,
+   "posted_at": "2026-11-15T16:02:47+04:00",
    "price": 174340,
-   "title": "Ավտոմեքենա OPEL VECTRA 1.8 I"
+   "ru": "OPEL VECTRA 1.8 I · 1995 г.",
+   "title": "Ավտոմեքենա OPEL VECTRA 1.8 I",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27015"
   },
   "ajurd:27018": {
    "active": true,
@@ -2211,11 +2221,16 @@
   },
   "araratbank:17873078801995": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-15T12:02:52+00:00",
+   "msg": 293,
+   "posted": true,
+   "posted_at": "2026-11-15T16:02:52+04:00",
    "price": 65000000,
-   "title": "Շիրակի մարզ, համայնք Գյումրի ք․Վ․Սարգսյան փողոց 8ա շենք, 1/1 բացվածք"
+   "ru": "Коммерческая недвижимость · Гюмри (Ширак)",
+   "title": "Շիրակի մարզ, համայնք Գյումրի ք․Վ․Սարգսյան փողոց 8ա շենք, 1/1 բացվածք",
+   "url": "https://www.araratbank.am/hy/otarvogh-guyq/shop/"
   },
   "araratbank:17893684031084": {
    "active": true,
@@ -2296,11 +2311,16 @@
   },
   "ardshinbank:aragatsotn-26b8233d46e1": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-15T12:02:57+00:00",
+   "msg": 294,
+   "posted": true,
+   "posted_at": "2026-11-15T16:02:57+04:00",
    "price": 310000,
-   "title": "համայնք Ծաղկահովիտ, գյուղ Բերքառատ"
+   "ru": "Участок · с. Беркарат (Арагацотн)",
+   "title": "համայնք Ծաղկահովիտ, գյուղ Բերքառատ",
+   "url": "https://ardshinbank.am/Information/aragatsotn?lang=hy"
   },
   "ardshinbank:aragatsotn-2b43fbef2438": {
    "active": true,
@@ -6773,6 +6793,19 @@
    "title": "Аукционы золота на 15.11: аукционов — 6, лотов — 304",
    "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
+  "fastbank:gold-day-2026-11-16": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-11-15T12:02:39+00:00",
+   "last_seen": "2026-11-15T12:02:39+00:00",
+   "msg": 290,
+   "posted": true,
+   "posted_at": "2026-11-15T16:02:39+04:00",
+   "price": 14700,
+   "ru": "Аукционы золота на 16.11: аукционов — 6, лотов — 278",
+   "title": "Аукционы золота на 16.11: аукционов — 6, лотов — 278",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
+  },
   "grav:appartement/anastas-mikoyan": {
    "active": true,
    "cat": "apartment",
@@ -7170,7 +7203,7 @@
   }
  },
  "meta": {
-  "digest_week": "2026-W45"
+  "digest_week": "2026-W46"
  },
- "updated": "2026-11-14T18:50:58+00:00"
+ "updated": "2026-11-15T12:03:01+00:00"
 }
