@@ -101,11 +101,16 @@
   },
   "ajurd:26572": {
    "active": true,
+   "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
+   "last_seen": "2026-11-16T23:00:06+00:00",
+   "msg": 316,
+   "posted": true,
+   "posted_at": "2026-11-17T03:00:06+04:00",
    "price": 183015,
-   "title": "Ավտոմեքենա VAZ 21074"
+   "ru": "VAZ 21074 · 2003 г.",
+   "title": "Ավտոմեքենա VAZ 21074",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26572"
   },
   "ajurd:26574": {
    "active": false,
@@ -1348,11 +1353,16 @@
   },
   "ajurd:27694": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
+   "last_seen": "2026-11-16T23:00:01+00:00",
+   "msg": 315,
+   "posted": true,
+   "posted_at": "2026-11-17T03:00:01+04:00",
    "price": 22784000,
-   "title": "Բնակելի տուն, Աղձք"
+   "ru": "Дом 128,9 м², участок 1 638 м² · с. Агдзк (Арагацотн)",
+   "title": "Բնակելի տուն, Աղձք",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27694"
   },
   "ajurd:27696": {
    "active": false,
@@ -2359,11 +2369,16 @@
   },
   "ardshinbank:aragatsotn-0cc017a6bab5": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-16T22:59:53+00:00",
+   "msg": 313,
+   "posted": true,
+   "posted_at": "2026-11-17T02:59:53+04:00",
    "price": 500000,
-   "title": "Արագածոտնի մարզ, գ.Ծաղկաշեն վարելահող"
+   "ru": "Участок · с. Цагкашен (Арагацотн)",
+   "title": "Արագածոտնի մարզ, գ.Ծաղկաշեն վարելահող",
+   "url": "https://ardshinbank.am/Information/aragatsotn?lang=hy"
   },
   "ardshinbank:aragatsotn-1d00489e6b69": {
    "active": true,
@@ -2910,11 +2925,16 @@
   },
   "ardshinbank:gegharkunik-343c1ac62982": {
    "active": true,
+   "cat": "apartment",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-16T22:59:57+00:00",
+   "msg": 314,
+   "posted": true,
+   "posted_at": "2026-11-17T02:59:57+04:00",
    "price": 8000000,
-   "title": "Սևան ք. գ. Գագարին Գայի փողոց 1 շենք, 24 բնակարան"
+   "ru": "Квартира · с. Гагарин (Гегаркуник)",
+   "title": "Սևան ք. գ. Գագարին Գայի փողոց 1 շենք, 24 բնակարան",
+   "url": "https://ardshinbank.am/Information/gegharkunik?lang=hy"
   },
   "ardshinbank:gegharkunik-377167eb6e23": {
    "active": true,
@@ -6910,6 +6930,19 @@
    "title": "Аукционы золота на 17.11: аукционов — 6, лотов — 269",
    "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
+  "fastbank:gold-day-2026-11-18": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-11-16T22:59:48+00:00",
+   "last_seen": "2026-11-16T22:59:48+00:00",
+   "msg": 312,
+   "posted": true,
+   "posted_at": "2026-11-17T02:59:48+04:00",
+   "price": 7850,
+   "ru": "Аукционы золота на 18.11: аукционов — 6, лотов — 240",
+   "title": "Аукционы золота на 18.11: аукционов — 6, лотов — 240",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
+  },
   "grav:appartement/anastas-mikoyan": {
    "active": true,
    "cat": "apartment",
@@ -7309,5 +7342,5 @@
  "meta": {
   "digest_week": "2026-W46"
  },
- "updated": "2026-11-16T12:54:52+00:00"
+ "updated": "2026-11-16T23:00:06+00:00"
 }
