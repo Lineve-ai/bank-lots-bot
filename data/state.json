@@ -736,11 +736,16 @@
   },
   "ajurd:27271": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
+   "last_seen": "2026-11-17T23:39:39+00:00",
+   "msg": 335,
+   "posted": true,
+   "posted_at": "2026-11-18T03:39:39+04:00",
    "price": 36920000,
-   "title": "Բնակելի տուն, Արտաշատ"
+   "ru": "Дом 266 м², участок 970 м² · Арташат (Арарат)",
+   "title": "Բնակելի տուն, Արտաշատ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27271"
   },
   "ajurd:27280": {
    "active": true,
@@ -2181,11 +2186,16 @@
   },
   "amiobank:ef094118-d262-4c5e-9012-b5377d8eaf9c": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-17T23:39:26+00:00",
+   "msg": 332,
+   "posted": true,
+   "posted_at": "2026-11-18T03:39:26+04:00",
    "price": 78099000,
-   "title": "Արտադրական տարածք"
+   "ru": "Производство · Ереван",
+   "title": "Արտադրական տարածք",
+   "url": "https://amiobank.am/alienable-assets/immovable/ef094118-d262-4c5e-9012-b5377d8eaf9c"
   },
   "amiobank:f10f7722-ad44-4249-b79b-e8d8d0331ed5": {
    "active": true,
@@ -3050,11 +3060,16 @@
   },
   "ardshinbank:gegharkunik-867912109a37": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-17T23:39:30+00:00",
+   "msg": 333,
+   "posted": true,
+   "posted_at": "2026-11-18T03:39:30+04:00",
    "price": 900000,
-   "title": "համայնք Լճաշեն, 0.17 հա"
+   "ru": "Участок 1 700 м² · Лчашен (Гегаркуник)",
+   "title": "համայնք Լճաշեն, 0.17 հա",
+   "url": "https://ardshinbank.am/Information/gegharkunik?lang=hy"
   },
   "ardshinbank:gegharkunik-99103001d6a4": {
    "active": true,
@@ -3652,11 +3667,16 @@
   },
   "ardshinbank:lori-aa1a472abe62": {
    "active": true,
+   "cat": "apartment",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-17T23:39:34+00:00",
+   "msg": 334,
+   "posted": true,
+   "posted_at": "2026-11-18T03:39:34+04:00",
    "price": 8800000,
-   "title": "Վանաձոր ք. Չուխաջյան փողոց 12 շենք, 1 բն"
+   "ru": "Квартира · Ванадзор (Лори)",
+   "title": "Վանաձոր ք. Չուխաջյան փողոց 12 շենք, 1 բն",
+   "url": "https://ardshinbank.am/Information/lori?lang=hy"
   },
   "ardshinbank:lori-ac1b1fa4bbc0": {
    "active": true,
@@ -7072,6 +7092,19 @@
    "title": "Аукционы золота на 18.11: аукционов — 6, лотов — 240",
    "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
+  "fastbank:gold-day-2026-11-19": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-11-17T23:39:21+00:00",
+   "last_seen": "2026-11-17T23:39:21+00:00",
+   "msg": 331,
+   "posted": true,
+   "posted_at": "2026-11-18T03:39:21+04:00",
+   "price": 13650,
+   "ru": "Аукционы золота на 19.11: аукционов — 6, лотов — 275",
+   "title": "Аукционы золота на 19.11: аукционов — 6, лотов — 275",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
+  },
   "grav:appartement/anastas-mikoyan": {
    "active": true,
    "cat": "apartment",
@@ -7471,5 +7504,5 @@
  "meta": {
   "digest_week": "2026-W46"
  },
- "updated": "2026-11-17T13:35:38+00:00"
+ "updated": "2026-11-17T23:39:39+00:00"
 }
