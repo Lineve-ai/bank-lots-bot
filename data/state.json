@@ -570,6 +570,19 @@
    "price": 278943,
    "title": "Ավտոմեքենա VAZ 2115"
   },
+  "ajurd:27050": {
+   "active": true,
+   "cat": "commercial",
+   "first_seen": "2026-11-17T13:35:11+00:00",
+   "last_seen": "2026-11-17T13:35:11+00:00",
+   "msg": 324,
+   "posted": true,
+   "posted_at": "2026-11-17T17:35:11+04:00",
+   "price": 21928001,
+   "ru": "Заправка 884 м², участок 6,5 га · с. Каракерт (Армавир)",
+   "title": "Անշարժ գույք, Քարակերտ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27050"
+  },
   "ajurd:27075": {
    "active": true,
    "first_seen": "2026-11-12T12:53:47+00:00",
@@ -841,7 +854,7 @@
    "title": "Ավտոմեքենա SKODA OCTAVIA 1.6"
   },
   "ajurd:27393": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-14T18:50:44+00:00",
@@ -937,6 +950,19 @@
    "posted": false,
    "price": 419904,
    "title": "Ավտոմեքենա OPEL VECTRA 1.6 I"
+  },
+  "ajurd:27493": {
+   "active": true,
+   "cat": "car",
+   "first_seen": "2026-11-17T13:35:20+00:00",
+   "last_seen": "2026-11-17T13:35:20+00:00",
+   "msg": 326,
+   "posted": true,
+   "posted_at": "2026-11-17T17:35:20+04:00",
+   "price": 1399680,
+   "ru": "ԲԵՌՆԱՏԱՐ ԱՎՏՈՄԵՔԵՆԱ ZIL MMZ-554M · 1987 г.",
+   "title": "ԲԵՌՆԱՏԱՐ ԱՎՏՈՄԵՔԵՆԱ ZIL MMZ-554M",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27493"
   },
   "ajurd:27499": {
    "active": false,
@@ -1219,12 +1245,18 @@
    "title": "Բեռնատար ավտոմեքենա VOLKSWAGEN CADDY 1.9 D"
   },
   "ajurd:27658": {
-   "active": false,
+   "active": true,
+   "cat": "commercial",
+   "drop": 10,
+   "drop_at": "2026-11-17T17:34:52+04:00",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
-   "price": 28200000,
-   "title": "ՇԻՆՈՒԹՅՈՒՆ, ԵՐԵՎԱՆ, ՆՈՐ-ՆՈՐՔ"
+   "last_seen": "2026-11-17T13:34:52+00:00",
+   "msg": 319,
+   "posted": true,
+   "price": 25380000,
+   "ru": "Нежилое помещение 58,4 м², участок 72 м² · Ереван, Нор Норк",
+   "title": "ՇԻՆՈՒԹՅՈՒՆ, ԵՐԵՎԱՆ, ՆՈՐ-ՆՈՐՔ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27658"
   },
   "ajurd:27659": {
    "active": true,
@@ -1298,12 +1330,18 @@
    "title": "Ավտոմեքենա VAZ 21099"
   },
   "ajurd:27683": {
-   "active": false,
+   "active": true,
+   "cat": "house",
+   "drop": 10,
+   "drop_at": "2026-11-17T17:34:43+04:00",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
-   "price": 14107500,
-   "title": "Բնակելի տուն, Ոսկեհատ"
+   "last_seen": "2026-11-17T13:34:43+00:00",
+   "msg": 317,
+   "posted": true,
+   "price": 12696750,
+   "ru": "Дом 188,4 м², участок 492 м² · Воскегат (Арагацотн)",
+   "title": "Բնակելի տուն, Ոսկեհատ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27683"
   },
   "ajurd:27685": {
    "active": false,
@@ -1631,12 +1669,18 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27743"
   },
   "ajurd:27744": {
-   "active": false,
+   "active": true,
+   "cat": "commercial",
+   "drop": 10,
+   "drop_at": "2026-11-17T17:34:48+04:00",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
-   "price": 13936000,
-   "title": "Անասնաշենք, Տափերական"
+   "last_seen": "2026-11-17T13:34:48+00:00",
+   "msg": 318,
+   "posted": true,
+   "price": 12542400,
+   "ru": "Коммерческая недвижимость 168,5 м², участок 1 614 м² · с. Таперакан (Арарат)",
+   "title": "Անասնաշենք, Տափերական",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27744"
   },
   "ajurd:27745": {
    "active": true,
@@ -1665,12 +1709,17 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27747"
   },
   "ajurd:27748": {
-   "active": false,
+   "active": true,
+   "cat": "land",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
-   "price": 4752000,
-   "title": "Հողամաս, Տափերական"
+   "last_seen": "2026-11-17T13:35:28+00:00",
+   "msg": 328,
+   "posted": true,
+   "posted_at": "2026-11-17T17:35:28+04:00",
+   "price": 4276800,
+   "ru": "Участок 1 000 м² · Таперакан (Арарат)",
+   "title": "Հողամաս, Տափերական",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27748"
   },
   "ajurd:27751": {
    "active": true,
@@ -1713,6 +1762,19 @@
    "ru": "Квартира 79,5 м² · Гюмри (Ширак)",
    "title": "Բնակարան, Գյումրի",
    "url": "https://www.ajurd.am/hy/lot-item?i=27755"
+  },
+  "ajurd:27759": {
+   "active": true,
+   "cat": "car",
+   "first_seen": "2026-11-17T13:35:16+00:00",
+   "last_seen": "2026-11-17T13:35:16+00:00",
+   "msg": 325,
+   "posted": true,
+   "posted_at": "2026-11-17T17:35:16+04:00",
+   "price": 2075200,
+   "ru": "JEEP GRAND CHEROKEE 3.7 · 2005 г.",
+   "title": "Ավտոմեքենա JEEP GRAND CHEROKEE 3.7",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27759"
   },
   "ajurd:27769": {
    "active": true,
@@ -2090,11 +2152,16 @@
   },
   "amiobank:c61f5461-1528-48d6-b63a-6917117f0244": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-17T13:35:24+00:00",
+   "msg": 327,
+   "posted": true,
+   "posted_at": "2026-11-17T17:35:24+04:00",
    "price": 76500000,
-   "title": "Արտադրական տարածք"
+   "ru": "Производство 715,5 м², участок 456 м² · Ереван, Канакер-Зейтун",
+   "title": "Արտադրական տարածք",
+   "url": "https://amiobank.am/alienable-assets/immovable/c61f5461-1528-48d6-b63a-6917117f0244"
   },
   "amiobank:cf9387f0-52bc-44b0-989b-4dd8f5ee0e5c": {
    "active": true,
@@ -2271,11 +2338,16 @@
   },
   "araratbank:17865149467008": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-17T13:35:38+00:00",
+   "msg": 330,
+   "posted": true,
+   "posted_at": "2026-11-17T17:35:38+04:00",
    "price": 33000000,
-   "title": "ք․ Վանաձոր, Խնձորուտ համայնք 2-րդ փողոց 2-րդ փակուղի 5/1 բնակելի տուն"
+   "ru": "Дом · Хндзорут (Лори)",
+   "title": "ք․ Վանաձոր, Խնձորուտ համայնք 2-րդ փողոց 2-րդ փակուղի 5/1 բնակելի տուն",
+   "url": "https://www.araratbank.am/hy/otarvogh-guyq/house/"
   },
   "araratbank:17873075680102": {
    "active": true,
@@ -3455,11 +3527,16 @@
   },
   "ardshinbank:lori-50f5dc019a2e": {
    "active": true,
+   "cat": "apartment",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-17T13:35:32+00:00",
+   "msg": 329,
+   "posted": true,
+   "posted_at": "2026-11-17T17:35:32+04:00",
    "price": 8200000,
-   "title": "Ստեփանավան, ք. Ստեփանավան, Վիրահայոց մայրուղի 82 շենք, 4 բնակարան"
+   "ru": "Квартира · Степанаван (Лори)",
+   "title": "Ստեփանավան, ք. Ստեփանավան, Վիրահայոց մայրուղի 82 շենք, 4 բնակարան",
+   "url": "https://ardshinbank.am/Information/lori?lang=hy"
   },
   "ardshinbank:lori-586a4e22ada3": {
    "active": true,
@@ -4879,7 +4956,7 @@
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:gold-ԱԳԿ-165-226": {
-   "active": true,
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-11-12T12:53:55+00:00",
    "last_seen": "2026-11-12T12:53:55+00:00",
@@ -4889,6 +4966,19 @@
    "price": 16074,
    "ru": "Аукцион золотых украшений (лотов: 120) — продаются по отдельности",
    "title": "Аукцион золотых украшений (лотов: 120) — продаются по отдельности",
+   "url": "https://borsa.am/lots/gold.html?lang=hy"
+  },
+  "borsa:gold-ԱԳԿ-165-229": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-11-17T13:35:07+00:00",
+   "last_seen": "2026-11-17T13:35:07+00:00",
+   "msg": 323,
+   "posted": true,
+   "posted_at": "2026-11-17T17:35:07+04:00",
+   "price": 16074,
+   "ru": "Аукцион золотых украшений (лотов: 148) — продаются по отдельности",
+   "title": "Аукцион золотых украшений (лотов: 148) — продаются по отдельности",
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:gold-ԱԳԿ-2026-10-22": {
@@ -5187,6 +5277,19 @@
    "price": 23222146,
    "ru": "Партия золотых украшений (лотов: 33) — продаётся только целиком",
    "title": "Партия золотых украшений (лотов: 33) — продаётся только целиком",
+   "url": "https://borsa.am/lots/gold.html?lang=hy"
+  },
+  "borsa:gold-ՎՏԲ-26.1892-26.1934": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-11-17T13:35:03+00:00",
+   "last_seen": "2026-11-17T13:35:03+00:00",
+   "msg": 322,
+   "posted": true,
+   "posted_at": "2026-11-17T17:35:03+04:00",
+   "price": 26548175,
+   "ru": "Партия золотых украшений (лотов: 43) — продаётся только целиком",
+   "title": "Партия золотых украшений (лотов: 43) — продаётся только целиком",
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:realty-.-05b79b6320": {
@@ -6096,6 +6199,19 @@
    "price": 10865699,
    "title": "9994 ք․մ․ երկաթբետոնե ծածկույթով բաց և 2647,9 ք․մ․ փակ տարածքներ: Նշված է մեկ ամսվա վարձավճարի մեկնարկային գինը:"
   },
+  "borsa:realty-ՀԿԵ Ֆ 26/1-310696b138": {
+   "active": true,
+   "cat": "commercial",
+   "first_seen": "2026-11-17T13:34:55+00:00",
+   "last_seen": "2026-11-17T13:34:55+00:00",
+   "msg": 320,
+   "posted": true,
+   "posted_at": "2026-11-17T17:34:55+04:00",
+   "price": 1020000,
+   "ru": "Ресторан 327,8 м² · Ереван, Эребуни",
+   "title": "Ե/Գ կայարանի մեկնակայանի շենքի 327,84 ք․մ․ նախկին ռեստորանի տարածք: Նշված է մեկ ամսվա վարձավճարի մեկնարկային գինը: Տարած",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
+  },
   "borsa:realty-ՀՀԸ 26/2-e8e6a53d33": {
    "active": false,
    "first_seen": "2026-11-04T12:13:56+00:00",
@@ -6334,6 +6450,19 @@
    "posted": false,
    "price": 380000,
    "title": "Օպել Omega Caravan 2.0"
+  },
+  "borsa:transport-ԳԿՎ 26/05-803673a2b9": {
+   "active": true,
+   "cat": "car",
+   "first_seen": "2026-11-17T13:34:59+00:00",
+   "last_seen": "2026-11-17T13:34:59+00:00",
+   "msg": 321,
+   "posted": true,
+   "posted_at": "2026-11-17T17:34:59+04:00",
+   "price": 2050000,
+   "ru": "BMW 325 I · 2006 г.",
+   "title": "BMW 325 I",
+   "url": "https://borsa.am/lots/transport.html?lang=hy"
   },
   "borsa:transport-ԳՆԲԿ 25/1-985d3e27eb": {
    "active": true,
@@ -7342,5 +7471,5 @@
  "meta": {
   "digest_week": "2026-W46"
  },
- "updated": "2026-11-16T23:00:06+00:00"
+ "updated": "2026-11-17T13:35:38+00:00"
 }
