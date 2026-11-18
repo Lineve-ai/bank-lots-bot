@@ -324,11 +324,16 @@
   },
   "ajurd:26858": {
    "active": true,
+   "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
+   "last_seen": "2026-11-18T13:11:34+00:00",
+   "msg": 341,
+   "posted": true,
+   "posted_at": "2026-11-18T17:11:34+04:00",
    "price": 192052,
-   "title": "Ավտոմեքենա VAZ 21099-119"
+   "ru": "VAZ 21099-119 · 2004 г.",
+   "title": "Ավտոմեքենա VAZ 21099-119",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26858"
   },
   "ajurd:26869": {
    "active": true,
@@ -796,7 +801,7 @@
    "title": "Ավտոմեքենա MAZDA RX-8"
   },
   "ajurd:27349": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-13T20:36:58+00:00",
@@ -1421,7 +1426,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27696"
   },
   "ajurd:27697": {
-   "active": true,
+   "active": false,
    "cat": "apartment",
    "first_seen": "2026-11-12T12:54:01+00:00",
    "last_seen": "2026-11-12T12:54:01+00:00",
@@ -1648,7 +1653,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27739"
   },
   "ajurd:27741": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "first_seen": "2026-11-09T13:00:00+00:00",
    "last_seen": "2026-11-15T19:29:52+00:00",
@@ -1996,11 +2001,16 @@
   },
   "amiobank:6bb30dec-985a-4c83-9a3f-d1fcafebbc30": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-18T13:11:38+00:00",
+   "msg": 342,
+   "posted": true,
+   "posted_at": "2026-11-18T17:11:38+04:00",
    "price": 128400000,
-   "title": "Սպանդանոց"
+   "ru": "Коммерческая недвижимость 592 м², участок 1 200 м² · с. Дарпас (Лори)",
+   "title": "Սպանդանոց",
+   "url": "https://amiobank.am/alienable-assets/immovable/6bb30dec-985a-4c83-9a3f-d1fcafebbc30"
   },
   "amiobank:6d4b27c5-0e4e-4d87-8cc8-88a785da623a": {
    "active": true,
@@ -3816,11 +3826,16 @@
   },
   "ardshinbank:shirak-8483921b74df": {
    "active": true,
+   "cat": "apartment",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-18T13:11:46+00:00",
+   "msg": 344,
+   "posted": true,
+   "posted_at": "2026-11-18T17:11:46+04:00",
    "price": 9300000,
-   "title": "ք. Արթիկ Անկախության փողոց 21ա շենք, բն. 10"
+   "ru": "Квартира · Ширак",
+   "title": "ք. Արթիկ Անկախության փողոց 21ա շենք, բն. 10",
+   "url": "https://ardshinbank.am/Information/shirak?lang=hy"
   },
   "ardshinbank:shirak-866ca1445c47": {
    "active": true,
@@ -4420,11 +4435,16 @@
   },
   "ardshinbank:yerevan-627736c9e9a0": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-18T13:11:42+00:00",
+   "msg": 343,
+   "posted": true,
+   "posted_at": "2026-11-18T17:11:42+04:00",
    "price": 1000000,
-   "title": "Էրեբունի համայնք, 2 այգետարածք, 124 թաղամաս, թիվ 9 հողատարածք"
+   "ru": "Участок · Ереван, Эребуни",
+   "title": "Էրեբունի համայնք, 2 այգետարածք, 124 թաղամաս, թիվ 9 հողատարածք",
+   "url": "https://ardshinbank.am/Information/yerevan?lang=hy"
   },
   "ardshinbank:yerevan-645ae7a99f14": {
    "active": true,
@@ -4595,7 +4615,7 @@
    "title": "Էրեբունի, Սարի թաղի 7-րդ փողոց 67 շենք, 6"
   },
   "ardshinbank:yerevan-95488195dea3": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-10-22T20:30:22+00:00",
    "last_seen": "2026-10-22T20:30:22+00:00",
    "posted": false,
@@ -5302,13 +5322,15 @@
   "borsa:gold-ՎՏԲ-26.1892-26.1934": {
    "active": true,
    "cat": "gold",
+   "drop": 10,
+   "drop_at": "2026-11-18T17:11:29+04:00",
    "first_seen": "2026-11-17T13:35:03+00:00",
-   "last_seen": "2026-11-17T13:35:03+00:00",
-   "msg": 322,
+   "last_seen": "2026-11-18T13:11:29+00:00",
+   "msg": 340,
    "posted": true,
    "posted_at": "2026-11-17T17:35:03+04:00",
-   "price": 26548175,
-   "ru": "Партия золотых украшений (лотов: 43) — продаётся только целиком",
+   "price": 23956895,
+   "ru": "Партия золотых украшений (лотов: 41) — продаётся только целиком",
    "title": "Партия золотых украшений (лотов: 43) — продаётся только целиком",
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
@@ -6141,11 +6163,17 @@
   },
   "borsa:realty-ՀԲԲ- Բ22/18-71aac21e73": {
    "active": true,
+   "cat": "commercial",
+   "drop": 0,
+   "drop_at": "2026-11-18T17:11:21+04:00",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-11-05T12:28:11+00:00",
+   "last_seen": "2026-11-18T13:11:21+00:00",
+   "msg": 338,
    "posted": true,
-   "price": 46054575,
-   "title": "Վարչական շենք, մակերեսը՝ 446,6 ք.մ., 155,6 ք․մ․ ավտոտնակ, 125,4 ք․մ․ պահեստ, 169,2 ք․մ․ ավտոտնակ, 164 ք․մ․ ծածկ, 69,8 ք․"
+   "price": 45930000,
+   "ru": "Склад 446,6 м², участок 6 550 м² · Гавар (Гегаркуник)",
+   "title": "Վարչական շենք, մակերեսը՝ 446,6 ք.մ., 155,6 ք․մ․ ավտոտնակ, 125,4 ք․մ․ պահեստ, 169,2 ք․մ․ ավտոտնակ, 164 ք․մ․ ծածկ, 69,8 ք․",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ՀԲԲ- Բ23/06-210a6e1ffd": {
    "active": false,
@@ -6165,11 +6193,17 @@
   },
   "borsa:realty-ՀԲԲ- Բ23/09-290b848cc9": {
    "active": true,
+   "cat": "commercial",
+   "drop": 0,
+   "drop_at": "2026-11-18T17:11:17+04:00",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-11-05T12:28:07+00:00",
+   "last_seen": "2026-11-18T13:11:17+00:00",
+   "msg": 337,
    "posted": true,
-   "price": 154327500,
-   "title": "Արտադրամաս, մակերեսը՝ 689,7 ք.մ., 23 ք․մ․ սան հանգույց, 78,6 ք․մ․ կաթսայատուն, 2559 ք․մ․ ջերմոց, 2413,6 ք․մ․ ջերմոց, 18,"
+   "price": 153900000,
+   "ru": "Производство 689,7 м², участок 2,3 га · с. Айгек (Армавир)",
+   "title": "Արտադրամաս, մակերեսը՝ 689,7 ք.մ., 23 ք․մ․ սան հանգույց, 78,6 ք․մ․ կաթսայատուն, 2559 ք․մ․ ջերմոց, 2413,6 ք․մ․ ջերմոց, 18,",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ՀԲԲ- Բ23/19-7bf8f29101": {
    "active": false,
@@ -6189,11 +6223,17 @@
   },
   "borsa:realty-ՀԲԲ- Բ23/23-bcb6231203": {
    "active": true,
+   "cat": "house",
+   "drop": 0,
+   "drop_at": "2026-11-18T17:11:13+04:00",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-11-05T12:28:03+00:00",
+   "last_seen": "2026-11-18T13:11:13+00:00",
+   "msg": 336,
    "posted": true,
-   "price": 36843660,
-   "title": "Բնակելի տուն, մակերեսը՝ 429,93 ք․մ., 27,2 ք․մ․ ավտոտնակ, 3,55 ք․մ․ կաթսայատուն, 44,6 ք․մ․ անասնաշենք և 0,0687 հա հողամաս"
+   "price": 36740000,
+   "ru": "Дом 429,9 м², участок 687 м² · Ариндж (Котайк)",
+   "title": "Բնակելի տուն, մակերեսը՝ 429,93 ք․մ., 27,2 ք․մ․ ավտոտնակ, 3,55 ք․մ․ կաթսայատուն, 44,6 ք․մ․ անասնաշենք և 0,0687 հա հողամաս",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ՀԿԵ Ֆ 23/1-11924f5299": {
    "active": false,
@@ -6800,11 +6840,17 @@
   },
   "borsa:transport-ՄԿ 26/5-fc284cff8b": {
    "active": true,
+   "cat": "car",
+   "drop": 5,
+   "drop_at": "2026-11-18T17:11:25+04:00",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-27T09:53:11+00:00",
+   "last_seen": "2026-11-18T13:11:25+00:00",
+   "msg": 339,
    "posted": true,
-   "price": 5852000,
-   "title": "LAND ROVER RANGE ROVER EVOQUE 2.0 T"
+   "price": 5559400,
+   "ru": "LAND ROVER RANGE ROVER EVOQUE 2.0 T · 2017 г.",
+   "title": "LAND ROVER RANGE ROVER EVOQUE 2.0 T",
+   "url": "https://borsa.am/lots/transport.html?lang=hy"
   },
   "borsa:transport-ՆՀՀ 25/01-41d351c4b2": {
    "active": true,
@@ -7504,5 +7550,5 @@
  "meta": {
   "digest_week": "2026-W46"
  },
- "updated": "2026-11-17T23:39:39+00:00"
+ "updated": "2026-11-18T13:11:46+00:00"
 }
