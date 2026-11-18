@@ -453,11 +453,16 @@
   },
   "ajurd:26943": {
    "active": true,
+   "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
+   "last_seen": "2026-11-18T21:32:01+00:00",
+   "msg": 346,
+   "posted": true,
+   "posted_at": "2026-11-19T01:32:01+04:00",
    "price": 200840,
-   "title": "Ավտոմեքենա BMW 530"
+   "ru": "BMW 530 · 1988 г.",
+   "title": "Ավտոմեքենա BMW 530",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26943"
   },
   "ajurd:26969": {
    "active": true,
@@ -2038,11 +2043,16 @@
   },
   "amiobank:7212a259-a192-4d39-8a91-ffe9abc43301": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-18T21:32:05+00:00",
+   "msg": 347,
+   "posted": true,
+   "posted_at": "2026-11-19T01:32:05+04:00",
    "price": 156210000,
-   "title": "Տարածք"
+   "ru": "Ресторан 355,1 м² · Ереван",
+   "title": "Տարածք",
+   "url": "https://amiobank.am/alienable-assets/immovable/7212a259-a192-4d39-8a91-ffe9abc43301"
   },
   "amiobank:774a4861-54f3-4c58-8ebc-887be223379d": {
    "active": true,
@@ -2841,11 +2851,16 @@
   },
   "ardshinbank:aragatsotn-fe51e0d4540e": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-18T21:32:09+00:00",
+   "msg": 348,
+   "posted": true,
+   "posted_at": "2026-11-19T01:32:09+04:00",
    "price": 1100000,
-   "title": "համայնք Արագածավան 0.5հա"
+   "ru": "Участок 5 000 м² · Арагацаван (Арагацотн)",
+   "title": "համայնք Արագածավան 0.5հա",
+   "url": "https://ardshinbank.am/Information/aragatsotn?lang=hy"
   },
   "ardshinbank:aragatsotn-fff41c8233cb": {
    "active": true,
@@ -3362,7 +3377,7 @@
    "title": "Առինջ 18 փողոց թիվ 2"
   },
   "ardshinbank:kotayk-9dd895defc89": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-10-22T20:30:22+00:00",
    "last_seen": "2026-10-22T20:30:22+00:00",
    "posted": false,
@@ -3378,7 +3393,7 @@
    "title": "համայնք Ջրվեժ, գյուղ Ձորաղբյուր, 2-րդ այգեգործական տարածք 45-րդ թաղամաս 23 հողամաս - 0․05 հա"
   },
   "ardshinbank:kotayk-bac18e46f476": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-10-22T20:30:22+00:00",
    "last_seen": "2026-10-22T20:30:22+00:00",
    "posted": false,
@@ -3442,7 +3457,7 @@
    "title": "ք.Եղվարդ ,Հ․Շիրազի 10 փող, թիվ 51 հողամաս - 0․08 հա"
   },
   "ardshinbank:kotayk-f7061a66ddf5": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-10-22T20:30:22+00:00",
    "last_seen": "2026-10-22T20:30:22+00:00",
    "posted": false,
@@ -4178,7 +4193,7 @@
    "title": "Արաբկիր, Ռիգայի 126/4 շենք 57"
   },
   "ardshinbank:yerevan-0af1b5bc1713": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-10-22T20:30:22+00:00",
    "last_seen": "2026-10-22T20:30:22+00:00",
    "posted": false,
@@ -5958,12 +5973,17 @@
    "title": "Բնակարան, մակերեսը՝ 73,5 ք․մ․:"
   },
   "borsa:realty-ԱՄԻՕ-25/19-f729096893": {
-   "active": false,
+   "active": true,
+   "cat": "apartment",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "last_seen": "2026-11-18T21:32:13+00:00",
+   "msg": 349,
+   "posted": true,
+   "posted_at": "2026-11-19T01:32:13+04:00",
    "price": 9500000,
-   "title": "Բնակարան, մակերեսը՝72,2 ք․մ․:"
+   "ru": "Квартира 72,2 м² · Каджаран (Сюник)",
+   "title": "Բնակարան, մակերեսը՝72,2 ք․մ․:",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱՄԻՕ-25/20-eded3237bb": {
    "active": false,
@@ -7151,6 +7171,19 @@
    "title": "Аукционы золота на 19.11: аукционов — 6, лотов — 275",
    "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
+  "fastbank:gold-day-2026-11-20": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-11-18T21:31:57+00:00",
+   "last_seen": "2026-11-18T21:31:57+00:00",
+   "msg": 345,
+   "posted": true,
+   "posted_at": "2026-11-19T01:31:57+04:00",
+   "price": 19100,
+   "ru": "Аукционы золота на 20.11: аукционов — 6, лотов — 268",
+   "title": "Аукционы золота на 20.11: аукционов — 6, лотов — 268",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
+  },
   "grav:appartement/anastas-mikoyan": {
    "active": true,
    "cat": "apartment",
@@ -7550,5 +7583,5 @@
  "meta": {
   "digest_week": "2026-W46"
  },
- "updated": "2026-11-18T13:11:46+00:00"
+ "updated": "2026-11-18T21:32:13+00:00"
 }
