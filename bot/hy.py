@@ -14,7 +14,7 @@ import html
 import re
 
 from .market import evaluate
-from .models import SHARE_FLAG, Lot, detect_flags
+from .models import SHARE_FLAG, Lot, cut_text, detect_flags
 from .state import Change
 
 CATEGORIES = {
@@ -238,7 +238,7 @@ def format_post(change: Change) -> str:
 
 
 def _cut(text: str, limit: int) -> str:
-    return text if len(text) <= limit else text[:limit].rsplit(" ", 1)[0] + "…"
+    return cut_text(text, limit)
 
 
 def _format(change: Change, desc_limit: int) -> str:

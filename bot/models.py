@@ -61,6 +61,23 @@ def parse_price(text: str | None) -> int | None:
     return value if value > 0 else None
 
 
+# Конец предложения: армянская точка «։», двоеточие (на сайтах им часто заменяют «։»),
+# «!», «?», или обычная точка после строчной буквы перед заглавной («…Բավարար. Տեխնիկական»).
+# Сокращения вроде «ք․ Երևան» (армянская точка-разделитель) и «75 Ձ.ՈՒ.» сюда не попадают.
+_SENTENCE_END = re.compile(r"[։:!?…](?=\s)|(?<=[a-zа-яёա-ֆ])\.(?=\s+[A-ZА-ЯЁԱ-Ֆ«(])")
+
+
+def cut_text(text: str, limit: int) -> str:
+    """Сокращает описание до limit знаков по границе предложения, чтобы пост
+    не обрывался на полуслове. Если первое предложение длиннее limit — по слову с «…»."""
+    if not text or len(text) <= limit:
+        return text or ""
+    ends = [m.end() for m in _SENTENCE_END.finditer(text, 0, limit + 1)]
+    if ends:
+        return text[:ends[-1]].rstrip()
+    return text[:limit].rsplit(" ", 1)[0].rstrip(" ,;:") + "…"
+
+
 def clean(text: str | None) -> str:
     if not text:
         return ""

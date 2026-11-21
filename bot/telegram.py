@@ -8,7 +8,7 @@ import time
 import requests
 
 from .market import compare as market_compare
-from .models import CATEGORIES, HASHTAGS, Lot, detect_flags
+from .models import CATEGORIES, HASHTAGS, Lot, cut_text, detect_flags
 from .ru import headline
 from .state import Change
 
@@ -154,7 +154,7 @@ def auction_ru(note: str) -> str:
 
 
 def _cut(text: str, limit: int) -> str:
-    return text if len(text) <= limit else text[:limit].rsplit(" ", 1)[0] + "…"
+    return cut_text(text, limit)
 
 
 class TelegramChannel:
