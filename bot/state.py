@@ -63,6 +63,13 @@ class State:
         if posted and info:
             self.lots[lot.key].update(info)
 
+    def mark_hy(self, lot: Lot, info: dict) -> None:
+        """Лот опубликован и в армянском канале."""
+        known = self.lots.get(lot.key)
+        if known is not None:
+            known["posted_hy"] = True
+            known.update(info)
+
     def mark_seen(self, lots: list[Lot], sources_ok: set[str]) -> None:
         """Лоты из успешно прочитанных источников, которых больше нет, помечаем снятыми."""
         seen = {lot.key for lot in lots}

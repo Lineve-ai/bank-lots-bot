@@ -40,6 +40,8 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL }}
+          TELEGRAM_CHANNEL_HY: ${{ vars.TELEGRAM_CHANNEL_HY }}
+          BACKLOG_HY_PER_RUN: ${{ vars.BACKLOG_HY_PER_RUN || '6' }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
           MAX_POSTS_PER_RUN: ${{ vars.MAX_POSTS_PER_RUN || '15' }}
           FIRST_RUN_POSTS: ${{ vars.FIRST_RUN_POSTS || '5' }}

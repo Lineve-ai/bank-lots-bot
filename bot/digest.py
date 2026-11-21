@@ -48,25 +48,66 @@ def record(change: Change, message_id: int | None, when: datetime | None = None)
     return info
 
 
-def is_due(meta: dict, now: datetime) -> bool:
+def record_hy(lot: Lot, message_id: int | None, when: datetime | None = None) -> dict:
+    """Что запомнить о посте в армянском канале."""
+    from .hy import tr
+    when = when or now_yerevan()
+    return {"hy": tr(lot.title)[:90], "msg_hy": message_id, "hy_at": when.isoformat(timespec="seconds")}
+
+
+def is_due(meta: dict, now: datetime, lang: str = "ru") -> bool:
     week = now.strftime("%G-W%V")
-    return now.weekday() == DIGEST_WEEKDAY and now.hour >= DIGEST_HOUR and meta.get("digest_week") != week
+    key = "digest_week" if lang == "ru" else "digest_week_hy"
+    return now.weekday() == DIGEST_WEEKDAY and now.hour >= DIGEST_HOUR and meta.get(key) != week
 
 
-def _link(info: dict, channel: str) -> str:
-    if info.get("msg") and channel.startswith("@"):
-        return f"https://t.me/{channel[1:]}/{info['msg']}"
+# Подписи подборки на двух языках
+TEXT = {
+    "ru": {
+        "name": "ru", "msg": "msg", "posted": "posted_at",
+        "cheap": "🔥 <b>Дешевле средней цены по району</b>",
+        "cheap_tail": "{price}, на {pct}% ниже рынка",
+        "drops": "📉 <b>Сильнее всего подешевели</b>",
+        "drop_tail": "−{pct}%, теперь {price}",
+        "new": "🆕 <b>Самые доступные новинки недели</b>",
+        "head": "🏆 <b>Лучшее за неделю</b> ({since}–{now})",
+        "count": "За неделю в канале — лотов: {n}",
+        "forward": "Перешлите тем, кто ищет квартиру, дом или машину 👉 {channel}",
+        "footer": "<i>Цены и условия уточняйте у банка.</i>",
+        "no_price": "цена по запросу",
+    },
+    "hy": {
+        "name": "hy", "msg": "msg_hy", "posted": "hy_at",
+        "cheap": "🔥 <b>Վարչական շրջանի միջինից էժան</b>",
+        "cheap_tail": "{price}, շուկայականից {pct}%-ով ցածր",
+        "drops": "📉 <b>Ամենաշատն էժանացածները</b>",
+        "drop_tail": "−{pct}%, այժմ՝ {price}",
+        "new": "🆕 <b>Շաբաթվա ամենամատչելի նորույթները</b>",
+        "head": "🏆 <b>Շաբաթվա լավագույնը</b> ({since}–{now})",
+        "count": "Շաբաթվա ընթացքում ալիքում՝ {n} լոտ",
+        "forward": "Ուղարկեք նրանց, ով բնակարան, տուն կամ մեքենա է փնտրում 👉 {channel}",
+        "footer": "<i>Գներն ու պայմանները ճշտեք բանկում։</i>",
+        "no_price": "գինը՝ ըստ հարցման",
+    },
+}
+
+
+def _link(info: dict, channel: str, t: dict | None = None) -> str:
+    msg = info.get((t or TEXT["ru"])["msg"])
+    if msg and channel.startswith("@"):
+        return f"https://t.me/{channel[1:]}/{msg}"
     return info.get("url", "")
 
 
-def _money(v) -> str:
-    return f"{int(v):,}".replace(",", " ") + " ֏" if v else "цена по запросу"
+def _money(v, t: dict | None = None) -> str:
+    return f"{int(v):,}".replace(",", " ") + " ֏" if v else (t or TEXT["ru"])["no_price"]
 
 
-def _item(info: dict, channel: str, tail: str) -> str:
+def _item(info: dict, channel: str, tail: str, t: dict | None = None) -> str:
+    t = t or TEXT["ru"]
     e = html.escape
-    name = e(info["ru"])
-    url = _link(info, channel)
+    name = e(info[t["name"]])
+    url = _link(info, channel, t)
     name = f'<a href="{e(url, quote=True)}">{name}</a>' if url else name
     return f"• {name} — {tail}"
 
@@ -80,38 +121,38 @@ def _within(ts: str | None, since: datetime) -> bool:
         return False
 
 
-def build(lots: dict[str, dict], now: datetime, channel: str = "") -> str | None:
+def build(lots: dict[str, dict], now: datetime, channel: str = "", lang: str = "ru") -> str | None:
+    t = TEXT[lang]
     since = now - timedelta(days=7)
-    live = [v for v in lots.values() if v.get("active", True) and v.get("ru")]
-    fresh = [v for v in live if _within(v.get("posted_at"), since)]
+    live = [v for v in lots.values() if v.get("active", True) and v.get(t["name"])]
+    fresh = [v for v in live if _within(v.get(t["posted"]), since)]
     sections: list[tuple[str, list[str]]] = []
 
     cheap = sorted((v for v in fresh if v.get("mkt") is not None and v["mkt"] <= -10), key=lambda v: v["mkt"])[:3]
-    sections.append(("🔥 <b>Дешевле средней цены по району</b>",
-                     [_item(v, channel, f"{_money(v.get('price'))}, на {-v['mkt']}% ниже рынка") for v in cheap]))
+    sections.append((t["cheap"], [_item(v, channel, t["cheap_tail"].format(price=_money(v.get("price"), t), pct=-v["mkt"]), t)
+                                  for v in cheap]))
 
     drops = sorted((v for v in live if _within(v.get("drop_at"), since) and v.get("drop")),
                    key=lambda v: -v["drop"])[:3]
-    sections.append(("📉 <b>Сильнее всего подешевели</b>",
-                     [_item(v, channel, f"−{v['drop']}%, теперь {_money(v.get('price'))}") for v in drops]))
+    sections.append((t["drops"], [_item(v, channel, t["drop_tail"].format(pct=v["drop"], price=_money(v.get("price"), t)), t)
+                                  for v in drops]))
 
     cheapest = []
-    for cat, label in (("apartment", "Квартира"), ("house", "Дом"), ("car", "Машина"), ("land", "Участок")):
+    for cat in ("apartment", "house", "car", "land"):
         pool = [v for v in fresh if v.get("cat") == cat and v.get("price")]
         if pool:
             v = min(pool, key=lambda x: x["price"])
-            cheapest.append(_item(v, channel, _money(v["price"])))
-    sections.append(("🆕 <b>Самые доступные новинки недели</b>", cheapest))
+            cheapest.append(_item(v, channel, _money(v["price"], t), t))
+    sections.append((t["new"], cheapest))
 
     total = sum(len(items) for _, items in sections)
     if total < MIN_ITEMS:
         return None
-    lines = [f"🏆 <b>Лучшее за неделю</b> ({since:%d.%m}–{now:%d.%m})",
-             f"За неделю в канале — лотов: {len(fresh)}", ""]
+    lines = [t["head"].format(since=f"{since:%d.%m}", now=f"{now:%d.%m}"), t["count"].format(n=len(fresh)), ""]
     for title, items in sections:
         if items:
             lines += [title, *items, ""]
     if channel.startswith("@"):
-        lines.append(f"Перешлите тем, кто ищет квартиру, дом или машину 👉 {html.escape(channel)}")
-    lines.append("<i>Цены и условия уточняйте у банка.</i>")
+        lines.append(t["forward"].format(channel=html.escape(channel)))
+    lines.append(t["footer"])
     return "\n".join(lines)

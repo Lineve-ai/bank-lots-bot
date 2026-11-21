@@ -665,3 +665,131 @@ def test_fastbank_log(tmp_path):
     assert "переоценён 1 раз: 1 лотов, цена за грамм — медиана 108% от ЦБ" in text
     # второй запуск: страницы уже открыты — не открываем снова
     assert fl.record(datetime(2026, 11, 7), auctions, 46787.0, pages.__getitem__, log) == 0
+
+
+def _all_fixture_lots():
+    """Все лоты, которые получаются из сохранённых страниц всех источников."""
+    from datetime import datetime
+    from bot.sources import ajurd, fastbank_gold as fg
+    rows = json.loads(read("borsa_rows.json"))
+    lots = borsa.parse_items(rows["realty"], "realty") + borsa.parse_items(rows["transport"], "transport")
+    lots += borsa.parse_gold(json.loads(read("borsa_gold_real.json")), 46787.0, "05.11.2026")
+    lots += borsa.parse_items([
+        _row("Հողատարածքներ, մակերեսը՝ 12,43626  հա: \nՀասցե՝ ք․ Երևան, Շենգավիթ: Լոտերը կարող են գնվել "
+             "ինչպես մեկ համալիր, այնպես էլ՝ առանձին միավորներով:\n", "1ք.մ.", "1", "20000", "20000"),
+        _row("Տարածք, մակերեսը՝ 261 ք․մ․:\nՀասցե՝ ք․ Երևան", "հատ", "3", "593444", "593444"),
+        _row("Բնակարան:\nՀասցե՝ ք․ Երևան", "1ք.մ.", "1", "500000", "500000"),
+    ], "realty")
+    lots += araratbank.parse(read("araratbank_apartment.html"), "apartment")
+    lots += inecobank.parse(read("inecobank_factory.html"), "factory1")
+    lots += amiobank.parse(read("amiobank_page1.html"))[0]
+    lots += ardshinbank.parse_region(read("ardshinbank_lori.html"), "lori")
+    lots += ardshinbank.parse_vehicles(read("ardshinbank_main.html"))
+    lots += _grav_lots(usd=385.0) + list(_grav_main_lots().values())
+    up = fg.parse_upcoming(read("fast_upcoming.html"))
+    auctions = []
+    for aid, first in [(3893, 169326), (3894, 169357), (3898, 169574)]:
+        a = next(x for x in up if x["id"] == aid)
+        a["condition"], a["lots"] = fg.parse_lots(read(f"fast_lots_{aid}.html"))
+        a["details"] = [fg.parse_detail(read(f"fast_detail_{first}.html"))]
+        auctions.append(a)
+    lots.append(fg.build_day_post(datetime(2026, 11, 7), auctions, 46787.0, "05.11.2026"))
+    card = next(c for c in ajurd.parse_list(read("ajurd_list_22.html")) if c["id"] == "18607")
+    lots.append(ajurd.build_lot(card, ajurd.parse_detail(read("ajurd_lot_18607.html")), "apartment"))
+    for lid, title, cat, start, cur, bids, rnd in [
+            ("27753", "Բնակելի տուն, Թալին", "house", 9_030_000, 9_030_000, 0, 1),
+            ("27737", "Ավտոմեքենա OPEL ASTRA 1.6", "car", 560_000, 560_000, 0, 3),
+            ("27723", "Ոսկյա շղթա", "gold", 89_100, 89_600, 1, 1)]:
+        lots.append(ajurd.build_lot({"id": lid, "title": title, "start": start, "current": cur,
+                                     "bids": bids, "round": rnd},
+                                    ajurd.parse_detail(read(f"ajurd_lot_{lid}.html")), cat, 50_000.0, "09.11.2026"))
+    return lots
+
+
+def test_armenian_posts_have_no_russian():
+    """В армянском канале не должно остаться русских слов. Если тест упал —
+    источник пишет новую русскую фразу: добавьте её в bot/hy.py (PHRASES или TEMPLATES)."""
+    from bot import hy
+    lots = _all_fixture_lots()
+    assert len(lots) > 35
+    for lot in lots:
+        for change in (Change("new", lot), Change("price_drop", lot, old_price=(lot.price or 1) * 2)):
+            text = hy.format_post(change)
+            bad = [line for line in text.split("\n") if hy.has_russian(line)]
+            assert not bad, f"{lot.key}: {bad}"
+            if lot.photo:
+                assert hy.plain_len(text) <= hy.CAPTION_LIMIT
+
+
+def test_armenian_post_layout():
+    from bot import hy
+    from bot.sources import ajurd
+    card = next(c for c in ajurd.parse_list(read("ajurd_list_22.html")) if c["id"] == "18607")
+    lot = ajurd.build_lot(card, ajurd.parse_detail(read("ajurd_lot_18607.html")), "apartment")
+    text = hy.format_post(Change("new", lot))
+    assert text.startswith("🏢 <b>Բնակարան</b> · Հարկադիր աճուրդ")
+    assert "📊 1 մ²՝ 496 728 ֏ — 🔥 շուկայականից էժան է 34%-ով" in text
+    assert "⚠️ Ինքնակամ կառույց" in text and "#բնակարան #Երևան" in text
+    assert "Աճուրդը մինչև 16.11.2026 14:40 · 2-րդ փուլ" in text
+    drop = hy.format_post(Change("price_drop", lot, old_price=50_000_000))
+    assert drop.startswith("📉 <b>Գինն իջել է 25%-ով</b>") and "<s>50 000 000 ֏</s> → <b>37 503 000 ֏</b>" in drop
+
+
+def test_second_channel_flow(tmp_path):
+    """Новый лот уходит в оба канала; старые русские посты армянский канал догоняет по 6."""
+    import os
+    from bot import main
+    rows = json.loads(read("borsa_rows.json"))
+    realty = borsa.parse_items(rows["realty"], "realty")
+    old = realty[1:] + araratbank.parse(read("araratbank_apartment.html"), "apartment")
+    state_path = tmp_path / "state.json"
+    state_path.write_text(json.dumps({"lots": {l.key: {"price": l.price, "posted": True, "active": True,
+                                                         "posted_at": f"2026-11-0{i + 1}T10:00:00+04:00"}
+                                               for i, l in enumerate(old)}}), encoding="utf-8")
+    sent = []
+
+    class FakeChannel:
+        def __init__(self, token, channel, pause=0):
+            self.channel = channel
+
+        def post(self, text, photo=""):
+            sent.append((self.channel, text))
+            return len(sent)
+
+    saved = (main.SOURCES.copy(), main.STATE_PATH, main.TelegramChannel, dict(os.environ))
+    main.SOURCES.clear()
+    main.SOURCES["borsa"] = lambda: realty + old[len(realty) - 1:]
+    main.STATE_PATH, main.TelegramChannel = state_path, FakeChannel
+    os.environ.update(TELEGRAM_BOT_TOKEN="x", TELEGRAM_CHANNEL="@lots_ru", TELEGRAM_CHANNEL_HY="@lots_hy",
+                      DRY_RUN="", SOURCES="borsa", BACKLOG_HY_PER_RUN="6")
+    try:
+        main.run()
+    finally:
+        main.SOURCES.clear(); main.SOURCES.update(saved[0])
+        main.STATE_PATH, main.TelegramChannel = saved[1], saved[2]
+        os.environ.clear(); os.environ.update(saved[3])
+    ru = [t for c, t in sent if c == "@lots_ru"]
+    hy_posts = [t for c, t in sent if c == "@lots_hy"]
+    assert len(ru) == 1 and "Кафе 465,3 м²" in ru[0]                    # новый лот — по-русски
+    assert hy_posts[0].startswith("🏬 <b>Կոմերցիոն տարածք</b>")          # и сразу по-армянски
+    assert len(hy_posts) == 1 + len(old)                                 # + догнали старые (их меньше 6)
+    data = json.loads(state_path.read_text(encoding="utf-8"))["lots"]
+    assert all(v.get("posted_hy") for v in data.values())
+    assert data[realty[0].key]["msg_hy"] and data[realty[0].key]["hy"].startswith("Սրճարան")
+
+
+def test_armenian_weekly_digest():
+    from datetime import datetime
+    from bot import digest
+    sunday = datetime(2026, 11, 8, 11, 30, tzinfo=digest.YEREVAN)
+    lots = {
+        "a": {"ru": "Квартира", "hy": "Բնակարան, Նոր Նորք", "msg_hy": 7, "hy_at": "2026-11-05T10:00:00+04:00",
+              "cat": "apartment", "price": 43_000_000, "mkt": -50, "active": True},
+        "b": {"ru": "Авто", "hy": "Nissan Rogue", "msg_hy": 8, "hy_at": "2026-11-06T10:00:00+04:00",
+              "cat": "car", "price": 2_700_000, "drop": 10, "drop_at": "2026-11-06T10:00:00+04:00", "active": True},
+    }
+    text = digest.build(lots, sunday, "@lots_hy", "hy")
+    assert text.startswith("🏆 <b>Շաբաթվա լավագույնը</b> (01.11–08.11)")
+    assert 'href="https://t.me/lots_hy/7"' in text and "շուկայականից 50%-ով ցածր" in text
+    assert "−10%, այժմ՝ 2 700 000 ֏" in text and "Ուղարկեք նրանց" in text
+    assert digest.is_due({"digest_week": "2026-W45"}, sunday, "hy")       # у каналов своя отметка
