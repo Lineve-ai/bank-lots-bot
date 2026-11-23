@@ -36,7 +36,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=22490"
   },
   "ajurd:24530": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-15T12:02:44+00:00",
@@ -78,7 +78,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=26398"
   },
   "ajurd:26410": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -100,7 +100,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=26558"
   },
   "ajurd:26565": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -108,7 +108,7 @@
    "title": "Ավտոմեքենա CHRYSLER VOYAGER 3.3"
   },
   "ajurd:26572": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-16T23:00:06+00:00",
@@ -147,7 +147,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=26596"
   },
   "ajurd:26606": {
-   "active": true,
+   "active": false,
    "cat": "land",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-13T12:22:04+00:00",
@@ -175,7 +175,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=26610"
   },
   "ajurd:26637": {
-   "active": true,
+   "active": false,
    "cat": "land",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-13T20:36:50+00:00",
@@ -225,7 +225,7 @@
    "title": "Ավտոմեքենա SUBARU FORESTER 2.0"
   },
   "ajurd:26712": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -233,7 +233,7 @@
    "title": "Ավտոմեքենա MERCEDES-BENZ E 200"
   },
   "ajurd:26729": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -249,7 +249,7 @@
    "title": "Ավտոմեքենա CHEVROLET MALIBU LT, 1.5 TURBO"
   },
   "ajurd:26758": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-16T12:54:52+00:00",
@@ -283,7 +283,7 @@
    "title": "Ավտոմեքենա OPEL VECTRA 2.0 I"
   },
   "ajurd:26825": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -291,7 +291,7 @@
    "title": "Ավտոմեքենա VAZ 21074"
   },
   "ajurd:26838": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T20:56:43+00:00",
@@ -304,7 +304,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=26838"
   },
   "ajurd:26848": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -312,7 +312,7 @@
    "title": "Ավտոմեքենա BMW 525 I"
   },
   "ajurd:26852": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-15T19:29:56+00:00",
@@ -325,7 +325,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=26852"
   },
   "ajurd:26855": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-19T21:44:45+00:00",
@@ -338,7 +338,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=26855"
   },
   "ajurd:26858": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-18T13:11:34+00:00",
@@ -351,7 +351,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=26858"
   },
   "ajurd:26869": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -359,12 +359,21 @@
    "title": "Ավտոմեքենա MITSUBISHI COLT PLUS 1․5"
   },
   "ajurd:26876": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
+   "hy": "Ավտոմեքենա VAZ 21093",
+   "hy_at": "2026-11-23T18:52:25+04:00",
+   "last_seen": "2026-11-23T14:52:20+00:00",
+   "msg": 443,
+   "msg_hy": 58,
+   "posted": true,
+   "posted_at": "2026-11-23T18:52:20+04:00",
+   "posted_hy": true,
    "price": 231522,
-   "title": "Ավտոմեքենա VAZ 21093"
+   "ru": "VAZ 21093 · 1989 г.",
+   "title": "Ավտոմեքենա VAZ 21093",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26876"
   },
   "ajurd:26877": {
    "active": false,
@@ -383,7 +392,7 @@
    "title": "Հողամաս, Արմավիր"
   },
   "ajurd:26892": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T20:56:39+00:00",
@@ -396,7 +405,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=26892"
   },
   "ajurd:26900": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-20T13:02:12+00:00",
@@ -417,7 +426,7 @@
    "title": "Ավտոմեքենա DAEWOO NEXIA 1.5 I"
   },
   "ajurd:26920": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-13T12:21:55+00:00",
@@ -483,7 +492,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=26940"
   },
   "ajurd:26943": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-18T21:32:01+00:00",
@@ -496,7 +505,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=26943"
   },
   "ajurd:26969": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -517,7 +526,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=26980"
   },
   "ajurd:26987": {
-   "active": true,
+   "active": false,
    "cat": "commercial",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-13T12:22:00+00:00",
@@ -561,7 +570,7 @@
    "title": "Ավտոմեքենա OPEL VECTRA 1.6 I"
   },
   "ajurd:27015": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-15T12:02:47+00:00",
@@ -582,7 +591,7 @@
    "title": "Ավտոմեքենա OPEL ASTRA 1.6"
   },
   "ajurd:27023": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "hy": "Ավտոմեքենա GAZ 31105-411",
@@ -599,7 +608,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27023"
   },
   "ajurd:27024": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -607,7 +616,7 @@
    "title": "Ավտոմեքենա MERCEDES-BENZ ML 320"
   },
   "ajurd:27025": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -615,7 +624,7 @@
    "title": "Ավտոմեքենա MERCEDES-BENZ C 180"
   },
   "ajurd:27027": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -636,7 +645,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27050"
   },
   "ajurd:27075": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -644,7 +653,7 @@
    "title": "Բեռնատար ավտոմեքենա IVECO 120 E 18"
   },
   "ajurd:27076": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -652,7 +661,7 @@
    "title": "Ավտոմեքենա OPEL VECTRA 1.6 I"
   },
   "ajurd:27107": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "hy": "Ավտոմեքենա BMW 520 I",
@@ -677,7 +686,7 @@
    "title": "Ավտոմեքենա OPEL ASTRA 1.4 I"
   },
   "ajurd:27136": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "hy": "Ավտոմեքենա VOLKSWAGEN VENTO 1.6",
@@ -702,7 +711,7 @@
    "title": "Ավտոմեքենա VAZ 21074"
   },
   "ajurd:27147": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-13T12:21:50+00:00",
@@ -723,7 +732,7 @@
    "title": "Ավտոմեքենա HONDA CR-V 2.0 I"
   },
   "ajurd:27162": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -746,7 +755,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27168"
   },
   "ajurd:27191": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -754,7 +763,7 @@
    "title": "Ավտոմեքենա VAZ 21041-30"
   },
   "ajurd:27200": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -762,7 +771,7 @@
    "title": "Ավտոմեքենա VAZ 21061"
   },
   "ajurd:27208": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -802,7 +811,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27227"
   },
   "ajurd:27242": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -810,7 +819,7 @@
    "title": "Ավտոմեքենա NISSAN FUGA 3.5"
   },
   "ajurd:27270": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -831,7 +840,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27271"
   },
   "ajurd:27280": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -847,7 +856,7 @@
    "title": "Ավտոմեքենա OPEL ASTRA 1.8"
   },
   "ajurd:27293": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -863,7 +872,7 @@
    "title": "Ավտոմեքենա VAZ 21063"
   },
   "ajurd:27312": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -871,7 +880,7 @@
    "title": "Ավտոմեքենա MITSUBISHI PAJERO IO 1.8"
   },
   "ajurd:27340": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -892,7 +901,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27349"
   },
   "ajurd:27350": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -903,17 +912,21 @@
    "active": false,
    "cat": "land",
    "first_seen": "2026-11-09T13:00:00+00:00",
+   "hy": "ՏՆԱՄԵՐՁ ՀՈՂԱՄԱՍ, ԱՐԵՎԻԿ",
+   "hy_at": "2026-11-23T18:52:49+04:00",
    "last_seen": "2026-11-11T12:01:06+00:00",
    "msg": 243,
+   "msg_hy": 64,
    "posted": true,
    "posted_at": "2026-11-11T16:01:06+04:00",
+   "posted_hy": true,
    "price": 1935331,
    "ru": "Участок 1 450 м² · Армавир",
    "title": "ՏՆԱՄԵՐՁ ՀՈՂԱՄԱՍ, ԱՐԵՎԻԿ",
    "url": "https://www.ajurd.am/hy/lot-item?i=27352"
   },
   "ajurd:27356": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -921,7 +934,7 @@
    "title": "Ավտոմեքենա VAZ 2106"
   },
   "ajurd:27385": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "first_seen": "2026-11-13T12:21:32+00:00",
    "last_seen": "2026-11-13T12:21:32+00:00",
@@ -991,7 +1004,7 @@
    "title": "Ավտոմեքենա OPEL ASTRA 1.6"
   },
   "ajurd:27425": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "first_seen": "2026-11-12T12:54:20+00:00",
    "last_seen": "2026-11-12T12:54:20+00:00",
@@ -1015,17 +1028,21 @@
    "active": true,
    "cat": "car",
    "first_seen": "2026-11-09T13:00:00+00:00",
+   "hy": "Ավտոմեքենա TOYOTA STARLET 1.3",
+   "hy_at": "2026-11-23T18:52:41+04:00",
    "last_seen": "2026-11-19T13:20:52+00:00",
    "msg": 368,
+   "msg_hy": 62,
    "posted": true,
    "posted_at": "2026-11-19T17:20:52+04:00",
+   "posted_hy": true,
    "price": 196043,
    "ru": "TOYOTA STARLET 1.3 · 1998 г.",
    "title": "Ավտոմեքենա TOYOTA STARLET 1.3",
    "url": "https://www.ajurd.am/hy/lot-item?i=27459"
   },
   "ajurd:27462": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -1078,7 +1095,7 @@
    "title": "Ավտոմեքենա VAZ 21140"
   },
   "ajurd:27501": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -1100,7 +1117,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27504"
   },
   "ajurd:27510": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -1108,7 +1125,7 @@
    "title": "Ավտոմեքենա TOYOTA CAMRY 2.4L"
   },
   "ajurd:27514": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "first_seen": "2026-11-12T12:54:15+00:00",
    "last_seen": "2026-11-12T12:54:15+00:00",
@@ -1121,7 +1138,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27514"
   },
   "ajurd:27525": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -1146,7 +1163,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27561"
   },
   "ajurd:27563": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -1154,7 +1171,7 @@
    "title": "Ավտոմեքենա NISSAN ALTIMA 2.5"
   },
   "ajurd:27573": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -1170,7 +1187,7 @@
    "title": "Ավտոմեքենա HYUNDAI SOLARIS 1.4"
   },
   "ajurd:27591": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "first_seen": "2026-11-11T12:00:44+00:00",
    "last_seen": "2026-11-11T12:00:44+00:00",
@@ -1199,7 +1216,7 @@
    "title": "Բեռնատար ավտոմեքենա VOLKSWAGEN CADDY 1.4 D"
   },
   "ajurd:27599": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -1207,7 +1224,7 @@
    "title": "Ավտոմեքենա NISSAN X-TRAIL 2.0"
   },
   "ajurd:27600": {
-   "active": true,
+   "active": false,
    "cat": "commercial",
    "first_seen": "2026-11-11T12:00:48+00:00",
    "last_seen": "2026-11-11T12:00:48+00:00",
@@ -1220,7 +1237,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27600"
   },
   "ajurd:27602": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "first_seen": "2026-11-11T12:00:40+00:00",
    "last_seen": "2026-11-11T12:00:40+00:00",
@@ -1233,7 +1250,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27602"
   },
   "ajurd:27606": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "first_seen": "2026-11-12T12:54:11+00:00",
    "last_seen": "2026-11-12T12:54:11+00:00",
@@ -1254,7 +1271,7 @@
    "title": "Ավտոմեքենա BMW 525 I"
   },
   "ajurd:27618": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-11T12:00:06+00:00",
    "last_seen": "2026-11-11T12:00:06+00:00",
    "posted": false,
@@ -1309,7 +1326,7 @@
    "title": "Ավտոմեքենա VAZ 21070"
   },
   "ajurd:27632": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "first_seen": "2026-11-11T12:00:36+00:00",
    "last_seen": "2026-11-11T12:00:36+00:00",
@@ -1336,7 +1353,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27633"
   },
   "ajurd:27637": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-11T12:00:06+00:00",
    "last_seen": "2026-11-11T12:00:06+00:00",
    "posted": false,
@@ -1344,7 +1361,7 @@
    "title": "Ավտոմեքենա HYUNDAI SOLARIS 1.4"
   },
   "ajurd:27647": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-11T12:00:06+00:00",
    "last_seen": "2026-11-11T12:00:06+00:00",
    "posted": false,
@@ -1366,7 +1383,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27648"
   },
   "ajurd:27656": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-11T12:00:06+00:00",
    "last_seen": "2026-11-11T12:00:06+00:00",
    "posted": false,
@@ -1374,7 +1391,7 @@
    "title": "Ավտոմեքենա MERCEDES-BENZ C240 4 MATIC"
   },
   "ajurd:27657": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-11T12:00:06+00:00",
    "last_seen": "2026-11-11T12:00:06+00:00",
    "posted": false,
@@ -1396,7 +1413,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27658"
   },
   "ajurd:27659": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -1404,7 +1421,7 @@
    "title": "Ավտոմեքենա OPEL VECTRA 2.1 I"
   },
   "ajurd:27660": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-11T12:00:06+00:00",
    "last_seen": "2026-11-11T12:00:06+00:00",
    "posted": false,
@@ -1420,7 +1437,7 @@
    "title": "Բնակելի տուն, Արտաշատ"
   },
   "ajurd:27670": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "first_seen": "2026-11-12T12:54:05+00:00",
    "last_seen": "2026-11-12T12:54:05+00:00",
@@ -1446,7 +1463,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27672"
   },
   "ajurd:27676": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-11T12:00:54+00:00",
    "last_seen": "2026-11-11T12:00:54+00:00",
@@ -1644,7 +1661,7 @@
    "title": "Ավտոմեքենա OPEL ZAFIRA 1.8L"
   },
   "ajurd:27714": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-12T12:53:47+00:00",
    "posted": false,
@@ -1731,7 +1748,7 @@
    "title": "Ոսկյա շղթա"
   },
   "ajurd:27724": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-13T12:21:40+00:00",
    "last_seen": "2026-11-13T12:21:40+00:00",
@@ -1805,7 +1822,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27741"
   },
   "ajurd:27743": {
-   "active": true,
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-11-11T12:00:06+00:00",
    "last_seen": "2026-11-12T20:56:29+00:00",
@@ -1936,7 +1953,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27759"
   },
   "ajurd:27769": {
-   "active": true,
+   "active": false,
    "cat": "commercial",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "last_seen": "2026-11-13T20:36:46+00:00",
@@ -2060,7 +2077,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27778"
   },
   "ajurd:27779": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "first_seen": "2026-11-13T12:21:28+00:00",
    "last_seen": "2026-11-13T12:21:28+00:00",
@@ -2103,7 +2120,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27782"
   },
   "ajurd:27783": {
-   "active": true,
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-11-13T12:21:45+00:00",
    "last_seen": "2026-11-13T12:21:45+00:00",
@@ -2114,6 +2131,14 @@
    "ru": "Ոսկյա շղթա",
    "title": "Ոսկյա շղթա",
    "url": "https://www.ajurd.am/hy/lot-item?i=27783"
+  },
+  "ajurd:27784": {
+   "active": true,
+   "first_seen": "2026-11-23T14:50:33+00:00",
+   "last_seen": "2026-11-23T14:50:33+00:00",
+   "posted": false,
+   "price": 1029880,
+   "title": "Ավտոմեքենա OPEL ASTRA 1.4 I"
   },
   "ajurd:27789": {
    "active": true,
@@ -2127,6 +2152,83 @@
    "ru": "RENAULT DUSTER 1.6 · 2017 г. · пробег 137 км",
    "title": "Ավտոմեքենա RENAULT DUSTER 1.6",
    "url": "https://www.ajurd.am/hy/lot-item?i=27789"
+  },
+  "ajurd:27790": {
+   "active": true,
+   "cat": "car",
+   "first_seen": "2026-11-23T14:51:48+00:00",
+   "hy": "Ավտոմեքենա TOYOTA CAMRY TRD 3.5",
+   "hy_at": "2026-11-23T18:51:52+04:00",
+   "last_seen": "2026-11-23T14:51:48+00:00",
+   "msg": 439,
+   "msg_hy": 54,
+   "posted": true,
+   "posted_at": "2026-11-23T18:51:48+04:00",
+   "posted_hy": true,
+   "price": 7220000,
+   "ru": "TOYOTA CAMRY TRD 3.5 · 2021 г.",
+   "title": "Ավտոմեքենա TOYOTA CAMRY TRD 3.5",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27790"
+  },
+  "ajurd:27793": {
+   "active": true,
+   "cat": "car",
+   "first_seen": "2026-11-23T14:51:39+00:00",
+   "hy": "Ավտոմեքենա MITSUBISHI PAJERO 3.0I",
+   "hy_at": "2026-11-23T18:51:43+04:00",
+   "last_seen": "2026-11-23T14:51:39+00:00",
+   "msg": 438,
+   "msg_hy": 53,
+   "posted": true,
+   "posted_at": "2026-11-23T18:51:39+04:00",
+   "posted_hy": true,
+   "price": 1440000,
+   "ru": "MITSUBISHI PAJERO 3.0I · 1997 г.",
+   "title": "Ավտոմեքենա MITSUBISHI PAJERO 3.0I",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27793"
+  },
+  "ajurd:27794": {
+   "active": true,
+   "first_seen": "2026-11-23T14:50:33+00:00",
+   "last_seen": "2026-11-23T14:50:33+00:00",
+   "posted": false,
+   "price": 245700,
+   "title": "Ոսկյա շղթա"
+  },
+  "ajurd:27795": {
+   "active": true,
+   "cat": "car",
+   "first_seen": "2026-11-23T14:51:30+00:00",
+   "hy": "Ավտոմեքենա KIA FORTE 2.0L",
+   "hy_at": "2026-11-23T18:51:34+04:00",
+   "last_seen": "2026-11-23T14:51:30+00:00",
+   "msg": 437,
+   "msg_hy": 52,
+   "posted": true,
+   "posted_at": "2026-11-23T18:51:30+04:00",
+   "posted_hy": true,
+   "price": 3435200,
+   "ru": "KIA FORTE 2.0L · 2017 г.",
+   "title": "Ավտոմեքենա KIA FORTE 2.0L",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27795"
+  },
+  "ajurd:27800": {
+   "active": true,
+   "cat": "apartment",
+   "first_seen": "2026-11-23T14:51:10+00:00",
+   "hy": "ԲՆԱԿԱՐԱՆ, ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ",
+   "hy_at": "2026-11-23T18:51:14+04:00",
+   "last_seen": "2026-11-23T14:51:10+00:00",
+   "mkt": -69,
+   "msg": 435,
+   "msg_hy": 50,
+   "posted": true,
+   "posted_at": "2026-11-23T18:51:10+04:00",
+   "posted_hy": true,
+   "price": 20754582,
+   "ru": "Квартира 88,1 м² · Ереван, Арабкир",
+   "title": "ԲՆԱԿԱՐԱՆ, ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27800"
   },
   "ajurd:27830": {
    "active": true,
@@ -2144,6 +2246,23 @@
    "ru": "HYUNDAI SONATA 2.4 L · 2018 г.",
    "title": "Ավտոմեքենա HYUNDAI SONATA 2.4 L",
    "url": "https://www.ajurd.am/hy/lot-item?i=27830"
+  },
+  "ajurd:27839": {
+   "active": true,
+   "cat": "car",
+   "first_seen": "2026-11-23T14:51:21+00:00",
+   "hy": "Ավտոմեքենա OPEL ZAFIRA 1.8L",
+   "hy_at": "2026-11-23T18:51:25+04:00",
+   "last_seen": "2026-11-23T14:51:21+00:00",
+   "msg": 436,
+   "msg_hy": 51,
+   "posted": true,
+   "posted_at": "2026-11-23T18:51:21+04:00",
+   "posted_hy": true,
+   "price": 1168000,
+   "ru": "OPEL ZAFIRA 1.8L · 1999 г.",
+   "title": "Ավտոմեքենա OPEL ZAFIRA 1.8L",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27839"
   },
   "amiobank:02ef7405-d867-4781-a910-1bbd9bb8dbc9": {
    "active": true,
@@ -2400,10 +2519,14 @@
    "active": true,
    "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
+   "hy": "Տարածք",
+   "hy_at": "2026-11-23T18:52:45+04:00",
    "last_seen": "2026-11-19T21:44:50+00:00",
    "msg": 387,
+   "msg_hy": 63,
    "posted": true,
    "posted_at": "2026-11-20T01:44:50+04:00",
+   "posted_hy": true,
    "price": 162000000,
    "ru": "Коммерческая недвижимость 271 м² · Ереван, Малатия-Себастия",
    "title": "Տարածք",
@@ -2782,10 +2905,14 @@
    "active": true,
    "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
+   "hy": "Կոտայքի մարզ, համայնք Չարենցավան, գյուղ Արզական, Շինարարների փողոց 6 բնակելի տուն",
+   "hy_at": "2026-11-23T18:52:37+04:00",
    "last_seen": "2026-11-19T13:20:47+00:00",
    "msg": 367,
+   "msg_hy": 61,
    "posted": true,
    "posted_at": "2026-11-19T17:20:47+04:00",
+   "posted_hy": true,
    "price": 90000000,
    "ru": "Дом · с. Арзакан (Котайк)",
    "title": "Կոտայքի մարզ, համայնք Չարենցավան, գյուղ Արզական, Շինարարների փողոց 6 բնակելի տուն",
@@ -2815,8 +2942,12 @@
   "araratbank:17912769416874": {
    "active": true,
    "first_seen": "2026-10-22T20:30:03+00:00",
+   "hy": "Շիրակի մարզ համայնք Գյումրի Ղանդիլյան փողոց 10 շենք 13 բնակարան",
+   "hy_at": "2026-11-23T18:52:33+04:00",
    "last_seen": "2026-10-22T20:30:03+00:00",
+   "msg_hy": 60,
    "posted": true,
+   "posted_hy": true,
    "price": 21000000,
    "title": "Շիրակի մարզ համայնք Գյումրի Ղանդիլյան փողոց 10 շենք 13 բնակարան"
   },
@@ -3191,11 +3322,20 @@
   },
   "ardshinbank:aragatsotn-ef41f3330d0f": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Արագածավան 0.69հա",
+   "hy_at": "2026-11-23T18:52:00+04:00",
+   "last_seen": "2026-11-23T14:51:56+00:00",
+   "msg": 440,
+   "msg_hy": 55,
+   "posted": true,
+   "posted_at": "2026-11-23T18:51:56+04:00",
+   "posted_hy": true,
    "price": 1430000,
-   "title": "համայնք Արագածավան 0.69հա"
+   "ru": "Участок 6 900 м² · Арагацаван (Арагацотн)",
+   "title": "համայնք Արագածավան 0.69հա",
+   "url": "https://ardshinbank.am/Information/aragatsotn?lang=hy"
   },
   "ardshinbank:aragatsotn-f1b427443664": {
    "active": true,
@@ -3228,11 +3368,20 @@
   },
   "ardshinbank:aragatsotn-f7eda843a1c8": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Ծաղկահովիտ, գյուղ Հնաբերդ, 18-րդ փողոց 2 բնակելի տուն",
+   "hy_at": "2026-11-23T18:52:16+04:00",
+   "last_seen": "2026-11-23T14:52:12+00:00",
+   "msg": 442,
+   "msg_hy": 57,
+   "posted": true,
+   "posted_at": "2026-11-23T18:52:12+04:00",
+   "posted_hy": true,
    "price": 3200000,
-   "title": "համայնք Ծաղկահովիտ, գյուղ Հնաբերդ, 18-րդ փողոց 2 բնակելի տուն"
+   "ru": "Дом · с. Гнаберд (Арагацотн)",
+   "title": "համայնք Ծաղկահովիտ, գյուղ Հնաբերդ, 18-րդ փողոց 2 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/aragatsotn?lang=hy"
   },
   "ardshinbank:aragatsotn-f866c2fc03a7": {
    "active": false,
@@ -4384,11 +4533,20 @@
   },
   "ardshinbank:shirak-d674f78c7b75": {
    "active": true,
+   "cat": "apartment",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Մարզ Շիրակ, համայնք Գյումրի ք. Վարդ-Բաղ 2-րդ թաղամաս 5 շենք, 18 բնակարան",
+   "hy_at": "2026-11-23T18:52:08+04:00",
+   "last_seen": "2026-11-23T14:52:04+00:00",
+   "msg": 441,
+   "msg_hy": 56,
+   "posted": true,
+   "posted_at": "2026-11-23T18:52:04+04:00",
+   "posted_hy": true,
    "price": 10600000,
-   "title": "Մարզ Շիրակ, համայնք Գյումրի ք. Վարդ-Բաղ 2-րդ թաղամաս 5 շենք, 18 բնակարան"
+   "ru": "Квартира · Гюмри (Ширак)",
+   "title": "Մարզ Շիրակ, համայնք Գյումրի ք. Վարդ-Բաղ 2-րդ թաղամաս 5 շենք, 18 բնակարան",
+   "url": "https://ardshinbank.am/Information/shirak?lang=hy"
   },
   "ardshinbank:shirak-dee2ced64f15": {
    "active": true,
@@ -4526,6 +4684,23 @@
    "posted": true,
    "price": 7000000,
    "title": "Սիսիան ք. Շիրվանզադե փ. 10 շենք 13 բնակարան"
+  },
+  "ardshinbank:syunik-b6239d1ad997": {
+   "active": true,
+   "cat": "house",
+   "first_seen": "2026-11-23T14:50:46+00:00",
+   "hy": "Գորիս, Գ. Սևյան փողոց 1-ին նրբանցք 4 բնակելի տուն",
+   "hy_at": "2026-11-23T18:50:50+04:00",
+   "last_seen": "2026-11-23T14:50:46+00:00",
+   "msg": 432,
+   "msg_hy": 47,
+   "posted": true,
+   "posted_at": "2026-11-23T18:50:46+04:00",
+   "posted_hy": true,
+   "price": 17000000,
+   "ru": "Дом · Горис (Сюник)",
+   "title": "Գորիս, Գ. Սևյան փողոց 1-ին նրբանցք 4 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/syunik?lang=hy"
   },
   "ardshinbank:syunik-b7cb03295075": {
    "active": true,
@@ -5787,6 +5962,23 @@
    "price": 15623100,
    "title": "Аукцион золотых украшений, 14 предм."
   },
+  "borsa:gold-ՀԷԲ-26.56-26.76": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-11-23T14:51:02+00:00",
+   "hy": "Ոսկյա զարդերի աճուրդ (լոտեր՝ 21) — վաճառվում են առանձին",
+   "hy_at": "2026-11-23T18:51:06+04:00",
+   "last_seen": "2026-11-23T14:51:02+00:00",
+   "msg": 434,
+   "msg_hy": 49,
+   "posted": true,
+   "posted_at": "2026-11-23T18:51:02+04:00",
+   "posted_hy": true,
+   "price": 111400,
+   "ru": "Аукцион золотых украшений (лотов: 21) — продаются по отдельности",
+   "title": "Аукцион золотых украшений (лотов: 21) — продаются по отдельности",
+   "url": "https://borsa.am/lots/gold.html?lang=hy"
+  },
   "borsa:gold-ՎՏԲ-2026-10-22": {
    "active": false,
    "first_seen": "2026-10-22T20:30:22+00:00",
@@ -5909,7 +6101,7 @@
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:gold-ՎՏԲ-26.1935-26.1983": {
-   "active": true,
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-11-20T13:01:24+00:00",
    "hy": "Ոսկյա զարդերի խմբաքանակ (լոտեր՝ 48) — վաճառվում է միայն ամբողջությամբ",
@@ -5923,6 +6115,23 @@
    "price": 34068316,
    "ru": "Партия золотых украшений (лотов: 48) — продаётся только целиком",
    "title": "Партия золотых украшений (лотов: 48) — продаётся только целиком",
+   "url": "https://borsa.am/lots/gold.html?lang=hy"
+  },
+  "borsa:gold-ՎՏԲ-26.1984-26.2008": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-11-23T14:50:54+00:00",
+   "hy": "Ոսկյա զարդերի խմբաքանակ (լոտեր՝ 25) — վաճառվում է միայն ամբողջությամբ",
+   "hy_at": "2026-11-23T18:50:58+04:00",
+   "last_seen": "2026-11-23T14:50:54+00:00",
+   "msg": 433,
+   "msg_hy": 48,
+   "posted": true,
+   "posted_at": "2026-11-23T18:50:54+04:00",
+   "posted_hy": true,
+   "price": 27885431,
+   "ru": "Партия золотых украшений (лотов: 25) — продаётся только целиком",
+   "title": "Партия золотых украшений (лотов: 25) — продаётся только целиком",
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:realty-.-05b79b6320": {
@@ -6612,10 +6821,14 @@
    "active": true,
    "cat": "other",
    "first_seen": "2026-11-19T21:44:00+00:00",
+   "hy": "ԱՄԻՕ-25/16) 3, 4, 5 լոտերի վաճառքը՝ որպես մեկ միասնական համալիր",
+   "hy_at": "2026-11-23T18:52:29+04:00",
    "last_seen": "2026-11-19T21:44:00+00:00",
    "msg": 376,
+   "msg_hy": 59,
    "posted": true,
    "posted_at": "2026-11-20T01:44:00+04:00",
+   "posted_hy": true,
    "price": 251010000,
    "ru": "Объект",
    "title": "ԱՄԻՕ-25/16) 3, 4, 5 լոտերի վաճառքը՝ որպես մեկ միասնական համալիր",
@@ -7581,11 +7794,21 @@
   },
   "borsa:transport-ՄԿ 26/4-1ca9bb4ab2": {
    "active": true,
+   "cat": "car",
+   "drop": 5,
+   "drop_at": "2026-11-23T18:50:37+04:00",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
-   "price": 2316000,
-   "title": "CHEVROLET NIVA 212300-55 LC"
+   "hy": "CHEVROLET NIVA 212300-55 LC",
+   "hy_at": "2026-11-23T18:50:42+04:00",
+   "last_seen": "2026-11-23T14:50:37+00:00",
+   "msg": 431,
+   "msg_hy": 46,
+   "posted": true,
+   "posted_hy": true,
+   "price": 2200000,
+   "ru": "CHEVROLET NIVA 212300-55 LC · 2020 г.",
+   "title": "CHEVROLET NIVA 212300-55 LC",
+   "url": "https://borsa.am/lots/transport.html?lang=hy"
   },
   "borsa:transport-ՄԿ 26/5-fc284cff8b": {
    "active": true,
@@ -8373,5 +8596,5 @@
   "digest_week": "2026-W47",
   "digest_week_hy": "2026-W47"
  },
- "updated": "2026-11-22T20:30:18+00:00"
+ "updated": "2026-11-23T14:52:49+00:00"
 }
