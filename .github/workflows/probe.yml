@@ -5,13 +5,30 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          UA="Mozilla/5.0"
-          for u in "https://fcachurd.am/hy/gold-auction/lots?auction_id=4001" "https://fcachurd.am/hy/gold-auction/lot-details/174091" "https://fcachurd.am/hy/gold-auction/lot-details/174092"; do
-            echo "=== $u"
-            curl -sL -A "$UA" "$u" -o p.html; wc -c p.html
-            grep -oiE '<img[^>]*>' p.html | sort | uniq -c | head -20
-            grep -oiE 'url\([^)]*\)' p.html | sort | uniq -c | head
-            grep -oiE '(data-src|data-image|data-zoom|href)="[^"]*\.(jpe?g|png|webp)[^"]*"' p.html | sort | uniq -c | head
-          done
-          echo "=== detail full"
-          curl -sL -A "$UA" "https://fcachurd.am/hy/gold-auction/lot-details/174091" | sed -n '/product-details/,$p' | head -c 6000
+          pip install -q beautifulsoup4
+          python3 - <<'PY'
+          import re, urllib.request, collections, os
+          from bs4 import BeautifulSoup
+          def get(u):
+              return urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent":"Mozilla/5.0"}), timeout=30).read().decode()
+          B="https://fcachurd.am"
+          os.makedirs("img", exist_ok=True)
+          for aid in (4001, 4002, 3999):
+              s=BeautifulSoup(get(f"{B}/hy/gold-auction/lots?auction_id={aid}"),"html.parser")
+              cards=s.select(".auction-item-2")
+              src=[ (c.select_one("img") or {}).get("src","") for c in cards]
+              orig=collections.Counter(re.search(r"_(\d+)-\d+-\d+\.", x).group(1) if re.search(r"_(\d+)-\d+-\d+\.", x) else "?" for x in src)
+              print("auction",aid,"cards",len(cards),"unique imgs",len(set(src)),"orig auctions",orig.most_common(8))
+              for c in cards[:3]:
+                  a=c.select_one('a[href*="lot-details/"]')
+                  lid=re.search(r"lot-details/(\d+)",a["href"]).group(1)
+                  d=BeautifulSoup(get(f"{B}/hy/gold-auction/lot-details/{lid}"),"html.parser")
+                  w=d.select_one(".product-details-slider-wrapper")
+                  imgs=[i.get("data-mfp-src") or i.get("src") for i in (w.select("img") if w else [])]
+                  print("  lot",lid,"photos",len(imgs),imgs[:4])
+                  if aid==4001 and imgs:
+                      open(f"img/{lid}.jpg","wb").write(urllib.request.urlopen(urllib.request.Request(imgs[0].replace("http://","https://"),headers={"User-Agent":"Mozilla/5.0"})).read())
+          PY
+          ls -la img
+      - uses: actions/upload-artifact@v4
+        with: {name: photos, path: img}
