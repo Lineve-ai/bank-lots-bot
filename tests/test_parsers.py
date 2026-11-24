@@ -674,6 +674,16 @@ def test_fastbank_log(tmp_path):
     assert "переоценён 1 раз: 1 лотов, цена за грамм — медиана 108% от ЦБ" in text
     # второй запуск: страницы уже открыты — не открываем снова
     assert fl.record(datetime(2026, 11, 7), auctions, 46787.0, pages.__getitem__, log) == 0
+    # фото выдаёт аукцион/лот первого выставления
+    assert lots[0]["first"] == "3818/2" and lots[0]["photo"].endswith("84a614_3818-2-1.JPG")
+    data = {"lots": {
+        "172019": {"auction": 3953, "num": "3953/6", "first": "3953/6", "price": 99700, "day": "2026-11-17"},
+        "174091": {"auction": 4001, "num": "4001/1", "first": "3953/6", "price": 99700, "day": "2026-11-25"},
+        "174092": {"auction": 4001, "num": "4001/2", "first": "3683/5", "price": 13100, "day": "2026-11-25"},
+    }}
+    text = fl.summary(data)
+    assert "По фото: изделий 2, лотов-повторов 2 из 3" in text
+    assert "Изделий, встреченных 2+ раза: 1, из них цена менялась у 0" in text
 
 
 def _all_fixture_lots():

@@ -87,6 +87,11 @@ def parse_lots(html: str) -> tuple[str, list[dict]]:
         over = card.select_one(".overrated")
         over_n = re.search(r"Վերագնահատված\s*(\d+)", over.get_text()) if over else None
         bids = card.select_one(".total-bids")
+        # Фото лота: имя файла «…_3953-6-1.JPG» = аукцион и номер лота, где изделие выставили впервые.
+        # При повторном выставлении номер лота новый, а фото старое — так видно повторы.
+        img = card.select_one("img")
+        photo = img.get("src", "") if img else ""
+        first = re.search(r"_(\d+)-(\d+)-\d+\.\w+$", photo)
         lots.append({
             "id": int(re.search(r"lot-details/(\d+)", link["href"]).group(1)),
             "num": clean(num.get_text()).replace("Լոտ N", "").strip() if num else "",
@@ -94,6 +99,8 @@ def parse_lots(html: str) -> tuple[str, list[dict]]:
             "price": parse_price(amount.get_text()) or 0,
             "reappraised": int(over_n.group(1)) if over_n else 0,
             "bids": int(re.sub(r"\D", "", bids.get_text()) or 0) if bids else 0,
+            "photo": photo,
+            "first": f"{first.group(1)}/{first.group(2)}" if first else "",
         })
     return condition, lots
 

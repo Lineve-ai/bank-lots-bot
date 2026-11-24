@@ -54,7 +54,8 @@ def record(day: datetime, auctions: list[dict], gold_rate: float | None, get_det
             entry.update(day=day.date().isoformat(), auction=a["id"], num=lot["num"],
                          category=lot["category"], price=lot["price"],
                          reappraised=lot.get("reappraised", 0), bids=lot.get("bids", 0),
-                         condition=a.get("condition", ""))
+                         condition=a.get("condition", ""), photo=lot.get("photo", ""),
+                         first=lot.get("first", ""))
     # выборка страниц: сначала переоценённые, затем столько же обычных
     todo = [k for k, v in lots.items() if v.get("day") == day.date().isoformat() and "composition" not in v]
     over = [k for k in todo if lots[k]["reappraised"]]
@@ -107,6 +108,23 @@ def summary(data: dict) -> str:
     for ids in multi[:5]:
         hist = " → ".join(f"{lots[i]['day']} {lots[i]['num']} {lots[i]['price']:,} ֏".replace(",", " ") for i in ids)
         lines.append(f"  {lots[ids[0]]['category']}, {lots[ids[0]]['composition']}: {hist}")
+    # история изделий по фото: «first» = аукцион/лот первого выставления
+    items = defaultdict(list)
+    for v in lots.values():
+        if v.get("first"):
+            items[v["first"]].append(v)
+    if items:
+        relisted = [v for v in lots.values() if v.get("first") and v["first"] != v.get("num")]
+        lines.append(f"По фото: изделий {len(items)}, лотов-повторов {len(relisted)} из "
+                     f"{sum(1 for v in lots.values() if v.get('first'))}")
+        ages = [v["auction"] - int(v["first"].split("/")[0]) for v in relisted]
+        if ages:
+            lines.append(f"Сколько аукционов назад выставлено впервые: медиана {statistics.median(ages):.0f} "
+                         f"(≈6 аукционов в день), максимум {max(ages)}")
+        prices = [sorted({x["price"] for x in vs}) for vs in items.values() if len(vs) > 1]
+        if prices:
+            cut = sum(1 for ps in prices if len(ps) > 1)
+            lines.append(f"Изделий, встреченных 2+ раза: {len(prices)}, из них цена менялась у {cut}")
     return "\n".join(lines)
 
 
