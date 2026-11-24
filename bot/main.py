@@ -257,6 +257,27 @@ def run() -> int:
                 digest_line += f"\nНе удалось отправить армянскую подборку недели: {e}"
         if not dry:
             state.meta["digest_week_hy"] = now.strftime("%G-W%V")
+
+    # «Итоги торгов недели: квартиры» (ajurd.am): по субботам после 11:00, в оба канала
+    from . import sold_week
+    from .sources import ajurd_results
+    done = ajurd_results.load()["done"]
+    for lang, api, ch, enabled in (("ru", channel_api, channel, True), ("hy", hy_api if channel_hy else None, channel_hy, bool(channel_hy))):
+        if not enabled or not (dry or sold_week.is_due(state.meta, now, lang)):
+            continue
+        text = sold_week.build(done, state.lots, now, ch or "", lang)
+        if dry:
+            print("-" * 60 + f"\n[итоги торгов недели · {lang}, пример]\n" + (text or "за неделю не продано ни одной квартиры"))
+            continue
+        if text:
+            try:
+                api.post(text)
+                digest_line += f"\n🔨 Итоги торгов недели опубликованы ({lang})"
+            except Exception as e:
+                digest_line += f"\nНе удалось отправить итоги торгов недели ({lang}): {e}"
+        else:
+            digest_line += f"\nИтоги торгов недели ({lang}) пропущены: квартир не продано"
+        sold_week.mark_done(state.meta, now, lang)
     if not dry:
         state.save()
 

@@ -825,3 +825,34 @@ def test_ajurd_sold_lot_returns():
     R.update(data, {"27772": {"category": "house", "title": "x", "start": 1, "current": 1, "bids": 0, "round": 2}},
              lambda i: "")
     assert data["done"][0]["returned"] and "победитель не оплатил): 1" in R.summary(data)
+
+
+def test_sold_week_post():
+    from datetime import datetime, timedelta, timezone
+    from bot import sold_week
+    from bot.hy import has_russian
+    now = datetime(2026, 11, 28, 11, 30, tzinfo=timezone(timedelta(hours=4)))     # суббота
+    done = [
+        {"id": "26318", "category": "apartment", "outcome": "sold", "title": "ԲՆԱԿԱՐԱՆ, ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ",
+         "community": "Արաբկիր", "area": 72.4, "start": 31_417_500, "final": 43_917_500, "bids": 122,
+         "final_pct_start": 139.8, "checked": "2026-11-24"},
+        {"id": "27751", "category": "apartment", "outcome": "sold", "title": "Բնակարան, Գորիս",
+         "community": "Գորիս", "area": 48.3, "start": 11_600_000, "final": 11_700_000, "bids": 1,
+         "final_pct_start": 100.9, "checked": "2026-11-23"},
+        {"id": "1", "category": "apartment", "outcome": "no_bids", "title": "Բնակարան, Վայք", "checked": "2026-11-25"},
+        {"id": "2", "category": "car", "outcome": "sold", "title": "x", "start": 1, "final": 2, "checked": "2026-11-25"},
+        {"id": "3", "category": "apartment", "outcome": "sold", "title": "Բնակարան, Իջևան", "start": 1, "final": 2,
+         "checked": "2026-11-10"},                                                        # старше недели
+    ]
+    lots = {"ajurd:26318": {"msg": 216, "msg_hy": 40}}
+    ru = sold_week.build(done, lots, now, "@bank_lots_am")
+    assert "Продано: 2 · без покупателя: 1" in ru
+    assert "<b>Ереван, Арабкир</b> · 72,4 м² — старт 31,4 млн ֏ → <b>продана за 43,9 млн ֏</b> (+40%, 122 ставки)" in ru
+    assert "607 000 ֏ за м² — на 19% ниже средней по району (748 000 ֏)" in ru
+    assert "https://t.me/bank_lots_am/216" in ru and "lot-item?i=27751" in ru
+    assert "<b>Горис</b> · 48,3 м²" in ru and "(+1%, 1 ставка)" in ru and "Իջևան" not in ru
+    hy = sold_week.build(done, lots, now, "@bank_lots_hy", "hy")
+    assert not has_russian(hy) and "Երևան, Արաբկիր" in hy and "https://t.me/bank_lots_hy/40" in hy
+    assert sold_week.build([d for d in done if d["outcome"] != "sold"], lots, now) is None
+    assert sold_week.is_due({}, now) and not sold_week.is_due({"results_week": now.strftime("%G-W%V")}, now)
+    assert not sold_week.is_due({}, now - timedelta(days=1))
