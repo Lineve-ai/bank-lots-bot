@@ -6,9 +6,11 @@
 Как: каждый лот, который бот видел в активных торгах, запоминается в «tracking».
 Когда лот пропадает из списка, бот один раз открывает его страницу и записывает итог
 в «done»:
-  sold        — торги закончились со ставками, цена = последняя ставка;
-  relisted    — ставки были, но лот снова выставлен (вероятно, победитель не оплатил);
-  no_bids     — ставок не было, назначен следующий круг (на 10% дешевле);
+  sold        — торги закончились со ставками, цена = последняя ставка. После торгов на
+                странице стоит «Սկիզբը: <дата>» — через 8 дней после конца торгов, при том же
+                круге и старте; это НЕ новый круг (срок оплаты/оформления, по наблюдениям 11.2026);
+  relisted    — ставки были, но лот снова выставлен: круг вырос или старт снизился;
+  no_bids     — ставок не было;
   withdrawn   — снят с торгов, причина в «reason» (например, должник погасил долг);
   unknown     — страницу не удалось разобрать (сырые поля сохраняются).
 Сырые поля страницы сохраняются всегда — правила можно уточнить задним числом.
@@ -31,6 +33,7 @@ def load(path: Path = RESULTS_PATH) -> dict:
         data = {}
     data.setdefault("tracking", {})
     data.setdefault("done", [])
+    fix_legacy(data)
     return data
 
 
@@ -57,7 +60,48 @@ def snapshot(card: dict, detail: dict, category: str) -> dict:
     return snap
 
 
-def parse_outcome(page: str, now: datetime | None = None) -> dict:
+def _classify_after(bids: int, raw: dict, snap: dict | None) -> str:
+    """Торги закончились, на странице только одна дата. Новый круг — только если вырос круг
+    или снизился старт; иначе со ставками — продан."""
+    from .ajurd import _num, _price
+    if not bids:
+        return "no_bids"
+    if snap:
+        new_round = int(_num(raw.get("round", "")) or 0)
+        new_start = _price(raw.get("start", ""))
+        if (new_round and new_round > (snap.get("round") or 0)) or \
+           (new_start and snap.get("start") and new_start < snap["start"]):
+            return "relisted"
+    return "sold"
+
+
+def fix_legacy(data: dict) -> int:
+    """Записи до 24.11.2026: «sold» ошибочно считались «relisted». Пересчитываем по сырым полям."""
+    fixed = 0
+    for d in data["done"]:
+        if d.get("outcome") == "relisted" and "/" not in d["raw"].get("dates", ""):
+            kind = _classify_after(d.get("bids", 0), d["raw"], d)
+            if kind != d["outcome"]:
+                d["outcome"] = kind
+                if kind == "sold":
+                    d["deadline"] = d["raw"]["dates"]
+                    _metrics(d, d.get("gold_rate"))
+                fixed += 1
+    return fixed
+
+
+def _metrics(entry: dict, gold_rate: float | None) -> None:
+    if entry["category"] == "gold" and gold_rate and entry.get("weight") and entry.get("probe"):
+        metal = entry["weight"] * entry["probe"] / 1000 * gold_rate
+        entry["gold_rate"] = gold_rate
+        entry["start_pct_metal"] = round(100 * entry["start"] / metal, 1) if entry.get("start") else None
+        if entry["outcome"] == "sold" and entry.get("final"):
+            entry["final_pct_metal"] = round(100 * entry["final"] / metal, 1)
+    if entry["outcome"] == "sold" and entry.get("final") and entry.get("start"):
+        entry["final_pct_start"] = round(100 * entry["final"] / entry["start"], 1)
+
+
+def parse_outcome(page: str, now: datetime | None = None, snap: dict | None = None) -> dict:
     from .ajurd import YEREVAN, _li, _num, _price
     now = now or datetime.now(timezone.utc)
     raw = {
@@ -81,8 +125,11 @@ def parse_outcome(page: str, now: datetime | None = None) -> dict:
         else:
             out["outcome"] = "sold" if bids else "no_bids"
     elif dates:
-        out["outcome"] = "relisted" if bids else "no_bids"
-        out["next_start_price"] = _price(raw["start"])
+        out["outcome"] = _classify_after(bids, raw, snap)
+        if out["outcome"] == "sold":
+            out["deadline"] = dates
+        else:
+            out["next_start_price"] = _price(raw["start"])
     else:
         out["outcome"] = "unknown"
     return out
@@ -94,30 +141,27 @@ def update(data: dict, active: dict, get_page, gold_rate: float | None = None,
     get_page(id) -> HTML страницы лота. Возвращает число записанных итогов."""
     now = now or datetime.now(timezone.utc)
     tracking = data["tracking"]
+    sold = {d["id"]: d for d in data["done"] if d.get("outcome") == "sold"}
     for lot_id, snap in active.items():
         snap["last_seen"] = now.date().isoformat()
         tracking[lot_id] = snap
+        # «проданный» лот снова в торгах — победитель не оплатил (бывают ставки-пустышки)
+        if lot_id in sold and not sold[lot_id].get("returned"):
+            sold[lot_id]["returned"] = now.date().isoformat()
     recorded = checks = 0
     for lot_id in [i for i in tracking if i not in active]:
         if checks >= max_checks:
             break
         checks += 1
         try:
-            res = parse_outcome(get_page(lot_id), now)
+            res = parse_outcome(get_page(lot_id), now, tracking[lot_id])
         except Exception as exc:  # сайт недоступен — попробуем на следующем запуске
             print(f"ajurd итоги: лот {lot_id} не открылся: {exc}")
             continue
         if res["outcome"] == "active":
             continue          # просто не попал в список в этот раз
         entry = dict(tracking.pop(lot_id), id=lot_id, checked=now.date().isoformat(), **res)
-        if entry["category"] == "gold" and gold_rate and entry.get("weight") and entry.get("probe"):
-            metal = entry["weight"] * entry["probe"] / 1000 * gold_rate
-            entry["gold_rate"] = gold_rate
-            entry["start_pct_metal"] = round(100 * entry["start"] / metal, 1) if entry.get("start") else None
-            if entry["outcome"] == "sold" and entry.get("final"):
-                entry["final_pct_metal"] = round(100 * entry["final"] / metal, 1)
-        if entry["outcome"] == "sold" and entry.get("final") and entry.get("start"):
-            entry["final_pct_start"] = round(100 * entry["final"] / entry["start"], 1)
+        _metrics(entry, gold_rate)
         data["done"].append(entry)
         recorded += 1
     return recorded
@@ -135,6 +179,9 @@ def summary(data: dict) -> str:
         by_cat[d["category"]][d["outcome"]] += 1
     for cat, c in sorted(by_cat.items()):
         lines.append(f"{cat}: " + ", ".join(f"{k} {v}" for k, v in c.most_common()))
+    back = sum(1 for d in done if d.get("returned"))
+    if back:
+        lines.append(f"«Проданные», но снова выставленные (победитель не оплатил): {back}")
     sold = [d for d in done if d["outcome"] == "sold" and d.get("final_pct_start")]
     if sold:
         pcts = sorted(d["final_pct_start"] for d in sold)

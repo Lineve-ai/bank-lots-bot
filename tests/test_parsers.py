@@ -606,7 +606,10 @@ def test_ajurd_outcomes():
     from bot.sources.ajurd_results import parse_outcome
     after = datetime(2026, 11, 13, 9, 0, tzinfo=timezone.utc)
     before = datetime(2026, 11, 10, 9, 0, tzinfo=timezone.utc)
-    assert parse_outcome(PAGE_RELISTED, after)["outcome"] == "relisted"
+    # после торгов: одна дата через 8 дней, круг и старт те же — это продажа, а не новый круг
+    sold_after = parse_outcome(PAGE_RELISTED, after, {"round": 4, "start": 10_060_200})
+    assert sold_after["outcome"] == "sold" and sold_after["final"] == 11_760_200
+    assert parse_outcome(PAGE_RELISTED, after, {"round": 3, "start": 11_178_000})["outcome"] == "relisted"
     w = parse_outcome(PAGE_WITHDRAWN, after)
     assert w["outcome"] == "withdrawn" and "կարճվել" in w["reason"]
     s = parse_outcome(PAGE_SOLD_GOLD, after)
@@ -628,12 +631,18 @@ def test_ajurd_results_update():
     assert set(data["tracking"]) == {"27723", "27490"} and not data["done"]
     pages = {"27723": PAGE_SOLD_GOLD, "27490": PAGE_RELISTED}
     assert R.update(data, {}, pages.__getitem__, 47_648.0, now) == 2
+    assert next(d for d in data["done"] if d["id"] == "27490")["outcome"] == "sold"
     assert not data["tracking"]
     sold = next(d for d in data["done"] if d["id"] == "27723")
     assert sold["outcome"] == "sold" and sold["final_pct_start"] == 114.0
     assert sold["start_pct_metal"] == 94.3 and sold["final_pct_metal"] == 107.6   # 3,4 г × 0,583 × 47 648 ֏
     text = R.summary(data)
     assert "gold: sold 1" in text and "медиана 107.6%" in text
+    # старая запись, ошибочно сохранённая как relisted, исправляется при загрузке
+    legacy = {"tracking": {}, "done": [dict(flat, id="1", outcome="relisted", bids=17, final=11_760_200,
+                                            raw={"dates": "17-11-2026 15:19", "round": "4", "start": "10,060,200 դրամ"})]}
+    legacy["done"][0]["round"] = 4
+    assert R.fix_legacy(legacy) == 1 and legacy["done"][0]["outcome"] == "sold"
 
 
 def test_ajurd_results_site_down():
@@ -807,3 +816,12 @@ def test_description_cut_at_sentence_end():
     assert cut_text(text, 60) == "1995թ., Բենզին, Մեխանիկական, Բավարար."
     assert cut_text("ք․ Երևան, Արաբկիր, Վրացական փողոց 17 շենք, բնակարան 3", 30).endswith("…")  # нет точки — по слову
     assert cut_text("Квартира на 3-м этаже. Нужен ремонт. Балкон застеклён.", 40) == "Квартира на 3-м этаже. Нужен ремонт."
+
+
+def test_ajurd_sold_lot_returns():
+    from bot.sources import ajurd_results as R
+    data = {"tracking": {}, "done": [{"id": "27772", "category": "house", "outcome": "sold", "start": 1, "final": 9,
+                                      "final_pct_start": 900.0, "raw": {"dates": "/"}}]}
+    R.update(data, {"27772": {"category": "house", "title": "x", "start": 1, "current": 1, "bids": 0, "round": 2}},
+             lambda i: "")
+    assert data["done"][0]["returned"] and "победитель не оплатил): 1" in R.summary(data)
