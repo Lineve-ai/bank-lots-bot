@@ -850,6 +850,7 @@ def test_sold_week_post():
     assert "<b>Ереван, Арабкир</b> · 72,4 м² — старт 31,4 млн ֏ → <b>продана за 43,9 млн ֏</b> (+40%, 122 ставки)" in ru
     assert "607 000 ֏ за м² — на 19% ниже средней по району (748 000 ֏)" in ru
     assert "https://t.me/bank_lots_am/216" in ru and "lot-item?i=27751" in ru
+    assert ru.endswith("#итоги_торгов #квартира")
     assert "<b>Горис</b> · 48,3 м²" in ru and "(+1%, 1 ставка)" in ru and "Իջևան" not in ru
     hy = sold_week.build(done, lots, now, "@bank_lots_hy", "hy")
     assert not has_russian(hy) and "Երևան, Արաբկիր" in hy and "https://t.me/bank_lots_hy/40" in hy
@@ -890,6 +891,7 @@ def test_sold_week_cars():
     assert "грузовик MERCEDES-BENZ ACTROS 4850</a> — 10-й круг, <b>ушла за 7,8 млн ֏</b>, 12 ставок" in ru
     assert "FORD FUSION 2.5</a> — 915 072 ֏ (20% оценки 4,5 млн ֏), 14-й круг, до 30.11" in ru
     assert "OPEL VECTRA" not in ru and "BMW 525" not in ru and "OLD" not in ru
+    assert ru.endswith("#итоги_торгов #авто")
     hy = sold_week.build_cars(done, tracking, {}, now, "@bank_lots_hy", "hy")
     assert not has_russian(hy) and "բեռնատար MERCEDES" in hy and "lot-item?i=27024" in hy
     assert sold_week.build_cars(done[3:], {}, {}, now) is None

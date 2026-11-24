@@ -73,6 +73,7 @@ TEXT = {
         "head": "🏆 <b>Лучшее за неделю</b> ({since}–{now})",
         "count": "За неделю в канале — лотов: {n}",
         "forward": "Перешлите тем, кто ищет квартиру, дом или машину 👉 {channel}",
+        "tags": "#лучшее_за_неделю",
         "footer": "<i>Цены и условия уточняйте у банка.</i>",
         "no_price": "цена по запросу",
     },
@@ -86,6 +87,7 @@ TEXT = {
         "head": "🏆 <b>Շաբաթվա լավագույնը</b> ({since}–{now})",
         "count": "Շաբաթվա ընթացքում ալիքում՝ {n} լոտ",
         "forward": "Ուղարկեք նրանց, ով բնակարան, տուն կամ մեքենա է փնտրում 👉 {channel}",
+        "tags": "#շաբաթվա_լավագույնը",
         "footer": "<i>Գներն ու պայմանները ճշտեք բանկում։</i>",
         "no_price": "գինը՝ ըստ հարցման",
     },
@@ -154,5 +156,6 @@ def build(lots: dict[str, dict], now: datetime, channel: str = "", lang: str = "
             lines += [title, *items, ""]
     if channel.startswith("@"):
         lines.append(t["forward"].format(channel=html.escape(channel)))
+    lines.append(t["tags"])
     lines.append(t["footer"])
     return "\n".join(lines)
