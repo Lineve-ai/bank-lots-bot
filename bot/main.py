@@ -261,23 +261,27 @@ def run() -> int:
     # «Итоги торгов недели: квартиры» (ajurd.am): по субботам после 11:00, в оба канала
     from . import sold_week
     from .sources import ajurd_results
-    done = ajurd_results.load()["done"]
+    results = ajurd_results.load()
+    done, tracking = results["done"], results["tracking"]
     for lang, api, ch, enabled in (("ru", channel_api, channel, True), ("hy", hy_api if channel_hy else None, channel_hy, bool(channel_hy))):
         if not enabled or not (dry or sold_week.is_due(state.meta, now, lang)):
             continue
-        text = sold_week.build(done, state.lots, now, ch or "", lang)
-        if dry:
-            print("-" * 60 + f"\n[итоги торгов недели · {lang}, пример]\n" + (text or "за неделю не продано ни одной квартиры"))
-            continue
-        if text:
-            try:
-                api.post(text)
-                digest_line += f"\n🔨 Итоги торгов недели опубликованы ({lang})"
-            except Exception as e:
-                digest_line += f"\nНе удалось отправить итоги торгов недели ({lang}): {e}"
-        else:
-            digest_line += f"\nИтоги торгов недели ({lang}) пропущены: квартир не продано"
-        sold_week.mark_done(state.meta, now, lang)
+        posts = (("квартиры", sold_week.build(done, state.lots, now, ch or "", lang)),
+                 ("машины", sold_week.build_cars(done, tracking, state.lots, now, ch or "", lang)))
+        for what, text in posts:
+            if dry:
+                print("-" * 60 + f"\n[итоги торгов недели: {what} · {lang}, пример]\n" + (text or "пусто — пост не выйдет"))
+                continue
+            if text:
+                try:
+                    api.post(text)
+                    digest_line += f"\n🔨 Итоги торгов недели: {what} опубликованы ({lang})"
+                except Exception as e:
+                    digest_line += f"\nНе удалось отправить итоги торгов недели: {what} ({lang}): {e}"
+            else:
+                digest_line += f"\nИтоги торгов недели: {what} ({lang}) пропущены — за неделю нечего показать"
+        if not dry:
+            sold_week.mark_done(state.meta, now, lang)
     if not dry:
         state.save()
 

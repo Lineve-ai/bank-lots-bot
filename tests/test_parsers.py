@@ -856,3 +856,40 @@ def test_sold_week_post():
     assert sold_week.build([d for d in done if d["outcome"] != "sold"], lots, now) is None
     assert sold_week.is_due({}, now) and not sold_week.is_due({"results_week": now.strftime("%G-W%V")}, now)
     assert not sold_week.is_due({}, now - timedelta(days=1))
+
+
+def test_sold_week_cars():
+    from datetime import datetime, timedelta, timezone
+    from bot import sold_week
+    from bot.hy import has_russian
+    now = datetime(2026, 11, 28, 11, 30, tzinfo=timezone(timedelta(hours=4)))
+    done = [
+        {"id": "27024", "category": "car", "outcome": "sold", "title": "Ավտոմեքենա MERCEDES-BENZ ML 320", "round": 11,
+         "start": 641_569, "final": 860_000, "appraisal": 2_300_000, "bids": 21, "checked": "2026-11-23"},
+        {"id": "26997", "category": "car", "outcome": "sold", "title": "Բեռնատար ավտոմեքենա MERCEDES-BENZ ACTROS 4850",
+         "round": 10, "start": 7_188_587, "final": 7_800_000, "appraisal": None, "bids": 12, "checked": "2026-11-22"},
+        {"id": "27469", "category": "car", "outcome": "sold", "title": "Ավտոմեքենա NISSAN SENTRA SV 1.8", "round": 2,
+         "start": 1_680_000, "final": 2_030_000, "appraisal": 2_100_000, "bids": 7, "checked": "2026-11-23"},
+        {"id": "1", "category": "car", "outcome": "no_bids", "title": "Ավտոմեքենա X", "checked": "2026-11-24"},
+        {"id": "2", "category": "car", "outcome": "sold", "title": "Ավտոմեքենա OLD", "final": 5, "start": 5,
+         "checked": "2026-11-01"},
+    ]
+    tracking = {
+        "26877": {"category": "car", "title": "Ավտոմեքենա FORD FUSION 2.5", "round": 14, "start": 915_072,
+                  "appraisal": 4_500_000, "end": "30.11.2026 15:00"},
+        "26823": {"category": "car", "title": "Ավտոմեքենա OPEL VECTRA", "round": 9, "start": 200_000,
+                  "appraisal": 1_200_000, "end": "30.11.2026 15:00"},                    # круг < 10
+        "26933": {"category": "car", "title": "Ավտոմեքենա BMW 525 I", "round": 13, "start": 411_218,
+                  "appraisal": 1_820_000, "end": "20.11.2026 15:00"},                    # уже закончились
+    }
+    ru = sold_week.build_cars(done, tracking, {"ajurd:27024": {"msg": 300}}, now, "@bank_lots_am")
+    assert "Продано: 3 из 4 завершившихся торгов" in ru
+    assert ("<a href=\"https://t.me/bank_lots_am/300\">MERCEDES-BENZ ML 320</a> — 11-й круг, "
+            "<b>ушла за 860 000 ֏</b> = 37% оценки (2,3 млн ֏), 21 ставка") in ru
+    assert ru.index("ML 320") < ru.index("SENTRA") < ru.index("ACTROS")              # дешевле от оценки — выше
+    assert "грузовик MERCEDES-BENZ ACTROS 4850</a> — 10-й круг, <b>ушла за 7,8 млн ֏</b>, 12 ставок" in ru
+    assert "FORD FUSION 2.5</a> — 915 072 ֏ (20% оценки 4,5 млн ֏), 14-й круг, до 30.11" in ru
+    assert "OPEL VECTRA" not in ru and "BMW 525" not in ru and "OLD" not in ru
+    hy = sold_week.build_cars(done, tracking, {}, now, "@bank_lots_hy", "hy")
+    assert not has_russian(hy) and "բեռնատար MERCEDES" in hy and "lot-item?i=27024" in hy
+    assert sold_week.build_cars(done[3:], {}, {}, now) is None

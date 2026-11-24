@@ -1,4 +1,4 @@
-"""Еженедельный пост «Итоги торгов недели: квартиры» (ajurd.am).
+"""Еженедельные посты «Итоги торгов недели» (ajurd.am): квартиры и машины.
 
 Выходит по субботам, при первом запуске после 11:00 по Еревану, в оба канала.
 Берёт итоги, которые бот собрал за 7 дней (data/ajurd_results.json): за сколько
@@ -140,6 +140,118 @@ def build(done: list[dict], lots_state: dict, now: datetime, channel: str = "", 
     if len(sold) > MAX_ITEMS:
         lines.append(t["more"].format(n=len(sold) - MAX_ITEMS))
     lines += ["", t["about"].format(src=SOURCE_NOTE)]
+    if channel.startswith("@"):
+        lines.append(t["forward"].format(channel=e(channel)))
+    return "\n".join(lines)
+
+
+# ---------------------------------------------------------------- машины
+
+CAR_CHEAP_SHARE = 0.30     # «дешевле 30% оценки»
+CAR_CHEAP_ROUND = 10
+CAR_MAX_ACTIVE = 7
+
+CAR_TEXT = {
+    "ru": {
+        "head": "🚗 <b>Итоги торгов недели: машины</b> ({since}–{now})",
+        "count": "Продано: {sold} из {total} завершившихся торгов",
+        "item": "• <a href=\"{url}\">{name}</a> — {round}-й круг, <b>ушла за {final}</b>{pct}, {bids}",
+        "pct": " = {n}% оценки ({appr})",
+        "cheap_head": "<b>Сейчас на торгах дешевле 30% оценки:</b>",
+        "cheap": "• <a href=\"{url}\">{name}</a> — {start} ({n}% оценки {appr}), {round}-й круг, до {end}",
+        "truck": "грузовик ",
+        "about": ("<i>Торги ajurd.am по решению суда. Машины стоят на спецстоянке, осмотреть можно, "
+                  "проехаться — нет. Каждый круг без покупателя старт снижается на 10%, после 15-го круга "
+                  "цена больше не снижается. Победитель ещё должен оплатить.</i>"),
+        "forward": "Перешлите тем, кто ищет машину 👉 {channel}",
+    },
+    "hy": {
+        "head": "🚗 <b>Շաբաթվա աճուրդների արդյունքները՝ մեքենաներ</b> ({since}–{now})",
+        "count": "Վաճառվել է՝ {sold}՝ ավարտված {total} աճուրդից",
+        "item": "• <a href=\"{url}\">{name}</a> — {round}-րդ փուլ, <b>վաճառվել է {final}</b>{pct}, {bids}",
+        "pct": "՝ գնահատման {n}%-ը ({appr})",
+        "cheap_head": "<b>Հիմա աճուրդում՝ գնահատման 30%-ից էժան․</b>",
+        "cheap": "• <a href=\"{url}\">{name}</a> — {start} (գնահատման {n}%-ը՝ {appr}), {round}-րդ փուլ, մինչև {end}",
+        "truck": "բեռնատար ",
+        "about": ("<i>ajurd.am-ի աճուրդներ՝ դատարանի որոշմամբ։ Մեքենաները հատուկ կայանատեղիում են. "
+                  "կարելի է զննել, բայց ոչ փորձարկել։ Յուրաքանչյուր փուլ առանց գնորդի մեկնարկային գինը "
+                  "իջնում է 10%-ով, 15-րդ փուլից հետո գինն այլևս չի իջնում։ Հաղթողը դեռ պետք է վճարի։</i>"),
+        "forward": "Ուղարկեք նրանց, ով մեքենա է փնտրում 👉 {channel}",
+    },
+}
+
+
+def _car_name(title: str, lang: str) -> str:
+    t = CAR_TEXT[lang]
+    title = (title or "").strip()
+    low = title.lower()
+    for prefix, extra in (("բեռնատար ավտոմեքենա", t["truck"]), ("ավտոմեքենա", "")):
+        if low.startswith(prefix):
+            return extra + title[len(prefix):].strip(" ,`՝") or title
+    return title
+
+
+def _car_url(lot_id: str, lots_state: dict, channel: str, lang: str) -> str:
+    msg = (lots_state.get(f"ajurd:{lot_id}") or {}).get("msg" if lang == "ru" else "msg_hy")
+    if msg and channel.startswith("@"):
+        return f"https://t.me/{channel[1:]}/{msg}"
+    return LOT_URL.format(lot_id)
+
+
+def _end_date(end: str, now: datetime) -> datetime | None:
+    try:
+        return datetime.strptime(end or "", "%d.%m.%Y %H:%M").replace(tzinfo=now.tzinfo)
+    except ValueError:
+        return None
+
+
+def build_cars(done: list[dict], tracking: dict, lots_state: dict, now: datetime,
+               channel: str = "", lang: str = "ru") -> str | None:
+    t, m = CAR_TEXT[lang], TEXT[lang]
+    e = html.escape
+    since = now - timedelta(days=7)
+    week = [d for d in done if d.get("category") == "car" and _within(d.get("checked"), since)]
+    sold = [d for d in week if d.get("outcome") == "sold" and d.get("final")]
+    finished = [d for d in week if d.get("outcome") in ("sold", "no_bids")]
+
+    def share(d, key):
+        return d[key] / d["appraisal"] if d.get("appraisal") else 9.0
+
+    sold.sort(key=lambda d: share(d, "final"))
+    cheap = []
+    for lot_id, d in (tracking or {}).items():
+        if d.get("category") != "car" or not d.get("appraisal") or not d.get("start"):
+            continue
+        end = _end_date(d.get("end"), now)
+        if (d.get("round") or 0) >= CAR_CHEAP_ROUND and share(d, "start") <= CAR_CHEAP_SHARE and end and end > now:
+            cheap.append((share(d, "start"), lot_id, d, end))
+    cheap.sort(key=lambda x: x[0])
+    if not sold and not cheap:
+        return None
+
+    lines = [t["head"].format(since=f"{since:%d.%m}", now=f"{now:%d.%m}")]
+    if finished:
+        lines.append(t["count"].format(sold=len(sold), total=len(finished)))
+    lines.append("")
+    for d in sold[:MAX_ITEMS]:
+        pct = (t["pct"].format(n=round(100 * share(d, "final")), appr=_money(d["appraisal"], m))
+               if d.get("appraisal") else "")
+        bids = _bids_ru(d.get("bids") or 0) if lang == "ru" else f"{d.get('bids') or 0} հայտ"
+        lines.append(t["item"].format(url=_car_url(d["id"], lots_state, channel, lang),
+                                      name=e(_car_name(d.get("title"), lang)), round=d.get("round") or "?",
+                                      final=_money(d["final"], m), pct=pct, bids=bids))
+    if len(sold) > MAX_ITEMS:
+        lines.append(m["more"].format(n=len(sold) - MAX_ITEMS))
+    if cheap:
+        lines += ["", t["cheap_head"]]
+        for sh, lot_id, d, end in cheap[:CAR_MAX_ACTIVE]:
+            lines.append(t["cheap"].format(url=_car_url(lot_id, lots_state, channel, lang),
+                                           name=e(_car_name(d.get("title"), lang)), start=_money(d["start"], m),
+                                           n=round(100 * sh), appr=_money(d["appraisal"], m),
+                                           round=d.get("round"), end=f"{end:%d.%m}"))
+        if len(cheap) > CAR_MAX_ACTIVE:
+            lines.append(m["more"].format(n=len(cheap) - CAR_MAX_ACTIVE))
+    lines += ["", t["about"]]
     if channel.startswith("@"):
         lines.append(t["forward"].format(channel=e(channel)))
     return "\n".join(lines)
