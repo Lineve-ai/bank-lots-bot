@@ -1,0 +1,17 @@
+name: probe-photos
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA="Mozilla/5.0"
+          for u in "https://fcachurd.am/hy/gold-auction/lots?auction_id=4001" "https://fcachurd.am/hy/gold-auction/lot-details/174091" "https://fcachurd.am/hy/gold-auction/lot-details/174092"; do
+            echo "=== $u"
+            curl -sL -A "$UA" "$u" -o p.html; wc -c p.html
+            grep -oiE '<img[^>]*>' p.html | sort | uniq -c | head -20
+            grep -oiE 'url\([^)]*\)' p.html | sort | uniq -c | head
+            grep -oiE '(data-src|data-image|data-zoom|href)="[^"]*\.(jpe?g|png|webp)[^"]*"' p.html | sort | uniq -c | head
+          done
+          echo "=== detail full"
+          curl -sL -A "$UA" "https://fcachurd.am/hy/gold-auction/lot-details/174091" | sed -n '/product-details/,$p' | head -c 6000
