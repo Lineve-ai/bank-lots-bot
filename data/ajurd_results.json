@@ -5141,6 +5141,20 @@
   }
  ],
  "tracking": {
+  "22489": {
+   "appraisal": null,
+   "area": 50.4,
+   "bids": 0,
+   "category": "house",
+   "city": "Երևան",
+   "community": "Կենտրոն",
+   "current": 37330875,
+   "end": "07.12.2026 14:39",
+   "last_seen": "2026-11-25",
+   "round": 3,
+   "start": 37330875,
+   "title": "ԲՆԱԿԵԼԻ ՏՈՒՆ, ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ"
+  },
   "26398": {
    "appraisal": null,
    "area": 453.97,
@@ -5841,6 +5855,20 @@
    "start": 25380000,
    "title": "ՇԻՆՈՒԹՅՈՒՆ, ԵՐԵՎԱՆ, ՆՈՐ-ՆՈՐՔ"
   },
+  "27678": {
+   "appraisal": 635000,
+   "area": null,
+   "bids": 0,
+   "category": "car",
+   "city": "",
+   "community": "",
+   "current": 411480,
+   "end": "07.12.2026 14:45",
+   "last_seen": "2026-11-25",
+   "round": 3,
+   "start": 411480,
+   "title": "Ավտոմեքենա VAZ 21099"
+  },
   "27683": {
    "appraisal": null,
    "area": 188.4,
@@ -5925,6 +5953,20 @@
    "start": 11002500,
    "title": "Բնակարան, Վայք"
   },
+  "27699": {
+   "appraisal": 21000000,
+   "area": null,
+   "bids": 0,
+   "category": "car",
+   "city": "",
+   "community": "",
+   "current": 13608000,
+   "end": "07.12.2026 14:57",
+   "last_seen": "2026-11-25",
+   "round": 3,
+   "start": 13608000,
+   "title": "Ավտոմեքենա LIXIANG L7 PRO"
+  },
   "27702": {
    "appraisal": null,
    "area": null,
@@ -5953,6 +5995,20 @@
    "start": 3240000,
    "title": "Բեռնատար ավտոմեքենա FORD TRANSIT 2.2TD"
   },
+  "27704": {
+   "appraisal": null,
+   "area": 600.0,
+   "bids": 0,
+   "category": "land",
+   "city": "Կոտայք",
+   "community": "Զորավան",
+   "current": 2083725,
+   "end": "07.12.2026 14:33",
+   "last_seen": "2026-11-25",
+   "round": 3,
+   "start": 2083725,
+   "title": "Հողամաս, Զորավան"
+  },
   "27708": {
    "appraisal": null,
    "area": 221.7,
@@ -5967,6 +6023,20 @@
    "start": 13729500,
    "title": "Բնակելի տուն, Վանաշեն"
   },
+  "27709": {
+   "appraisal": null,
+   "area": 273.9,
+   "bids": 0,
+   "category": "house",
+   "city": "Գեղարքունիք",
+   "community": "Նորատուս",
+   "current": 12575250,
+   "end": "07.12.2026 15:10",
+   "last_seen": "2026-11-25",
+   "round": 3,
+   "start": 12575250,
+   "title": "Բնակելի տուն, Նորատուս"
+  },
   "27711": {
    "appraisal": 1200000,
    "area": null,
@@ -5980,6 +6050,34 @@
    "round": 2,
    "start": 864000,
    "title": "Ավտոմեքենա OPEL ZAFIRA 1.8L"
+  },
+  "27718": {
+   "appraisal": 5000000,
+   "area": null,
+   "bids": 0,
+   "category": "car",
+   "city": "",
+   "community": "",
+   "current": 3600000,
+   "end": "07.12.2026 15:00",
+   "last_seen": "2026-11-25",
+   "round": 2,
+   "start": 3600000,
+   "title": "Ավտոմեքենա FORD TRANSIT 2.4 TD"
+  },
+  "27734": {
+   "appraisal": null,
+   "area": 171.5,
+   "bids": 0,
+   "category": "house",
+   "city": "Արագածոտն",
+   "community": "Եղնիկ",
+   "current": 10455000,
+   "end": "07.12.2026 14:36",
+   "last_seen": "2026-11-25",
+   "round": 1,
+   "start": 10455000,
+   "title": "Բնակելի տուն, Եղնիկ"
   },
   "27737": {
    "appraisal": 700000,
@@ -6181,6 +6279,20 @@
    "round": 1,
    "start": 2316930,
    "title": "Հողամաս, Աշտարակ"
+  },
+  "27782": {
+   "appraisal": null,
+   "area": 340.0,
+   "bids": 0,
+   "category": "house",
+   "city": "Արարատ",
+   "community": "Գոռավան",
+   "current": 27810000,
+   "end": "07.12.2026 15:00",
+   "last_seen": "2026-11-25",
+   "round": 2,
+   "start": 27810000,
+   "title": "Բնակելի տուն, Գոռավան"
   },
   "27784": {
    "appraisal": 1287350,
