@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import html
+import json
 import re
 import time
 
@@ -101,6 +102,12 @@ def _format(change: Change, desc_limit: int) -> str:
             lines.append(f"<i>Цена золота ЦБ{rate_date}: {money(round(extra['rate']))} за 1 г (999){only}</i>")
         if extra.get("stones"):
             lines.append(f"💎 Есть изделия с бриллиантами: {extra['stones']}")
+        if extra.get("album"):
+            from .sources.fastbank_gold import album_line
+            lines.append("")
+            lines.append("📸 <b>В альбоме</b> (по порядку фото):")
+            lines += [f'<a href="{e(it["url"], quote=True)}">{e(album_line(i, it))}</a>'
+                      for i, it in enumerate(extra["album"], 1)]
     elif change.kind == "price_drop" and change.old_price:
         lines.append(f"💰 <s>{money(change.old_price)}</s> → <b>{money(lot.price)}</b>")
     elif lot.start_price and lot.price and lot.start_price > lot.price:
@@ -153,6 +160,12 @@ def auction_ru(note: str) -> str:
     return ("Аукцион с " if m.group(2) == "ից" else "Аукцион ") + m.group(1)
 
 
+def album_photos(lot: Lot) -> list[str] | None:
+    """Ссылки на фото альбома лота (если он есть)."""
+    album = (lot.extra or {}).get("album")
+    return [it["photo"] for it in album if it.get("photo")] if album else None
+
+
 def _cut(text: str, limit: int) -> str:
     return cut_text(text, limit)
 
@@ -178,8 +191,22 @@ class TelegramChannel:
             raise RuntimeError(f"Telegram {method}: {data.get('description')}")
         raise RuntimeError(f"Telegram {method}: слишком много повторов")
 
-    def post(self, text: str, photo: str = "") -> int | None:
-        """Публикует пост и возвращает номер сообщения в канале (для ссылок из подборки)."""
+    def post(self, text: str, photo: str = "", album: list[str] | None = None) -> int | None:
+        """Публикует пост и возвращает номер сообщения в канале (для ссылок из подборки).
+        album — ссылки на фото (2–10): уходят альбомом, текст — подписью к нему
+        (или отдельным сообщением следом, если длиннее лимита подписи)."""
+        if album and len(album) >= 2:
+            fits = plain_len(text) <= CAPTION_LIMIT
+            media = [{"type": "photo", "media": url} for url in album[:10]]
+            if fits:
+                media[0].update(caption=text, parse_mode="HTML")
+            try:
+                data = self._call("sendMediaGroup", {"chat_id": self.channel, "media": json.dumps(media)})
+                time.sleep(self.pause)
+                if fits:
+                    return ((data.get("result") or [{}])[0]).get("message_id")
+            except RuntimeError as exc:
+                print(f"Альбом не отправился ({exc}) — отправим обычным постом")
         if photo and plain_len(text) <= CAPTION_LIMIT:
             try:
                 data = self._call("sendPhoto", {"chat_id": self.channel, "photo": photo, "caption": text, "parse_mode": "HTML"})

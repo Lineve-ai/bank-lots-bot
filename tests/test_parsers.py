@@ -771,7 +771,7 @@ def test_second_channel_flow(tmp_path):
         def __init__(self, token, channel, pause=0):
             self.channel = channel
 
-        def post(self, text, photo=""):
+        def post(self, text, photo="", album=None):
             sent.append((self.channel, text))
             return len(sent)
 
@@ -905,3 +905,61 @@ def test_sold_week_cars():
     hy = sold_week.build_cars(done, tracking, {}, now, "@bank_lots_hy", "hy")
     assert not has_russian(hy) and "բեռնատար MERCEDES" in hy and "lot-item?i=27024" in hy
     assert sold_week.build_cars(done[3:], {}, {}, now) is None
+
+
+def test_fastbank_album():
+    from datetime import datetime
+    from bot import hy as hymod
+    from bot.sources import fastbank_gold as fg
+    from bot.state import Change
+    from bot.telegram import album_photos, format_post, plain_len, TelegramChannel
+    detail = read("fast_detail_169326.html").replace(
+        '<div class="product-details-content">',
+        '<div class="product-details-slider-wrapper"><img src="https://fcachurd.am/assets/images/e8/small_1-1-1.JPG" '
+        'data-mfp-src="http://fcachurd.am/assets/images/82/big_1-1-1.JPG"></div><div class="product-details-content">')
+
+    def lot(i, cat, price, first, photo=True):
+        return {"id": i, "num": f"4001/{i}", "category": cat, "price": price, "first": first,
+                "photo": f"https://fcachurd.am/assets/images/x/{i}_{first.replace('/', '-')}-1.JPG" if photo else ""}
+    auctions = [
+        {"id": 4001, "condition": "В основном повреждённые", "start": datetime(2026, 11, 26, 11),
+         "lots": [lot(1, "кольца", 50_000, "3990/1"), lot(2, "разное", 9_000, "3990/2"), lot(3, "серьги", 70_000, "3700/3")]},
+        {"id": 4002, "condition": "В основном целые", "start": datetime(2026, 11, 26, 13),
+         "lots": [lot(4, "кольца", 90_000, "3800/4"), lot(5, "кольца", 30_000, "3950/5"), lot(6, "цепочки", 120_000, "3950/6"),
+                  lot(7, "кулоны", 13_000, "3950/7", photo=False), lot(8, "кольца", 30_000, "3950/5")]},   # 8 = тот же, что 5
+    ]
+    album = fg.pick_album(auctions, lambda _id: detail, size=5)
+    cats = [a["category"] for a in album]
+    # целые первыми, по одной категории по кругу, «разное» и лоты без фото — не берём, повтор изделия — тоже
+    assert cats == ["кольца", "серьги", "цепочки", "кольца", "кольца"], cats
+    assert album[0]["price"] == 30_000 and album[0]["photo"] == "https://fcachurd.am/assets/images/82/big_1-1-1.JPG"
+    assert album[0]["probe"] == "583" and album[0]["weight"] == 1.1 and album[0]["pieces"] == 1
+    assert fg.album_line(1, album[0]) == "1. Кольцо · 583 · 1,1 г — 30 000 ֏"
+    assert fg.album_line(2, {**album[1], "pieces": 2, "stones": True}, "hy") == "2. Ականջօղեր (2 հատ) · 583 · 1,1 գ 💎 — 70 000 ֏"
+    for a in auctions:
+        a["details"] = []
+    post = fg.build_day_post(datetime(2026, 11, 26), auctions, 41358.0, "25.11.2026", album)
+    assert post.photo == album[0]["photo"] and len(album_photos(post)) == 5
+    ru = format_post(Change("new", post))
+    assert "📸 <b>В альбоме</b>" in ru and "1. Кольцо · 583 · 1,1 г — 30 000 ֏</a>" in ru and plain_len(ru) <= 1024
+    hy = hymod.format_post(Change("new", post))
+    assert "Ալբոմում" in hy and not hymod.has_russian(hy) and plain_len(hy) <= 1024
+
+    calls = []
+
+    class Fake(TelegramChannel):
+        def _call(self, method, payload):
+            calls.append((method, payload))
+            if method == "sendMediaGroup" and "bad" in payload["media"]:
+                raise RuntimeError("wrong file")
+            return {"ok": True, "result": [{"message_id": 77}] if method == "sendMediaGroup" else {"message_id": 78}}
+    ch = Fake("t", "@c", pause=0)
+    assert ch.post("короткий", "p", ["a", "b"]) == 77
+    media = json.loads(calls[-1][1]["media"])
+    assert media[0]["caption"] == "короткий" and "caption" not in media[1]
+    calls.clear()
+    assert ch.post("x" * 1100, "p", ["a", "b"]) == 78                 # длинный текст — следом отдельным сообщением
+    assert [c[0] for c in calls] == ["sendMediaGroup", "sendMessage"] and "caption" not in calls[0][1]["media"]
+    calls.clear()
+    assert ch.post("текст", "p", ["bad", "b"]) == 78
+    assert calls[0][0] == "sendMediaGroup" and calls[1][0] == "sendPhoto"   # альбом не прошёл — обычный пост

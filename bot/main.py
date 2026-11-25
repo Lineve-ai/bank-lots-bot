@@ -30,7 +30,7 @@ from . import digest, hy
 from .models import CATEGORIES
 from .sources import SOURCES
 from .state import Change, State
-from .telegram import TelegramChannel, format_post
+from .telegram import TelegramChannel, album_photos, format_post
 
 STATE_PATH = Path(__file__).resolve().parent.parent / "data" / "state.json"
 
@@ -163,7 +163,7 @@ def run() -> int:
             print("-" * 60 + f"\n[армянский канал{label}]\n" + text)
             return
         try:
-            msg_id = hy_api.post(text, change.lot.photo)
+            msg_id = hy_api.post(text, change.lot.photo, album_photos(change.lot))
         except Exception as e:
             print(f"Армянский канал: не удалось отправить {change.lot.key}: {e}")
             return
@@ -178,7 +178,7 @@ def run() -> int:
             print("-" * 60 + "\n" + text)
         else:
             try:
-                msg_id = channel_api.post(text, change.lot.photo)
+                msg_id = channel_api.post(text, change.lot.photo, album_photos(change.lot))
             except Exception as e:
                 print(f"Не удалось отправить {change.lot.key}: {e}")
                 continue
@@ -206,7 +206,7 @@ def run() -> int:
                 print("-" * 60 + "\n[из запаса]\n" + text)
             else:
                 try:
-                    msg_id = channel_api.post(text, lot.photo)
+                    msg_id = channel_api.post(text, lot.photo, album_photos(lot))
                 except Exception as e:
                     print(f"Не удалось отправить {lot.key}: {e}")
                     continue

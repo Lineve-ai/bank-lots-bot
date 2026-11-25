@@ -277,6 +277,12 @@ def _format(change: Change, desc_limit: int) -> str:
             lines.append(f"<i>ԿԲ ոսկու գինը{date}՝ {money(round(extra['rate']))} 1 գ-ի համար (999){only}</i>")
         if extra.get("stones"):
             lines.append(f"💎 Կան ադամանդներով իրեր՝ {extra['stones']}")
+        if extra.get("album"):
+            from .sources.fastbank_gold import album_line
+            lines.append("")
+            lines.append("📸 <b>Ալբոմում</b> (լուսանկարների հերթականությամբ)՝")
+            lines += [f'<a href="{e(it["url"], quote=True)}">{e(album_line(i, it, "hy"))}</a>'
+                      for i, it in enumerate(extra["album"], 1)]
     elif change.kind == "price_drop" and change.old_price:
         lines.append(f"💰 <s>{money(change.old_price)}</s> → <b>{money(lot.price)}</b>")
     elif lot.start_price and lot.price and lot.start_price > lot.price:

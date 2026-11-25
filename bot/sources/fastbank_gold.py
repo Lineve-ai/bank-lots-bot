@@ -26,6 +26,15 @@ BASE = "https://fcachurd.am"
 UPCOMING = BASE + "/hy/gold-auction/upcoming"
 YEREVAN = timezone(timedelta(hours=4))
 SAMPLE_PER_DAY = 6   # сколько лотов открыть подробно для сравнения с ценой ЦБ
+ALBUM_SIZE = 8       # сколько украшений показать в альбоме (Telegram разрешает до 10)
+INTACT = "В основном целые"
+# Украшения, которые интересно показать фотографией (без «разного», слитков, монет, часов)
+ALBUM_CATEGORIES = ["кольца", "серьги", "цепочки", "браслеты", "кулоны", "подвески", "колье", "комплекты", "кресты"]
+ITEM_NAMES = {   # категория → (рус., арм.) для подписи одного лота
+    "кольца": ("Кольцо", "Մատանի"), "серьги": ("Серьги", "Ականջօղեր"), "цепочки": ("Цепочка", "Շղթա"),
+    "браслеты": ("Браслет", "Թևնոց"), "кулоны": ("Кулон", "Կուլոն"), "подвески": ("Подвеска", "Կախազարդ"),
+    "колье": ("Колье", "Վզնոց"), "комплекты": ("Комплект", "Կոմպլեկտ"), "кресты": ("Крестик", "Խաչ"),
+}
 
 CATEGORY_RU = {
     "Մատանիներ": "кольца", "Վզնոցներ": "колье", "Ականջօղեր": "серьги",
@@ -132,6 +141,85 @@ def parse_composition(html: str) -> str:
     return "+".join(f"{p}:{w:g}" for p, w in pairs)
 
 
+def parse_photo(html: str) -> str:
+    """Крупное фото со страницы лота (data-mfp-src), иначе обычное."""
+    img = _soup(html).select_one(".product-details-slider-wrapper img, img[data-mfp-src]")
+    if not img:
+        return ""
+    src = img.get("data-mfp-src") or img.get("src") or ""
+    return src.replace("http://", "https://", 1)
+
+
+def count_items(html: str) -> int:
+    """Сколько изделий в лоте: у каждого в описании свой «քաշը` … գրամ»."""
+    box = _soup(html).select_one(".product-details-content")
+    return len(re.findall(r"քաշը", box.get_text(" "))) if box else 0
+
+
+def _first_auction(lot: dict) -> int:
+    try:
+        return int(lot.get("first", "").split("/")[0])
+    except ValueError:
+        return 0
+
+
+def pick_album(auctions: list[dict], get_detail, size: int = ALBUM_SIZE) -> list[dict]:
+    """Украшения для альбома дня: с фото, из понятных категорий, по одному из каждой
+    категории по кругу. Сначала аукционы «в основном целые», внутри — изделия,
+    выставленные впервые позже всех (их ещё меньше видели), потом подешевле."""
+    pool = [(a.get("condition") == INTACT, l) for a in auctions for l in a.get("lots", [])
+            if l.get("photo") and l.get("price") and l.get("category") in ALBUM_CATEGORIES]
+    pool.sort(key=lambda x: (not x[0], -_first_auction(x[1]), x[1]["price"]))
+    queues = {c: [l for _, l in pool if l["category"] == c] for c in ALBUM_CATEGORIES}
+    picked, seen = [], set()
+    while len(picked) < size and any(queues.values()):
+        for c in ALBUM_CATEGORIES:
+            while queues[c]:
+                lot = queues[c].pop(0)
+                if lot.get("first") and lot["first"] in seen:
+                    continue
+                seen.add(lot.get("first"))
+                picked.append(lot)
+                break
+            if len(picked) >= size:
+                break
+    album = []
+    for lot in picked:
+        item = {"photo": lot["photo"], "category": lot["category"], "price": lot["price"],
+                "url": f"{BASE}/hy/gold-auction/lot-details/{lot['id']}", "pieces": 1}
+        try:
+            html = get_detail(lot["id"])
+            comp = parse_composition(html)
+            if comp:
+                parts = [c.split(":") for c in comp.split("+")]
+                item["probe"] = "/".join(p for p, _ in parts)
+                item["weight"] = round(sum(float(w) for _, w in parts), 2)
+            d = parse_detail(html) or {}
+            item["stones"] = bool(d.get("stones"))
+            item["pieces"] = count_items(html) or 1
+            item["photo"] = parse_photo(html) or item["photo"]
+        except Exception as exc:
+            print(f"fastbank альбом: лот {lot['id']} не открылся: {exc}")
+        album.append(item)
+    return album
+
+
+def album_line(i: int, item: dict, lang: str = "ru") -> str:
+    """«3. Цепочка · 583 · 4,6 г — 120 300 ֏»"""
+    ru, hy = ITEM_NAMES.get(item["category"], (item["category"], item["category"]))
+    name = ru if lang == "ru" else hy
+    if item.get("pieces", 1) > 1:
+        name += f" ({item['pieces']} шт.)" if lang == "ru" else f" ({item['pieces']} հատ)"
+    parts = [name]
+    if item.get("probe"):
+        parts.append(item["probe"])
+    if item.get("weight"):
+        parts.append(f"{item['weight']:g}".replace(".", ",") + (" г" if lang == "ru" else " գ"))
+    stones = " 💎" if item.get("stones") else ""
+    price = f"{item['price']:,}".replace(",", " ") + " ֏"
+    return f"{i}. {' · '.join(parts)}{stones} — {price}"
+
+
 def ratio_text(ratios: list[float]) -> str:
     if not ratios:
         return ""
@@ -142,7 +230,8 @@ def ratio_text(ratios: list[float]) -> str:
     return f"⚖️ Стартовые цены: {span} от стоимости золота по цене ЦБ {tail} (по {len(ratios)} лотам)"
 
 
-def build_day_post(day: datetime, auctions: list[dict], gold_rate: float | None, rate_date: str) -> Lot | None:
+def build_day_post(day: datetime, auctions: list[dict], gold_rate: float | None, rate_date: str,
+                   album: list[dict] | None = None) -> Lot | None:
     """auctions: [{id, start, image, condition, lots, details}] — аукционы одного дня."""
     lots = [l for a in auctions for l in a["lots"] if l["price"]]
     if not lots:
@@ -174,7 +263,7 @@ def build_day_post(day: datetime, auctions: list[dict], gold_rate: float | None,
         title=f"Аукционы золота на {day:%d.%m}: аукционов — {len(auctions)}, лотов — {len(lots)}",
         price=cheapest["price"],
         description=" · ".join(x for x in details if x),
-        photo=next((a["image"] for a in auctions if a.get("image")), ""),
+        photo=album[0]["photo"] if album else next((a["image"] for a in auctions if a.get("image")), ""),
         url=UPCOMING,
         extra={
             "gold_mode": "items",
@@ -184,6 +273,8 @@ def build_day_post(day: datetime, auctions: list[dict], gold_rate: float | None,
             "stones": 0,
             # это анонс дня, а не один лот: «снижение» самой низкой цены ничего не значит
             "no_price_tracking": True,
+            # альбом: фото украшений + нумерованный список с ценами в тексте поста
+            **({"album": album} if album else {}),
         },
     )
 
@@ -222,5 +313,12 @@ def fetch(now: datetime | None = None) -> list[Lot]:
                             lambda lot_id: http.get(f"{BASE}/hy/gold-auction/lot-details/{lot_id}").text)
     except Exception as exc:
         print(f"fastbank журнал: ошибка {exc}")
-    post = build_day_post(day, auctions, rate, rate_date)
+    try:
+        album = pick_album(auctions, lambda lot_id: http.get(f"{BASE}/hy/gold-auction/lot-details/{lot_id}").text)
+    except Exception as exc:
+        print(f"fastbank альбом: ошибка {exc}")
+        album = []
+    for i, item in enumerate(album, 1):
+        print(f"fastbank альбом: {album_line(i, item)} · {item['photo']}")
+    post = build_day_post(day, auctions, rate, rate_date, album)
     return [post] if post else []
