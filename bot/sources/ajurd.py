@@ -52,6 +52,23 @@ def _num(text: str) -> float | None:
     return float(m.group(0)) if m else None
 
 
+_GOLD_PART = re.compile(r"(?:/\s*(\d+(?:[.․,]\d+)?)\s*գր\S*\s*ոսկի|որից\s+ոսկի\S*\s*(\d+(?:[.․,]\d+)?)\s*գր)")
+
+
+def gold_weight(weight_field: str, text: str) -> tuple[float | None, float | None, bool]:
+    """-> (общий вес, вес именно золота, можно ли считать % от цены ЦБ).
+    Бывает «5.8 /0․5 գր ոսկի/» — цепочка 5,8 г, а золота в ней 0,5 г, остальное
+    недрагоценный металл. Если в описании есть камни или недрагоценный металл, а вес
+    золота не указан отдельно — % от цены металла не считаем: он бы вышел ложно низким."""
+    total = _num(weight_field)
+    m = _GOLD_PART.search(f"{weight_field} {text}")
+    if m:
+        gold = _num(m.group(1) or m.group(2))
+        return total, gold, bool(gold)
+    mixed = re.search(r"ոչ\s+թանկարժեք|քար", f"{weight_field} {text}")
+    return total, total, not mixed
+
+
 def _fmt(v: float) -> str:
     s = f"{v:,.1f}".replace(",", " ").replace(".", ",")
     return s[:-2] if s.endswith(",0") else s
@@ -208,13 +225,18 @@ def build_lot(card: dict, detail: dict, category: str, gold_rate: float | None =
     description = _summary(category, detail)
     title = card["title"]
     if category == "gold":
-        weight, probe = _num(_field(f, "Կշիռ")), _num(_field(f, "Հարգ"))
-        gold_bits = [x for x in (f"проба {probe:g}" if probe else "", f"{_fmt(weight)} г" if weight else "") if x]
+        weight, gold, countable = gold_weight(_field(f, "Կշիռ"), detail["text"])
+        probe = _num(_field(f, "Հարգ"))
+        scrap = "ջարդոն" in f"{title} {detail['text']}"
+        gold_bits = [x for x in (f"проба {probe:g}" if probe else "", "лом" if scrap else "",
+                                 f"{_fmt(weight)} г" if weight else "") if x]
         description = "Золото, " + ", ".join(gold_bits) if gold_bits else description
+        if weight and gold and gold < weight:
+            description += f", из них золота только {_fmt(gold)} г — остальное недрагоценный металл"
         extra["gold_mode"] = "single"
-        if gold_rate and weight and probe and price and 300 <= probe <= 1000:
+        if gold_rate and gold and countable and probe and price and 300 <= probe <= 1000:
             from .borsa import _verdict
-            extra.update(gold_check=_verdict(price / (weight * probe / 1000 * gold_rate)),
+            extra.update(gold_check=_verdict(price / (gold * probe / 1000 * gold_rate)),
                          rate=gold_rate, rate_date=rate_date)
     if detail["end"] and ends_soon(detail["end"]):
         extra["skip_new"] = True          # не публикуем как новинку; вернётся следующим кругом

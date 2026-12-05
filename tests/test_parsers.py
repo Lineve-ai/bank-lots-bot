@@ -963,3 +963,38 @@ def test_fastbank_album():
     calls.clear()
     assert ch.post("текст", "p", ["bad", "b"]) == 78
     assert calls[0][0] == "sendMediaGroup" and calls[1][0] == "sendPhoto"   # альбом не прошёл — обычный пост
+
+
+def test_ajurd_gold_partly_not_gold():
+    from bot.sources import ajurd
+    from bot import hy as hymod
+    from bot.state import Change
+    from bot.telegram import format_post
+    assert ajurd.gold_weight("5.8 /0․5 գր ոսկի/", "") == (5.8, 0.5, True)
+    assert ajurd.gold_weight("5․8", "Շղթայի ընդհանուր քաշը՝ 5․8 գրամ, որից ոսկի՝ 0․5 գրամ") == (5.8, 0.5, True)
+    assert ajurd.gold_weight("3․2", "Մեկ զույգ") == (3.2, 3.2, True)
+    assert ajurd.gold_weight("4", "մատանի քարով") == (4.0, 4.0, False)      # с камнями — % не считаем
+    detail = {"fields": {"Գտնվելու վայրը": "ք․ Երևան", "Կշիռ (գր)": "5.8 /0․5 գր ոսկի/", "Հարգ": "583"},
+              "text": "Շղթայի ընդհանուր քաշը՝ 5․8 գրամ, որից ոսկի՝ 0․5 գրամ, ոչ թանկարժեք մետաղ՝ 5․3 գրամ։",
+              "end": "14.12.2030 12:05", "appraisal": 15000, "photo": ""}
+    card = {"id": "27871", "title": "Ոսկյա շղթա /ջարդոն/", "start": 13500, "round": 1, "bids": 0, "current": 0}
+    lot = ajurd.build_lot(card, detail, "gold", 41800.0, "05.12.2026")
+    ru = format_post(Change("new", lot))
+    assert "лом, 5,8 г, из них золота только 0,5 г — остальное недрагоценный металл" in ru
+    assert "111% от стоимости золота" in ru and "дешевле металла" not in ru
+    hy = hymod.format_post(Change("new", lot))
+    assert not hymod.has_russian(hy) and "որից ոսկի՝ ընդամենը 0,5 գ" in hy
+
+
+def test_edit_published_post():
+    from bot.telegram import TelegramChannel
+    calls = []
+
+    class Fake(TelegramChannel):
+        def _call(self, method, payload):
+            calls.append(method)
+            if method == "editMessageCaption":
+                raise RuntimeError("Telegram editMessageCaption: Bad Request: there is no caption in the message to edit")
+            return {"ok": True}
+    Fake("t", "@c", pause=0).edit(5, "текст")
+    assert calls == ["editMessageCaption", "editMessageText"]

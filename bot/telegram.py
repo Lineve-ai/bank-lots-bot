@@ -191,6 +191,17 @@ class TelegramChannel:
             raise RuntimeError(f"Telegram {method}: {data.get('description')}")
         raise RuntimeError(f"Telegram {method}: слишком много повторов")
 
+    def edit(self, message_id: int, text: str) -> None:
+        """Правит опубликованный пост: сначала как подпись к фото, если не вышло — как текст."""
+        base = {"chat_id": self.channel, "message_id": message_id, "parse_mode": "HTML"}
+        try:
+            self._call("editMessageCaption", {**base, "caption": text})
+        except RuntimeError as exc:
+            if "not modified" in str(exc):
+                return
+            self._call("editMessageText", {**base, "text": text, "disable_web_page_preview": "true"})
+        time.sleep(self.pause)
+
     def post(self, text: str, photo: str = "", album: list[str] | None = None) -> int | None:
         """Публикует пост и возвращает номер сообщения в канале (для ссылок из подборки).
         album — ссылки на фото (2–10): уходят альбомом, текст — подписью к нему

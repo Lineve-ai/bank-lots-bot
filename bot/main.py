@@ -20,6 +20,7 @@
 """
 from __future__ import annotations
 
+import json
 import os
 import sys
 import traceback
@@ -33,6 +34,8 @@ from .state import Change, State
 from .telegram import TelegramChannel, album_photos, format_post
 
 STATE_PATH = Path(__file__).resolve().parent.parent / "data" / "state.json"
+# Исправления уже опубликованных постов (data/edits.json): список ключей лотов (например "ajurd:27871").
+# Бот заново собирает пост по текущим данным, правит его в обоих каналах и очищает список.
 
 
 def env_int(name: str, default: int) -> int:
@@ -282,6 +285,35 @@ def run() -> int:
                 digest_line += f"\nИтоги торгов недели: {what} ({lang}) пропущены — за неделю нечего показать"
         if not dry:
             sold_week.mark_done(state.meta, now, lang)
+
+    edits_path = STATE_PATH.parent / "edits.json"
+    try:
+        wanted = json.loads(edits_path.read_text(encoding="utf-8")) if edits_path.exists() else []
+    except ValueError:
+        wanted = []
+    if wanted:
+        by_key = {l.key: l for l in lots}
+        left = []
+        for key in wanted:
+            lot, info = by_key.get(key), state.lots.get(key) or {}
+            if not lot:
+                left.append(key)            # источник сейчас не ответил — попробуем в следующий раз
+                continue
+            change = Change("new", lot)
+            for lang, api, msg, text in (("ru", channel_api, info.get("msg"), format_post(change)),
+                                         ("hy", hy_api, info.get("msg_hy"), hy.format_post(change) if channel_hy else "")):
+                if not msg or not text:
+                    continue
+                if dry:
+                    print("-" * 60 + f"\n[исправление поста {key} · {lang}]\n" + text)
+                    continue
+                try:
+                    api.edit(msg, text)
+                    digest_line += f"\n✏️ Исправлен пост {key} ({lang})"
+                except Exception as e:
+                    digest_line += f"\nНе удалось исправить пост {key} ({lang}): {e}"
+        if not dry:
+            edits_path.write_text(json.dumps(left, ensure_ascii=False), encoding="utf-8")
     if not dry:
         state.save()
 
