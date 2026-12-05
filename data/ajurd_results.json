@@ -7646,7 +7646,7 @@
    "community": "Կենտրոն",
    "current": 37330875,
    "end": "07.12.2026 14:39",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 3,
    "start": 37330875,
    "title": "ԲՆԱԿԵԼԻ ՏՈՒՆ, ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ"
@@ -7660,7 +7660,7 @@
    "community": "Կարմիրգյուղ",
    "current": 7897500,
    "end": "07.12.2026 14:50",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 3,
    "start": 7897500,
    "title": "Բնակելի տուն, Կարմիրգյուղ"
@@ -7674,7 +7674,7 @@
    "community": "Եղեգիս",
    "current": 4184141,
    "end": "14.12.2026 15:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 10,
    "start": 4184141,
    "title": "Անասնաշենք, Եղեգիս"
@@ -7688,7 +7688,7 @@
    "community": "",
    "current": 257365,
    "end": "07.12.2026 15:11",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 15,
    "start": 257365,
    "title": "Ավտոմեքենա BYD F3 GL-I"
@@ -7702,7 +7702,7 @@
    "community": "Դավթաշեն",
    "current": 10190709,
    "end": "14.12.2026 15:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 10,
    "start": 10190709,
    "title": "ԲՆԱԿԵԼԻ ՏՈՒՆ, ԵՐԵՎԱՆ, ԴԱՎԹԱՇԵՆ"
@@ -7716,7 +7716,7 @@
    "community": "",
    "current": 132179,
    "end": "14.12.2026 14:32",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 14,
    "start": 132179,
    "title": "Ավտոմեքենա VAZ 21061"
@@ -7730,7 +7730,7 @@
    "community": "Վարդենիս",
    "current": 806407,
    "end": "14.12.2026 14:37",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 15,
    "start": 806407,
    "title": "Բնակելի տուն, Կախակն"
@@ -7744,7 +7744,7 @@
    "community": "Ճամբարակ",
    "current": 400343,
    "end": "07.12.2026 14:40",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 14,
    "start": 400343,
    "title": "Հողամաս, Ջիլ"
@@ -7758,7 +7758,7 @@
    "community": "",
    "current": 494561,
    "end": "07.12.2026 14:55",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 11,
    "start": 494561,
    "title": "Ավտոմեքենա MERCEDES-BENZ E 200"
@@ -7772,7 +7772,7 @@
    "community": "",
    "current": 347729,
    "end": "07.12.2026 14:30",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 15,
    "start": 347729,
    "title": "Ավտոմեքենա MERCEDES-BENZ 200"
@@ -7786,7 +7786,7 @@
    "community": "",
    "current": 164714,
    "end": "07.12.2026 15:08",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 15,
    "start": 164714,
    "title": "Ավտոմեքենա VOLKSWAGEN GOLF 1.6 I"
@@ -7800,7 +7800,7 @@
    "community": "",
    "current": 219618,
    "end": "14.12.2026 14:53",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 15,
    "start": 219618,
    "title": "Ավտոմեքենա OPEL VECTRA 2.0 I"
@@ -7808,13 +7808,13 @@
   "26825": {
    "appraisal": 1300000,
    "area": null,
-   "bids": 0,
+   "bids": 2,
    "category": "car",
    "city": "",
    "community": "",
-   "current": 264354,
+   "current": 266354,
    "end": "07.12.2026 15:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 14,
    "start": 264354,
    "title": "Ավտոմեքենա VAZ 21074"
@@ -7828,7 +7828,7 @@
    "community": "",
    "current": 81340,
    "end": "07.12.2026 14:55",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 14,
    "start": 81340,
    "title": "Ավտոմեքենա VAZ 2109"
@@ -7842,7 +7842,7 @@
    "community": "",
    "current": 338916,
    "end": "11.12.2026 14:45",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 14,
    "start": 338916,
    "title": "Ավտոմեքենա BMW 525 I"
@@ -7856,7 +7856,7 @@
    "community": "",
    "current": 162680,
    "end": "07.12.2026 14:50",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 14,
    "start": 162680,
    "title": "Ավտոմեքենա BMW 520I"
@@ -7870,7 +7870,7 @@
    "community": "",
    "current": 183015,
    "end": "07.12.2026 14:49",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 14,
    "start": 183015,
    "title": "Ավտոմեքենա GAZ 3110-101"
@@ -7878,13 +7878,13 @@
   "26858": {
    "appraisal": 850000,
    "area": null,
-   "bids": 0,
+   "bids": 1,
    "category": "car",
    "city": "",
    "community": "",
-   "current": 172847,
+   "current": 173847,
    "end": "07.12.2026 14:29",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 14,
    "start": 172847,
    "title": "Ավտոմեքենա VAZ 21099-119"
@@ -7898,7 +7898,7 @@
    "community": "",
    "current": 387365,
    "end": "07.12.2026 14:50",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 14,
    "start": 386365,
    "title": "Ավտոմեքենա MITSUBISHI COLT PLUS 1․5"
@@ -7912,7 +7912,7 @@
    "community": "",
    "current": 823565,
    "end": "14.12.2026 15:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 15,
    "start": 823565,
    "title": "Ավտոմեքենա FORD FUSION 2.5"
@@ -7926,7 +7926,7 @@
    "community": "Սարիգյուղ",
    "current": 1196796,
    "end": "07.12.2026 15:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 13,
    "start": 1196796,
    "title": "Բնակելի տուն, Սարիգյուղ"
@@ -7940,7 +7940,7 @@
    "community": "",
    "current": 193181,
    "end": "07.12.2026 15:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 14,
    "start": 193181,
    "title": "Ավտոմեքենա VAZ 21215"
@@ -7954,7 +7954,7 @@
    "community": "",
    "current": 370096,
    "end": "14.12.2026 15:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 14,
    "start": 370096,
    "title": "Ավտոմեքենա BMW 525 I"
@@ -7968,7 +7968,7 @@
    "community": "",
    "current": 1204845,
    "end": "14.12.2026 14:20",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 14,
    "start": 1204845,
    "title": "Բնակելի տուն, Սոթք"
@@ -7982,7 +7982,7 @@
    "community": "",
    "current": 114385,
    "end": "14.12.2026 14:38",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 14,
    "start": 114385,
    "title": "Ավտոմեքենա VAZ 21099"
@@ -7996,7 +7996,7 @@
    "community": "",
    "current": 101674,
    "end": "14.12.2026 14:34",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 13,
    "start": 101674,
    "title": "Ավտոմեքենա VAZ 2106"
@@ -8010,7 +8010,7 @@
    "community": "Սևան",
    "current": 1110644,
    "end": "07.12.2026 14:53",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 12,
    "start": 1110644,
    "title": "ՀԱՆԳՍՏԻ ՏՆԱԿ, ՍԵՎԱՆ"
@@ -8024,7 +8024,7 @@
    "community": "Խնձորեսկ",
    "current": 2563048,
    "end": "14.12.2026 15:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 13,
    "start": 2563048,
    "title": "Բնակելի տուն, Խնձորեսկ"
@@ -8038,7 +8038,7 @@
    "community": "",
    "current": 156906,
    "end": "07.12.2026 14:34",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 12,
    "start": 156906,
    "title": "Ավտոմեքենա OPEL VECTRA 1.8 I"
@@ -8052,7 +8052,7 @@
    "community": "",
    "current": 271133,
    "end": "14.12.2026 15:05",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 13,
    "start": 271133,
    "title": "Ավտոմեքենա OPEL ASTRA 1.6"
@@ -8066,7 +8066,7 @@
    "community": "",
    "current": 203350,
    "end": "07.12.2026 15:11",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 12,
    "start": 203350,
    "title": "Ավտոմեքենա GAZ 31105-411"
@@ -8080,7 +8080,7 @@
    "community": "",
    "current": 641569,
    "end": "11.12.2026 14:42",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 12,
    "start": 641569,
    "title": "Ավտոմեքենա MERCEDES-BENZ ML 320"
@@ -8094,7 +8094,7 @@
    "community": "",
    "current": 301259,
    "end": "07.12.2026 15:13",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 12,
    "start": 301259,
    "title": "Ավտոմեքենա MERCEDES-BENZ C 180"
@@ -8108,7 +8108,7 @@
    "community": "",
    "current": 251049,
    "end": "07.12.2026 14:23",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 12,
    "start": 251049,
    "title": "Ավտոմեքենա VAZ 2115"
@@ -8122,7 +8122,7 @@
    "community": "Քարակերտ",
    "current": 21928001,
    "end": "14.12.2026 15:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 10,
    "start": 21928001,
    "title": "Անշարժ գույք, Քարակերտ"
@@ -8130,13 +8130,13 @@
   "27076": {
    "appraisal": 1500000,
    "area": null,
-   "bids": 0,
+   "bids": 1,
    "category": "car",
    "city": "",
    "community": "",
-   "current": 418414,
+   "current": 419414,
    "end": "07.12.2026 14:30",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 11,
    "start": 418414,
    "title": "Ավտոմեքենա OPEL VECTRA 1.6 I"
@@ -8150,7 +8150,7 @@
    "community": "",
    "current": 195260,
    "end": "07.12.2026 14:30",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 11,
    "start": 195260,
    "title": "Ավտոմեքենա BMW 520 I"
@@ -8164,7 +8164,7 @@
    "community": "",
    "current": 201460,
    "end": "07.12.2026 14:48",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 10,
    "start": 201460,
    "title": "Ավտոմեքենա VOLKSWAGEN VENTO 1.6"
@@ -8178,7 +8178,7 @@
    "community": "Քաջարան",
    "current": 1823298,
    "end": "07.12.2026 15:01",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 10,
    "start": 1823298,
    "title": "Բնակելի տուն, Քաջարան"
@@ -8192,7 +8192,7 @@
    "community": "",
    "current": 529992,
    "end": "14.12.2026 14:30",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 11,
    "start": 529992,
    "title": "Ավտոմեքենա HONDA CR-V 2.0 I"
@@ -8206,7 +8206,7 @@
    "community": "",
    "current": 5578855,
    "end": "07.12.2026 14:25",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 10,
    "start": 5578855,
    "title": "Բեռնատար ավտոմեքենա MAN TGA 18.480"
@@ -8214,13 +8214,13 @@
   "27191": {
    "appraisal": 800000,
    "area": null,
-   "bids": 4,
+   "bids": 5,
    "category": "car",
    "city": "",
    "community": "",
-   "current": 255000,
+   "current": 256000,
    "end": "07.12.2026 15:04",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 10,
    "start": 247950,
    "title": "Ավտոմեքենա VAZ 21041-30"
@@ -8234,7 +8234,7 @@
    "community": "",
    "current": 309937,
    "end": "07.12.2026 14:47",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 9,
    "start": 309937,
    "title": "Ավտոմեքենա VAZ 21061"
@@ -8248,7 +8248,7 @@
    "community": "",
    "current": 701502,
    "end": "07.12.2026 15:35",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 7,
    "start": 701502,
    "title": "Ավտոմեքենա MERCEDES-BENZ C 180"
@@ -8262,7 +8262,7 @@
    "community": "Լուսակունք",
    "current": 484277,
    "end": "14.12.2026 15:05",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 9,
    "start": 484277,
    "title": "Անասնագոմ, Լուսակունք"
@@ -8276,7 +8276,7 @@
    "community": "",
    "current": 216955,
    "end": "14.12.2026 14:40",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 10,
    "start": 216955,
    "title": "Ավտոմեքենա BMW 520"
@@ -8290,7 +8290,7 @@
    "community": "",
    "current": 637092,
    "end": "07.12.2026 14:27",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 9,
    "start": 637092,
    "title": "Ավտոմեքենա NISSAN FUGA 3.5"
@@ -8304,7 +8304,7 @@
    "community": "",
    "current": 1232094,
    "end": "07.12.2026 14:35",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 8,
    "start": 1232094,
    "title": "Ավտոմեքենա TOYOTA RAV 4 2.0"
@@ -8318,7 +8318,7 @@
    "community": "",
    "current": 650483,
    "end": "14.12.2026 14:36",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 8,
    "start": 650483,
    "title": "Ավտոմեքենա OPEL ASTRA 1.8"
@@ -8332,7 +8332,7 @@
    "community": "",
    "current": 420901,
    "end": "07.12.2026 15:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 8,
    "start": 420901,
    "title": "Ավտոմեքենա OPEL ASTRA 1.6"
@@ -8346,7 +8346,7 @@
    "community": "",
    "current": 267846,
    "end": "14.12.2026 14:30",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 8,
    "start": 267846,
    "title": "Ավտոմեքենա VAZ 21063"
@@ -8360,7 +8360,7 @@
    "community": "",
    "current": 994857,
    "end": "07.12.2026 15:01",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 8,
    "start": 994857,
    "title": "Ավտոմեքենա MITSUBISHI PAJERO IO 1.8"
@@ -8374,7 +8374,7 @@
    "community": "",
    "current": 489776,
    "end": "07.12.2026 14:50",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 8,
    "start": 489776,
    "title": "Ավտոմեքենա OPEL ASTRA 1.6"
@@ -8388,7 +8388,7 @@
    "community": "Արևիկ",
    "current": 1567618,
    "end": "14.12.2026 14:43",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 8,
    "start": 1567618,
    "title": "ՏՆԱՄԵՐՁ ՀՈՂԱՄԱՍ, ԱՐԵՎԻԿ"
@@ -8402,7 +8402,7 @@
    "community": "",
    "current": 297607,
    "end": "07.12.2026 15:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 7,
    "start": 297607,
    "title": "Ավտոմեքենա VAZ 2106"
@@ -8416,7 +8416,7 @@
    "community": "Արմավիր",
    "current": 6317909,
    "end": "11.12.2026 15:04",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 3,
    "start": 6317909,
    "title": "Բնակելի տուն, Արմավիր"
@@ -8430,7 +8430,7 @@
    "community": "",
    "current": 1339232,
    "end": "14.12.2026 14:42",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 8,
    "start": 1339232,
    "title": "Ավտոմեքենա SKODA OCTAVIA 1.6"
@@ -8444,7 +8444,7 @@
    "community": "",
    "current": 318865,
    "end": "14.12.2026 14:49",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 7,
    "start": 318865,
    "title": "Ավտոմեքենա OPEL ASTRA 1.6"
@@ -8458,7 +8458,7 @@
    "community": "Սարչապետ",
    "current": 4738683,
    "end": "07.12.2026 14:47",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 6,
    "start": 4738683,
    "title": "Բնակելի տուն, Տաշիր"
@@ -8472,7 +8472,7 @@
    "community": "",
    "current": 255092,
    "end": "14.12.2026 15:09",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 7,
    "start": 255092,
    "title": "Ավտոմեքենա OPEL VECTRA 2.0 I"
@@ -8486,7 +8486,7 @@
    "community": "",
    "current": 176439,
    "end": "14.12.2026 14:30",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 7,
    "start": 176439,
    "title": "Ավտոմեքենա TOYOTA STARLET 1.3"
@@ -8500,7 +8500,7 @@
    "community": "",
    "current": 344846,
    "end": "07.12.2026 14:30",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 6,
    "start": 344846,
    "title": "Ավտոմեքենա OPEL VECTRA 1.6"
@@ -8514,7 +8514,7 @@
    "community": "",
    "current": 552699,
    "end": "14.12.2026 14:24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 7,
    "start": 552699,
    "title": "Ավտոմեքենա OPEL ASTRA 1.6"
@@ -8528,7 +8528,7 @@
    "community": "",
    "current": 340123,
    "end": "14.12.2026 15:03",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 7,
    "start": 340123,
    "title": "Ավտոմեքենա OPEL VECTRA 1.6 I"
@@ -8542,7 +8542,7 @@
    "community": "",
    "current": 1259712,
    "end": "14.12.2026 15:10",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 6,
    "start": 1259712,
    "title": "ԲԵՌՆԱՏԱՐ ԱՎՏՈՄԵՔԵՆԱ ZIL MMZ-554M"
@@ -8556,7 +8556,7 @@
    "community": "",
    "current": 255092,
    "end": "14.12.2026 14:32",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 7,
    "start": 255092,
    "title": "Ավտոմեքենա VAZ 21140"
@@ -8570,7 +8570,7 @@
    "community": "",
    "current": 519631,
    "end": "07.12.2026 15:09",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 6,
    "start": 519631,
    "title": "Ավտոմեքենա NISSAN BLUEBIRD 2.0"
@@ -8584,7 +8584,7 @@
    "community": "",
    "current": 1561728,
    "end": "14.12.2026 15:10",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 6,
    "start": 1561728,
    "title": "Ավտոմեքենա MERCEDES-BENZ E 320"
@@ -8598,7 +8598,7 @@
    "community": "",
    "current": 1561654,
    "end": "07.12.2026 15:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 6,
    "start": 1511654,
    "title": "Ավտոմեքենա TOYOTA CAMRY 2.4L"
@@ -8612,7 +8612,7 @@
    "community": "Իջեւան",
    "current": 6938258,
    "end": "07.12.2026 10:28",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 5,
    "start": 6938258,
    "title": "ԲՆԱԿԵԼԻ ՏՈՒՆ, ԻՋԵՎԱՆ"
@@ -8626,7 +8626,7 @@
    "community": "",
    "current": 787320,
    "end": "07.12.2026 10:28",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 5,
    "start": 787320,
    "title": "Ավտոմեքենա AUDI A6 2.4 I"
@@ -8640,7 +8640,7 @@
    "community": "Ագարակավան",
    "current": 1963380,
    "end": "14.12.2026 14:29",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 5,
    "start": 1963380,
    "title": "Հողամաս, Ագարակավան"
@@ -8654,7 +8654,7 @@
    "community": "",
    "current": 2322302,
    "end": "11.12.2026 14:36",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 5,
    "start": 2322302,
    "title": "Ավտոմեքենա NISSAN ALTIMA 2.5"
@@ -8668,7 +8668,7 @@
    "community": "",
    "current": 419904,
    "end": "07.12.2026 10:28",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 5,
    "start": 419904,
    "title": "Ավտոմեքենա OPEL ASTRA 1.4"
@@ -8682,7 +8682,7 @@
    "community": "",
    "current": 787320,
    "end": "14.12.2026 14:42",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 5,
    "start": 787320,
    "title": "Բեռնատար ավտոմեքենա VOLKSWAGEN CADDY 1.4 D"
@@ -8696,7 +8696,7 @@
    "community": "",
    "current": 1822500,
    "end": "07.12.2026 10:28",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 3,
    "start": 1822500,
    "title": "Ավտոմեքենա NISSAN X-TRAIL 2.0"
@@ -8710,7 +8710,7 @@
    "community": "",
    "current": 466560,
    "end": "07.12.2026 14:35",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 4,
    "start": 466560,
    "title": "Ավտոմեքենա VAZ 21063"
@@ -8724,7 +8724,7 @@
    "community": "Արզնի",
    "current": 1579500,
    "end": "11.12.2026 14:38",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 4,
    "start": 1579500,
    "title": "Հողամաս, Արզնի"
@@ -8738,7 +8738,7 @@
    "community": "Էրեբունի",
    "current": 41892806,
    "end": "14.12.2026 15:10",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 5,
    "start": 41892806,
    "title": "ԲՆԱԿԵԼԻ ՏՈՒՆ, ԵՐԵՎԱՆ, ԷՐԵԲՈՒՆԻ"
@@ -8752,7 +8752,7 @@
    "community": "",
    "current": 349920,
    "end": "14.12.2026 12:50",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 4,
    "start": 349920,
    "title": "Ավտոմեքենա VAZ 21070"
@@ -8766,7 +8766,7 @@
    "community": "Քուչակ",
    "current": 14559953,
    "end": "07.12.2026 15:10",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 4,
    "start": 14559953,
    "title": "Բնակելի տուն, Քուչակ"
@@ -8780,7 +8780,7 @@
    "community": "Մաստարա",
    "current": 10343417,
    "end": "14.12.2026 15:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 5,
    "start": 10343417,
    "title": "Բնակելի տուն, Մաստարա"
@@ -8794,7 +8794,7 @@
    "community": "",
    "current": 2434220,
    "end": "07.12.2026 14:30",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 4,
    "start": 2434220,
    "title": "Ավտոմեքենա HYUNDAI SOLARIS 1.4"
@@ -8808,7 +8808,7 @@
    "community": "",
    "current": 2216160,
    "end": "07.12.2026 15:10",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 4,
    "start": 2216160,
    "title": "Ավտոմեքենա BMW 328 XI"
@@ -8822,7 +8822,7 @@
    "community": "",
    "current": 2440692,
    "end": "14.12.2026 14:30",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 5,
    "start": 2440692,
    "title": "Ավտոմեքենա MERCEDES-BENZ C300 4MATIC"
@@ -8836,7 +8836,7 @@
    "community": "",
    "current": 1749600,
    "end": "07.12.2026 14:30",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 4,
    "start": 1749600,
    "title": "Ավտոմեքենա MERCEDES-BENZ C240 4 MATIC"
@@ -8850,7 +8850,7 @@
    "community": "",
    "current": 641520,
    "end": "07.12.2026 15:02",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 4,
    "start": 641520,
    "title": "Բեռնատար ավտոմեքենա VOLKSWAGEN CADDY 1.9 D"
@@ -8864,7 +8864,7 @@
    "community": "Նոր Նորք",
    "current": 22842000,
    "end": "14.12.2026 15:13",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 3,
    "start": 22842000,
    "title": "ՇԻՆՈՒԹՅՈՒՆ, ԵՐԵՎԱՆ, ՆՈՐ-ՆՈՐՔ"
@@ -8878,7 +8878,7 @@
    "community": "",
    "current": 574011,
    "end": "07.12.2026 15:10",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 4,
    "start": 574011,
    "title": "Ավտոմեքենա OPEL VECTRA 2.1 I"
@@ -8892,7 +8892,7 @@
    "community": "",
    "current": 291600,
    "end": "07.12.2026 14:30",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 4,
    "start": 291600,
    "title": "Ավտոմեքենա MERCEDES-BENZ C240 4 MATIC"
@@ -8906,7 +8906,7 @@
    "community": "Թանահատ",
    "current": 224168,
    "end": "07.12.2026 15:05",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 4,
    "start": 224168,
    "title": "Բնակելի տուն, Թանահատ"
@@ -8920,7 +8920,7 @@
    "community": "",
    "current": 3240000,
    "end": "07.12.2026 14:30",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 3,
    "start": 3240000,
    "title": "Ավտոմեքենա DODGE JOURNEY CROSSROAD 2.4"
@@ -8934,7 +8934,7 @@
    "community": "",
    "current": 411480,
    "end": "07.12.2026 14:45",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 3,
    "start": 411480,
    "title": "Ավտոմեքենա VAZ 21099"
@@ -8948,7 +8948,7 @@
    "community": "Ոսկեհատ",
    "current": 11427075,
    "end": "14.12.2026 14:46",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 3,
    "start": 11427075,
    "title": "Բնակելի տուն, Ոսկեհատ"
@@ -8962,7 +8962,7 @@
    "community": "",
    "current": 359251,
    "end": "14.12.2026 14:30",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 4,
    "start": 359251,
    "title": "Ավտոմեքենա OPEL VECTRA 1.6"
@@ -8976,7 +8976,7 @@
    "community": "",
    "current": 1108080,
    "end": "14.12.2026 14:40",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 4,
    "start": 1108080,
    "title": "Ավտոմեքենա NISSAN TEANA 2.3"
@@ -8990,7 +8990,7 @@
    "community": "",
    "current": 1049760,
    "end": "14.12.2026 15:05",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 4,
    "start": 1049760,
    "title": "Ավտոմեքենա NISSAN TEANA 2.3"
@@ -9004,7 +9004,7 @@
    "community": "",
    "current": 13608000,
    "end": "07.12.2026 14:57",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 3,
    "start": 13608000,
    "title": "Ավտոմեքենա LIXIANG L7 PRO"
@@ -9018,7 +9018,7 @@
    "community": "Զորավան",
    "current": 2083725,
    "end": "07.12.2026 14:33",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 3,
    "start": 2083725,
    "title": "Հողամաս, Զորավան"
@@ -9032,7 +9032,7 @@
    "community": "Վանաշեն",
    "current": 12356550,
    "end": "14.12.2026 15:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 4,
    "start": 12356550,
    "title": "Բնակելի տուն, Վանաշեն"
@@ -9046,7 +9046,7 @@
    "community": "Նորատուս",
    "current": 12575250,
    "end": "07.12.2026 15:10",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 3,
    "start": 12575250,
    "title": "Բնակելի տուն, Նորատուս"
@@ -9060,7 +9060,7 @@
    "community": "Մալաթիա-Սեբաստիա",
    "current": 32240000,
    "end": "07.12.2026 15:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 32240000,
    "title": "ԲՆԱԿԱՐԱՆ, ԵՐԵՎԱՆ, ՄԱԼԱԹԻԱ-ՍԵԲԱՍՏԻԱ"
@@ -9074,7 +9074,7 @@
    "community": "",
    "current": 1665257,
    "end": "07.12.2026 14:30",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 3,
    "start": 1665257,
    "title": "Ավտոմեքենա FORD FUSION 2.5"
@@ -9088,7 +9088,7 @@
    "community": "",
    "current": 3600000,
    "end": "07.12.2026 15:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 2,
    "start": 3600000,
    "title": "Ավտոմեքենա FORD TRANSIT 2.4 TD"
@@ -9102,7 +9102,7 @@
    "community": "",
    "current": 936000,
    "end": "07.12.2026 14:30",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 2,
    "start": 936000,
    "title": "Ավտոմեքենա VAZ 211440"
@@ -9116,7 +9116,7 @@
    "community": "Եղնիկ",
    "current": 10455000,
    "end": "07.12.2026 14:36",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 10455000,
    "title": "Բնակելի տուն, Եղնիկ"
@@ -9130,7 +9130,7 @@
    "community": "",
    "current": 453600,
    "end": "14.12.2026 14:30",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 3,
    "start": 453600,
    "title": "Ավտոմեքենա OPEL ASTRA 1.6"
@@ -9144,7 +9144,7 @@
    "community": "Տափերական",
    "current": 11288160,
    "end": "14.12.2026 15:05",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 3,
    "start": 11288160,
    "title": "Անասնաշենք, Տափերական"
@@ -9158,7 +9158,7 @@
    "community": "",
    "current": 1296000,
    "end": "11.12.2026 14:44",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 2,
    "start": 1296000,
    "title": "ԱՎՏՈԲՈՒՍ ZIL 325010"
@@ -9172,7 +9172,7 @@
    "community": "Տափերական",
    "current": 3849120,
    "end": "14.12.2026 14:27",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 3,
    "start": 3849120,
    "title": "Հողամաս, Տափերական"
@@ -9186,7 +9186,7 @@
    "community": "Թալին",
    "current": 7314300,
    "end": "14.12.2026 15:10",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 3,
    "start": 7314300,
    "title": "Բնակելի տուն, Թալին"
@@ -9200,7 +9200,7 @@
    "community": "",
    "current": 1867680,
    "end": "14.12.2026 15:15",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 2,
    "start": 1867680,
    "title": "Ավտոմեքենա JEEP GRAND CHEROKEE 3.7"
@@ -9213,7 +9213,7 @@
    "community": "",
    "current": 28800,
    "end": "07.12.2026 11:37",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 583.0,
    "round": 1,
    "start": 28800,
@@ -9228,7 +9228,7 @@
    "community": "",
    "current": 52200,
    "end": "07.12.2026 11:37",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 583.0,
    "round": 1,
    "start": 52200,
@@ -9243,7 +9243,7 @@
    "community": "",
    "current": 52200,
    "end": "07.12.2026 11:40",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 583.0,
    "round": 1,
    "start": 52200,
@@ -9258,7 +9258,7 @@
    "community": "",
    "current": 52200,
    "end": "07.12.2026 11:45",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 583.0,
    "round": 1,
    "start": 52200,
@@ -9273,7 +9273,7 @@
    "community": "",
    "current": 8100,
    "end": "07.12.2026 11:45",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 375.0,
    "round": 1,
    "start": 8100,
@@ -9288,7 +9288,7 @@
    "community": "",
    "current": 13500,
    "end": "07.12.2026 11:50",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 500.0,
    "round": 1,
    "start": 13500,
@@ -9303,7 +9303,7 @@
    "community": "",
    "current": 13500,
    "end": "07.12.2026 11:45",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 500.0,
    "round": 1,
    "start": 13500,
@@ -9319,7 +9319,7 @@
    "community": "Հրազդան",
    "current": 1640000,
    "end": "10.12.2026 14:51",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 1640000,
    "title": "Հողամաս, Վանատուր"
@@ -9333,7 +9333,7 @@
    "community": "Արաբկիր",
    "current": 1650000,
    "end": "11.12.2026 14:50",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 2,
    "start": 1650000,
    "title": "ԱՎՏՈՏՆԱԿ, ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ"
@@ -9347,7 +9347,7 @@
    "community": "",
    "current": 720000,
    "end": "14.12.2026 15:10",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 2,
    "start": 720000,
    "title": "Ավտոմեքենա VAZ 210740"
@@ -9361,7 +9361,7 @@
    "community": "Արթիկ",
    "current": 14810817,
    "end": "07.12.2026 14:55",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 2,
    "start": 14710817,
    "title": "Բնակելի տուն, Արթիկ"
@@ -9374,7 +9374,7 @@
    "community": "",
    "current": 72576,
    "end": "14.12.2026 11:03",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 583.0,
    "round": 2,
    "start": 72576,
@@ -9389,7 +9389,7 @@
    "community": "",
    "current": 197073,
    "end": "14.12.2026 11:06",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 958.0,
    "round": 2,
    "start": 197073,
@@ -9405,7 +9405,7 @@
    "community": "Գոռավան",
    "current": 27810000,
    "end": "07.12.2026 15:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 2,
    "start": 27810000,
    "title": "Բնակելի տուն, Գոռավան"
@@ -9419,7 +9419,7 @@
    "community": "",
    "current": 2890800,
    "end": "11.12.2026 14:35",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 2,
    "start": 2890800,
    "title": "Ավտոմեքենա RENAULT DUSTER 1.6"
@@ -9433,7 +9433,7 @@
    "community": "",
    "current": 1200000,
    "end": "07.12.2026 14:26",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 1200000,
    "title": "Ավտոմեքենա PEUGEOT 206 1.4"
@@ -9447,7 +9447,7 @@
    "community": "Վանաձոր",
    "current": 13520000,
    "end": "07.12.2026 14:35",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 13520000,
    "title": "Բնակարան, Վանաձոր"
@@ -9461,7 +9461,7 @@
    "community": "",
    "current": 1154976,
    "end": "10.12.2026 14:34",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 1154976,
    "title": "Ավտոմեքենա CHEVROLET AVEO 1.2"
@@ -9475,7 +9475,7 @@
    "community": "Շենգավիթ",
    "current": 20125000,
    "end": "07.12.2026 14:39",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 20025000,
    "title": "ԲՆԱԿԱՐԱՆ, ԵՐԵՎԱՆ, ՇԵՆԳԱՎԻԹ"
@@ -9489,7 +9489,7 @@
    "community": "",
    "current": 1600000,
    "end": "10.12.2026 15:10",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 1600000,
    "title": "Ավտոմեքենա CITROEN BERLINGO 1.4"
@@ -9503,7 +9503,7 @@
    "community": "Աջափնյակ",
    "current": 18950000,
    "end": "07.12.2026 15:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 18750000,
    "title": "ՀՈՂԱՄԱՍ, ԵՐԵՎԱՆ, ԱՋԱՓՆՅԱԿ"
@@ -9517,7 +9517,7 @@
    "community": "Ստեփանավան",
    "current": 7040000,
    "end": "10.12.2026 15:13",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 7040000,
    "title": "Բնակարան, Ստեփանավան"
@@ -9531,7 +9531,7 @@
    "community": "",
    "current": 3913272,
    "end": "14.12.2026 15:10",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 2,
    "start": 3913272,
    "title": "Ավտոմեքենա HYUNDAI SONATA 2.4 L"
@@ -9544,7 +9544,7 @@
    "community": "",
    "current": 396900,
    "end": "07.12.2026 11:12",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 583.0,
    "round": 1,
    "start": 396900,
@@ -9559,7 +9559,7 @@
    "community": "",
    "current": 93600,
    "end": "10.12.2026 12:15",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 583.0,
    "round": 1,
    "start": 93600,
@@ -9574,7 +9574,7 @@
    "community": "",
    "current": 128700,
    "end": "10.12.2026 12:35",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 583.0,
    "round": 1,
    "start": 128700,
@@ -9590,7 +9590,7 @@
    "community": "Իջեւան",
    "current": 13275000,
    "end": "14.12.2026 15:00",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 13275000,
    "title": "Բնակարան, Իջևան"
@@ -9604,7 +9604,7 @@
    "community": "Վարդենիս",
    "current": 15450000,
    "end": "07.12.2026 14:51",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 15450000,
    "title": "Բնակելի տուն, Վարդենիս"
@@ -9618,7 +9618,7 @@
    "community": "Շենգավիթ",
    "current": 77768000,
    "end": "10.12.2026 15:20",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 77768000,
    "title": "ԲՆԱԿԵԼԻ ՏՈՒՆ, ԵՐԵՎԱՆ, ՇԵՆԳԱՎԻԹ"
@@ -9632,7 +9632,7 @@
    "community": "",
    "current": 640000,
    "end": "10.12.2026 14:26",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 640000,
    "title": "Ավտոմեքենա VAZ 21154-110-20"
@@ -9646,7 +9646,7 @@
    "community": "",
    "current": 2000000,
    "end": "10.12.2026 15:03",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 2000000,
    "title": "Ավտոմեքենա MERCEDES-BENZ C 280"
@@ -9660,7 +9660,7 @@
    "community": "Աշտարակ",
    "current": 70910400,
    "end": "10.12.2026 15:10",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 70910400,
    "title": "Բնակելի տուն, Մուղնի"
@@ -9674,7 +9674,7 @@
    "community": "",
    "current": 1352000,
    "end": "14.12.2026 14:30",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 1352000,
    "title": "Բեռնատար ավտոմեքենա FORD TRANSIT 2.5D"
@@ -9688,7 +9688,7 @@
    "community": "Նոր Նորք",
    "current": 30320000,
    "end": "14.12.2026 14:42",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 30320000,
    "title": "ԲՆԱԿԱՐԱՆ, ԵՐԵՎԱՆ, ՆՈՐ ՆՈՐՔ"
@@ -9702,7 +9702,7 @@
    "community": "Կենտրոն",
    "current": 31262500,
    "end": "10.12.2026 15:05",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 31162500,
    "title": "ԲՆԱԿԱՐԱՆ, ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ"
@@ -9716,7 +9716,7 @@
    "community": "",
    "current": 5840000,
    "end": "11.12.2026 15:02",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 5840000,
    "title": "Ավտոմեքենա NETA U PRO 500"
@@ -9729,7 +9729,7 @@
    "community": "",
    "current": 13500,
    "end": "14.12.2026 12:05",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 583.0,
    "round": 1,
    "start": 13500,
@@ -9745,7 +9745,7 @@
    "community": "",
    "current": 1200000,
    "end": "14.12.2026 14:30",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 1200000,
    "title": "Ավտոմեքենա VAZ 21074-120-21."
@@ -9759,7 +9759,7 @@
    "community": "",
    "current": 1200000,
    "end": "11.12.2026 14:29",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 1200000,
    "title": "Ավտոմեքենա HYUNDAI GETZ 1.3GL"
@@ -9773,7 +9773,7 @@
    "community": "",
    "current": 920000,
    "end": "07.12.2026 15:10",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 920000,
    "title": "Ավտոմեքենա OPEL ASTRA 1.6 I"
@@ -9787,7 +9787,7 @@
    "community": "Կենտրոն",
    "current": 150750000,
    "end": "14.12.2026 15:04",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 150750000,
    "title": "ԲՆԱԿԵԼԻ ՏՈՒՆ ԵՎ ԱՌԵՎՏՐԻ ՍՐԱՀ, ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ"
@@ -9801,7 +9801,7 @@
    "community": "",
    "current": 400000,
    "end": "14.12.2026 15:27",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "round": 1,
    "start": 400000,
    "title": "Ավտոմեքենա VAZ 21063"
@@ -9814,7 +9814,7 @@
    "community": "",
    "current": 452070,
    "end": "14.12.2026 12:11",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 585.0,
    "round": 1,
    "start": 452070,
@@ -9829,7 +9829,7 @@
    "community": "",
    "current": 625950,
    "end": "14.12.2026 12:12",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 585.0,
    "round": 1,
    "start": 625950,
@@ -9844,7 +9844,7 @@
    "community": "",
    "current": 352710,
    "end": "14.12.2026 12:13",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 583.0,
    "round": 1,
    "start": 352710,
@@ -9859,7 +9859,7 @@
    "community": "",
    "current": 176400,
    "end": "14.12.2026 12:14",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 583.0,
    "round": 1,
    "start": 176400,
@@ -9874,7 +9874,7 @@
    "community": "",
    "current": 81990,
    "end": "14.12.2026 12:15",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 583.0,
    "round": 1,
    "start": 81990,
@@ -9889,7 +9889,7 @@
    "community": "",
    "current": 44730,
    "end": "14.12.2026 12:16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 583.0,
    "round": 1,
    "start": 44730,
@@ -9904,7 +9904,7 @@
    "community": "",
    "current": 39780,
    "end": "14.12.2026 12:17",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 583.0,
    "round": 1,
    "start": 39780,
@@ -9919,7 +9919,7 @@
    "community": "",
    "current": 22320,
    "end": "14.12.2026 12:18",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 583.0,
    "round": 1,
    "start": 22320,
@@ -9934,7 +9934,7 @@
    "community": "",
    "current": 99360,
    "end": "14.12.2026 12:19",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 583.0,
    "round": 1,
    "start": 99360,
@@ -9949,7 +9949,7 @@
    "community": "",
    "current": 326160,
    "end": "14.12.2026 12:20",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "probe": 958.0,
    "round": 1,
    "start": 326160,
