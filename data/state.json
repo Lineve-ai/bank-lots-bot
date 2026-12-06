@@ -3470,11 +3470,20 @@
   },
   "ajurd:27895": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-04T16:04:54+00:00",
-   "last_seen": "2026-12-04T16:04:54+00:00",
-   "posted": false,
+   "hy": "Ոսկյա խաչ",
+   "hy_at": "2026-12-07T02:53:53+04:00",
+   "last_seen": "2026-12-06T22:53:49+00:00",
+   "msg": 766,
+   "msg_hy": 519,
+   "posted": true,
+   "posted_at": "2026-12-07T02:53:49+04:00",
+   "posted_hy": true,
    "price": 44730,
-   "title": "Ոսկյա խաչ"
+   "ru": "Ոսկյա խաչ",
+   "title": "Ոսկյա խաչ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27895"
   },
   "ajurd:27896": {
    "active": true,
@@ -4608,11 +4617,20 @@
   },
   "ardshinbank:aragatsotn-639b98a47f81": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Ծաղկահովիտ, գյուղ Բերքառատ, 4-րդ փողոց 1 անասնաշենք",
+   "hy_at": "2026-12-07T02:53:37+04:00",
+   "last_seen": "2026-12-06T22:53:33+00:00",
+   "msg": 764,
+   "msg_hy": 517,
+   "posted": true,
+   "posted_at": "2026-12-07T02:53:33+04:00",
+   "posted_hy": true,
    "price": 10600000,
-   "title": "համայնք Ծաղկահովիտ, գյուղ Բերքառատ, 4-րդ փողոց 1 անասնաշենք"
+   "ru": "Коммерческая недвижимость · с. Беркарат (Арагацотн)",
+   "title": "համայնք Ծաղկահովիտ, գյուղ Բերքառատ, 4-րդ փողոց 1 անասնաշենք",
+   "url": "https://ardshinbank.am/Information/aragatsotn?lang=hy"
   },
   "ardshinbank:aragatsotn-6407e447f917": {
    "active": true,
@@ -4641,11 +4659,20 @@
   },
   "ardshinbank:aragatsotn-707961fa0350": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Օհանավան 0.094հա",
+   "hy_at": "2026-12-07T02:53:45+04:00",
+   "last_seen": "2026-12-06T22:53:41+00:00",
+   "msg": 765,
+   "msg_hy": 518,
+   "posted": true,
+   "posted_at": "2026-12-07T02:53:41+04:00",
+   "posted_hy": true,
    "price": 2000000,
-   "title": "համայնք Օհանավան 0.094հա"
+   "ru": "Участок 94 га · Оганаван (Арагацотн)",
+   "title": "համայնք Օհանավան 0.094հա",
+   "url": "https://ardshinbank.am/Information/aragatsotn?lang=hy"
   },
   "ardshinbank:aragatsotn-71221caaef61": {
    "active": true,
@@ -6130,11 +6157,20 @@
   },
   "ardshinbank:lori-b64d96990123": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "ք. Սպիտակ, քաղաք Սպիտակ, Ք. Քըրքորյան փողոց 244 բնակելի տուն",
+   "hy_at": "2026-12-07T02:54:00+04:00",
+   "last_seen": "2026-12-06T22:53:56+00:00",
+   "msg": 767,
+   "msg_hy": 520,
+   "posted": true,
+   "posted_at": "2026-12-07T02:53:56+04:00",
+   "posted_hy": true,
    "price": 11200000,
-   "title": "ք. Սպիտակ, քաղաք Սպիտակ, Ք. Քըրքորյան փողոց 244 բնակելի տուն"
+   "ru": "Дом · Спитак (Лори)",
+   "title": "ք. Սպիտակ, քաղաք Սպիտակ, Ք. Քըրքորյան փողոց 244 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/lori?lang=hy"
   },
   "ardshinbank:lori-bde07301bae5": {
    "active": true,
@@ -10043,8 +10079,12 @@
   "borsa:transport-ԵրՏրս 23/1-0f6692efc9": {
    "active": true,
    "first_seen": "2026-10-22T20:30:22+00:00",
+   "hy": "GAZ 311000, հ/հ 035 LU 01, թող. տարեթիվը՝ 2003թ., նույն. համարը՝ XTH31100031191162: Աճուրդ",
+   "hy_at": "2026-12-07T02:54:24+04:00",
    "last_seen": "2026-11-06T14:36:55+00:00",
+   "msg_hy": 526,
    "posted": true,
+   "posted_hy": true,
    "price": 220000,
    "title": "GAZ 311000, հ/հ 035 LU 01, թող. տարեթիվը՝ 2003թ., նույն. համարը՝ XTH31100031191162: Աճուրդի մասնակցության համար սահմանվա"
   },
@@ -10067,8 +10107,12 @@
   "borsa:transport-ԿԴՄ 26/01/2-46c6129a72": {
    "active": true,
    "first_seen": "2026-10-22T20:30:22+00:00",
+   "hy": "Ավտոմեքենա KIA OPTIMA 2.0 ,",
+   "hy_at": "2026-12-07T02:54:04+04:00",
    "last_seen": "2026-10-23T09:25:34+00:00",
+   "msg_hy": 521,
    "posted": true,
+   "posted_hy": true,
    "price": 894392,
    "title": "Ավտոմեքենա KIA OPTIMA 2.0 ,"
   },
@@ -10464,8 +10508,12 @@
   "borsa:transport-ՆՀՀ 25/01-41d351c4b2": {
    "active": true,
    "first_seen": "2026-10-22T20:30:22+00:00",
+   "hy": "GAZ 3110",
+   "hy_at": "2026-12-07T02:54:20+04:00",
    "last_seen": "2026-11-05T20:44:05+00:00",
+   "msg_hy": 525,
    "posted": true,
+   "posted_hy": true,
    "price": 133000,
    "title": "GAZ 3110"
   },
@@ -10512,16 +10560,24 @@
   "borsa:transport-ՏԼԱ 25/15-00a989b0d7": {
    "active": true,
    "first_seen": "2026-10-22T20:30:22+00:00",
+   "hy": "CHEVROLET AVEO 1.2",
+   "hy_at": "2026-12-07T02:54:08+04:00",
    "last_seen": "2026-10-23T09:25:46+00:00",
+   "msg_hy": 522,
    "posted": true,
+   "posted_hy": true,
    "price": 250000,
    "title": "CHEVROLET AVEO 1.2"
   },
   "borsa:transport-ՏԼԱ 25/15-0f77290c88": {
    "active": true,
    "first_seen": "2026-10-22T20:30:22+00:00",
+   "hy": "GAZ 322132-220",
+   "hy_at": "2026-12-07T02:54:16+04:00",
    "last_seen": "2026-11-06T12:11:01+00:00",
+   "msg_hy": 524,
    "posted": true,
+   "posted_hy": true,
    "price": 200000,
    "title": "GAZ 322132-220"
   },
@@ -10536,8 +10592,12 @@
   "borsa:transport-ՏԼԱ 25/15-8074bb7695": {
    "active": true,
    "first_seen": "2026-10-22T20:30:22+00:00",
+   "hy": "RENAULT MEGANE 1.4 I",
+   "hy_at": "2026-12-07T02:54:12+04:00",
    "last_seen": "2026-11-06T12:27:20+00:00",
+   "msg_hy": 523,
    "posted": true,
+   "posted_hy": true,
    "price": 220000,
    "title": "RENAULT MEGANE 1.4 I"
   },
@@ -11066,6 +11126,23 @@
    "title": "Аукционы золота на 07.12: аукционов — 6, лотов — 233",
    "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
+  "fastbank:gold-day-2026-12-08": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-06T22:53:25+00:00",
+   "hy": "Ոսկու աճուրդներ 08.12-ին՝ աճուրդներ — 6, լոտեր — 234",
+   "hy_at": "2026-12-07T02:53:29+04:00",
+   "last_seen": "2026-12-06T22:53:25+00:00",
+   "msg": 756,
+   "msg_hy": 509,
+   "posted": true,
+   "posted_at": "2026-12-07T02:53:25+04:00",
+   "posted_hy": true,
+   "price": 7050,
+   "ru": "Аукционы золота на 08.12: аукционов — 6, лотов — 234",
+   "title": "Аукционы золота на 08.12: аукционов — 6, лотов — 234",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
+  },
   "grav:appartement/anastas-mikoyan": {
    "active": true,
    "cat": "apartment",
@@ -11466,5 +11543,5 @@
   "digest_week": "2026-W49",
   "digest_week_hy": "2026-W49"
  },
- "updated": "2026-12-06T13:39:26+00:00"
+ "updated": "2026-12-06T22:54:24+00:00"
 }
