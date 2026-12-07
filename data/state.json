@@ -15,7 +15,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=18607"
   },
   "ajurd:22489": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "drop": 10,
    "drop_at": "2026-11-25T18:32:34+04:00",
@@ -46,7 +46,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=22490"
   },
   "ajurd:24530": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "drop": 10,
    "drop_at": "2026-11-26T18:04:43+04:00",
@@ -98,7 +98,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=26398"
   },
   "ajurd:26410": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "hy": "Ավտոմեքենա BYD F3 GL-I",
@@ -345,7 +345,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=26823"
   },
   "ajurd:26825": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "hy": "Ավտոմեքենա VAZ 21074",
@@ -488,7 +488,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=26885"
   },
   "ajurd:26892": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "drop": 10,
    "drop_at": "2026-11-26T18:04:35+04:00",
@@ -644,7 +644,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=26980"
   },
   "ajurd:26987": {
-   "active": true,
+   "active": false,
    "cat": "commercial",
    "drop": 10,
    "drop_at": "2026-11-26T18:04:51+04:00",
@@ -766,7 +766,7 @@
    "title": "Ավտոմեքենա MERCEDES-BENZ ML 320"
   },
   "ajurd:27025": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "hy": "Ավտոմեքենա MERCEDES-BENZ C 180",
@@ -783,7 +783,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27025"
   },
   "ajurd:27027": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "hy": "Ավտոմեքենա VAZ 2115",
@@ -883,7 +883,7 @@
    "title": "Ավտոմեքենա VAZ 21074"
   },
   "ajurd:27147": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "drop": 10,
    "drop_at": "2026-11-26T18:04:26+04:00",
@@ -910,7 +910,7 @@
    "title": "Ավտոմեքենա HONDA CR-V 2.0 I"
   },
   "ajurd:27162": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "drop": 10,
    "drop_at": "2026-11-27T04:43:12+04:00",
@@ -943,7 +943,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27168"
   },
   "ajurd:27191": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "hy": "Ավտոմեքենա VAZ 21041-30",
@@ -960,7 +960,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27191"
   },
   "ajurd:27200": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "hy": "Ավտոմեքենա VAZ 21061",
@@ -1151,7 +1151,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27352"
   },
   "ajurd:27356": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "hy": "Ավտոմեքենա VAZ 2106",
@@ -1234,15 +1234,24 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27414"
   },
   "ajurd:27418": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
-   "price": 393660,
-   "title": "Ավտոմեքենա OPEL ASTRA 1.6"
+   "hy": "Ավտոմեքենա OPEL ASTRA 1.6",
+   "hy_at": "2026-12-07T19:34:36+04:00",
+   "last_seen": "2026-12-07T15:34:32+00:00",
+   "msg": 778,
+   "msg_hy": 537,
+   "posted": true,
+   "posted_at": "2026-12-07T19:34:32+04:00",
+   "posted_hy": true,
+   "price": 318865,
+   "ru": "OPEL ASTRA 1.6 · 2000 г.",
+   "title": "Ավտոմեքենա OPEL ASTRA 1.6",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27418"
   },
   "ajurd:27425": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "drop": 10,
    "drop_at": "2026-11-26T18:04:18+04:00",
@@ -1387,7 +1396,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27504"
   },
   "ajurd:27510": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "drop": 10,
    "drop_at": "2026-11-27T04:43:04+04:00",
@@ -1405,7 +1414,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27510"
   },
   "ajurd:27514": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "drop": 10,
    "drop_at": "2026-11-26T18:04:11+04:00",
@@ -1502,7 +1511,7 @@
    "title": "Բեռնատար ավտոմեքենա VOLKSWAGEN CADDY 1.4 D"
   },
   "ajurd:27599": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "drop": 10,
    "drop_at": "2026-11-27T04:42:56+04:00",
@@ -1632,7 +1641,7 @@
    "title": "Ավտոմեքենա VAZ 21070"
   },
   "ajurd:27632": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "drop": 10,
    "drop_at": "2026-11-26T18:03:55+04:00",
@@ -1669,7 +1678,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27633"
   },
   "ajurd:27637": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "drop": 10,
    "drop_at": "2026-11-27T04:42:48+04:00",
@@ -1687,7 +1696,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27637"
   },
   "ajurd:27647": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "drop": 10,
    "drop_at": "2026-11-27T04:42:40+04:00",
@@ -1723,7 +1732,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27648"
   },
   "ajurd:27656": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "drop": 10,
    "drop_at": "2026-11-26T18:05:16+04:00",
@@ -1775,7 +1784,7 @@
    "title": "Ավտոմեքենա OPEL VECTRA 2.1 I"
   },
   "ajurd:27660": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-11T12:00:06+00:00",
    "hy": "Ավտոմեքենա MERCEDES-BENZ C240 4 MATIC",
@@ -1800,7 +1809,7 @@
    "title": "Բնակելի տուն, Արտաշատ"
   },
   "ajurd:27670": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "drop": 10,
    "drop_at": "2026-11-26T18:03:47+04:00",
@@ -1832,7 +1841,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27672"
   },
   "ajurd:27676": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "drop": 10,
    "drop_at": "2026-11-26T18:05:07+04:00",
@@ -1974,7 +1983,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27697"
   },
   "ajurd:27699": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "drop": 10,
    "drop_at": "2026-11-25T18:32:50+04:00",
@@ -2063,7 +2072,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27708"
   },
   "ajurd:27709": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "drop": 10,
    "drop_at": "2026-11-25T18:32:25+04:00",
@@ -2090,7 +2099,7 @@
    "title": "Ավտոմեքենա OPEL ZAFIRA 1.8L"
   },
   "ajurd:27713": {
-   "active": true,
+   "active": false,
    "cat": "apartment",
    "first_seen": "2026-11-27T00:44:30+00:00",
    "hy": "ԲՆԱԿԱՐԱՆ, ԵՐԵՎԱՆ, ՄԱԼԱԹԻԱ-ՍԵԲԱՍՏԻԱ",
@@ -2108,7 +2117,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27713"
   },
   "ajurd:27714": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "drop": 10,
    "drop_at": "2026-11-26T18:04:59+04:00",
@@ -2160,7 +2169,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27717"
   },
   "ajurd:27718": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "drop": 10,
    "drop_at": "2026-11-25T18:32:43+04:00",
@@ -2259,7 +2268,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27728"
   },
   "ajurd:27734": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "first_seen": "2026-11-25T14:33:30+00:00",
    "hy": "Բնակելի տուն, Եղնիկ",
@@ -2459,7 +2468,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27759"
   },
   "ajurd:27760": {
-   "active": true,
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-11-27T13:59:30+00:00",
    "hy": "Ոսկյա մատանի",
@@ -2476,7 +2485,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27760"
   },
   "ajurd:27761": {
-   "active": true,
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-11-27T13:59:30+00:00",
    "hy": "Ոսկյա մատանի",
@@ -2493,7 +2502,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27761"
   },
   "ajurd:27763": {
-   "active": true,
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-11-27T13:59:30+00:00",
    "hy": "Ոսկյա մատանի",
@@ -2510,7 +2519,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27763"
   },
   "ajurd:27764": {
-   "active": true,
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-11-27T13:59:30+00:00",
    "hy": "Ոսկյա ականջօղեր",
@@ -2527,7 +2536,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27764"
   },
   "ajurd:27765": {
-   "active": true,
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-11-27T13:59:30+00:00",
    "hy": "Ոսկյա ականջօղ",
@@ -2544,7 +2553,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27765"
   },
   "ajurd:27766": {
-   "active": true,
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-11-27T14:00:31+00:00",
    "hy": "Ոսկյա ականջօղեր",
@@ -2561,7 +2570,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27766"
   },
   "ajurd:27767": {
-   "active": true,
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-11-27T14:00:20+00:00",
    "hy": "Ոսկյա շղթա",
@@ -2761,7 +2770,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27781"
   },
   "ajurd:27782": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "drop": 10,
    "drop_at": "2026-11-25T18:32:17+04:00",
@@ -2837,7 +2846,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27790"
   },
   "ajurd:27791": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-27T00:44:39+00:00",
    "hy": "Ավտոմեքենա PEUGEOT 206 1.4",
@@ -2922,7 +2931,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27795"
   },
   "ajurd:27796": {
-   "active": true,
+   "active": false,
    "cat": "apartment",
    "first_seen": "2026-11-27T00:44:22+00:00",
    "hy": "Բնակարան, Վանաձոր",
@@ -2982,7 +2991,7 @@
    "title": "Ավտոմեքենա CHEVROLET AVEO 1.2"
   },
   "ajurd:27820": {
-   "active": true,
+   "active": false,
    "cat": "apartment",
    "first_seen": "2026-11-27T00:44:13+00:00",
    "hy": "ԲՆԱԿԱՐԱՆ, ԵՐԵՎԱՆ, ՇԵՆԳԱՎԻԹ",
@@ -3007,8 +3016,25 @@
    "price": 1600000,
    "title": "Ավտոմեքենա CITROEN BERLINGO 1.4"
   },
-  "ajurd:27827": {
+  "ajurd:27822": {
    "active": true,
+   "cat": "car",
+   "first_seen": "2026-12-07T15:33:59+00:00",
+   "hy": "Ավտոմեքենա BYD F3 GL-I 1.5",
+   "hy_at": "2026-12-07T19:34:03+04:00",
+   "last_seen": "2026-12-07T15:33:59+00:00",
+   "msg": 774,
+   "msg_hy": 533,
+   "posted": true,
+   "posted_at": "2026-12-07T19:33:59+04:00",
+   "posted_hy": true,
+   "price": 1200000,
+   "ru": "BYD F3 GL-I 1.5 · 2011 г.",
+   "title": "Ավտոմեքենա BYD F3 GL-I 1.5",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27822"
+  },
+  "ajurd:27827": {
+   "active": false,
    "cat": "land",
    "first_seen": "2026-11-27T13:59:30+00:00",
    "hy": "ՀՈՂԱՄԱՍ, ԵՐԵՎԱՆ, ԱՋԱՓՆՅԱԿ",
@@ -3079,7 +3105,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27830"
   },
   "ajurd:27831": {
-   "active": true,
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-11-27T14:00:11+00:00",
    "hy": "Ոսկյա շղթա",
@@ -3147,7 +3173,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27834"
   },
   "ajurd:27836": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "first_seen": "2026-11-27T13:59:51+00:00",
    "hy": "Բնակելի տուն, Վարդենիս",
@@ -3300,6 +3326,71 @@
    "title": "Ավտոմեքենա NETA U PRO 500",
    "url": "https://www.ajurd.am/hy/lot-item?i=27854"
   },
+  "ajurd:27864": {
+   "active": true,
+   "first_seen": "2026-12-07T15:33:07+00:00",
+   "last_seen": "2026-12-07T15:33:07+00:00",
+   "posted": false,
+   "price": 18000,
+   "title": "Ոսկյա խաչ"
+  },
+  "ajurd:27865": {
+   "active": true,
+   "first_seen": "2026-12-07T15:33:07+00:00",
+   "last_seen": "2026-12-07T15:33:07+00:00",
+   "posted": false,
+   "price": 29250,
+   "title": "Ոսկյա խաչ"
+  },
+  "ajurd:27866": {
+   "active": true,
+   "first_seen": "2026-12-07T15:33:07+00:00",
+   "last_seen": "2026-12-07T15:33:07+00:00",
+   "posted": false,
+   "price": 29250,
+   "title": "Ոսկյա խաչ"
+  },
+  "ajurd:27867": {
+   "active": true,
+   "first_seen": "2026-12-07T15:33:07+00:00",
+   "last_seen": "2026-12-07T15:33:07+00:00",
+   "posted": false,
+   "price": 51750,
+   "title": "Ոսկյա կախազարդ"
+  },
+  "ajurd:27868": {
+   "active": true,
+   "first_seen": "2026-12-07T15:33:07+00:00",
+   "last_seen": "2026-12-07T15:33:07+00:00",
+   "posted": false,
+   "price": 63000,
+   "title": "Ոսկյա մատանի"
+  },
+  "ajurd:27869": {
+   "active": true,
+   "first_seen": "2026-12-07T15:33:07+00:00",
+   "last_seen": "2026-12-07T15:33:07+00:00",
+   "posted": false,
+   "price": 67500,
+   "title": "Ոսկյա ականջօղեր"
+  },
+  "ajurd:27870": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-07T15:34:07+00:00",
+   "hy": "Ոսկյա մատանի",
+   "hy_at": "2026-12-07T19:34:11+04:00",
+   "last_seen": "2026-12-07T15:34:07+00:00",
+   "msg": 775,
+   "msg_hy": 534,
+   "posted": true,
+   "posted_at": "2026-12-07T19:34:07+04:00",
+   "posted_hy": true,
+   "price": 15750,
+   "ru": "Ոսկյա մատանի",
+   "title": "Ոսկյա մատանի",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27870"
+  },
   "ajurd:27871": {
    "active": true,
    "cat": "gold",
@@ -3352,7 +3443,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27875"
   },
   "ajurd:27876": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-27T14:00:00+00:00",
    "hy": "Ավտոմեքենա OPEL ASTRA 1.6 I",
@@ -3367,6 +3458,24 @@
    "ru": "OPEL ASTRA 1.6 I · 1998 г.",
    "title": "Ավտոմեքենա OPEL ASTRA 1.6 I",
    "url": "https://www.ajurd.am/hy/lot-item?i=27876"
+  },
+  "ajurd:27881": {
+   "active": true,
+   "cat": "apartment",
+   "first_seen": "2026-12-07T15:33:42+00:00",
+   "hy": "Կառուցվող շենքից անշարժ գույք գնելու իրավունք",
+   "hy_at": "2026-12-07T19:33:46+04:00",
+   "last_seen": "2026-12-07T15:33:42+00:00",
+   "mkt": -26,
+   "msg": 772,
+   "msg_hy": 531,
+   "posted": true,
+   "posted_at": "2026-12-07T19:33:42+04:00",
+   "posted_hy": true,
+   "price": 39840000,
+   "ru": "Квартира 98 м² · Ереван, Нор Норк",
+   "title": "Կառուցվող շենքից անշարժ գույք գնելու իրավունք",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27881"
   },
   "ajurd:27882": {
    "active": false,
@@ -3419,6 +3528,23 @@
    "title": "Ավտոմեքենա VAZ 21063",
    "url": "https://www.ajurd.am/hy/lot-item?i=27884"
   },
+  "ajurd:27889": {
+   "active": true,
+   "cat": "house",
+   "first_seen": "2026-12-07T15:33:50+00:00",
+   "hy": "Բնակելի տուն, Աբովյան",
+   "hy_at": "2026-12-07T19:33:54+04:00",
+   "last_seen": "2026-12-07T15:33:50+00:00",
+   "msg": 773,
+   "msg_hy": 532,
+   "posted": true,
+   "posted_at": "2026-12-07T19:33:50+04:00",
+   "posted_hy": true,
+   "price": 18879038,
+   "ru": "Дом 368,2 м², участок 513 м² · Абовян (Котайк)",
+   "title": "Բնակելի տուն, Աբովյան",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27889"
+  },
   "ajurd:27890": {
    "active": true,
    "first_seen": "2026-12-03T09:11:13+00:00",
@@ -3445,11 +3571,20 @@
   },
   "ajurd:27893": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-03T09:11:13+00:00",
-   "last_seen": "2026-12-03T09:11:13+00:00",
-   "posted": false,
+   "hy": "ՈՍԿՅԱ ԹԵՎՆՈՑ",
+   "hy_at": "2026-12-07T19:34:20+04:00",
+   "last_seen": "2026-12-07T15:34:16+00:00",
+   "msg": 776,
+   "msg_hy": 535,
+   "posted": true,
+   "posted_at": "2026-12-07T19:34:16+04:00",
+   "posted_hy": true,
    "price": 176400,
-   "title": "ՈՍԿՅԱ ԹԵՎՆՈՑ"
+   "ru": "ՈՍԿՅԱ ԹԵՎՆՈՑ",
+   "title": "ՈՍԿՅԱ ԹԵՎՆՈՑ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27893"
   },
   "ajurd:27894": {
    "active": true,
@@ -3552,6 +3687,24 @@
    "ru": "Ոսկյա մատանի",
    "title": "Ոսկյա մատանի",
    "url": "https://www.ajurd.am/hy/lot-item?i=27899"
+  },
+  "ajurd:27929": {
+   "active": true,
+   "cat": "apartment",
+   "first_seen": "2026-12-07T15:33:35+00:00",
+   "hy": "ԲՆԱԿԱՐԱՆ, ԵՐԵՎԱՆ, ՔԱՆԱՔԵՌ-ԶԵՅԹՈՒՆ",
+   "hy_at": "2026-12-07T19:33:39+04:00",
+   "last_seen": "2026-12-07T15:33:35+00:00",
+   "mkt": 8,
+   "msg": 771,
+   "msg_hy": 530,
+   "posted": true,
+   "posted_at": "2026-12-07T19:33:35+04:00",
+   "posted_hy": true,
+   "price": 59200000,
+   "ru": "Квартира 94,2 м² · Ереван, Канакер-Зейтун",
+   "title": "ԲՆԱԿԱՐԱՆ, ԵՐԵՎԱՆ, ՔԱՆԱՔԵՌ-ԶԵՅԹՈՒՆ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27929"
   },
   "amiobank:02ef7405-d867-4781-a910-1bbd9bb8dbc9": {
    "active": true,
@@ -5389,11 +5542,20 @@
   },
   "ardshinbank:gegharkunik-99103001d6a4": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Վարդենիս ք. Վ. Համբարձումյան փողոց 123 բնակելի տուն",
+   "hy_at": "2026-12-07T19:34:27+04:00",
+   "last_seen": "2026-12-07T15:34:24+00:00",
+   "msg": 777,
+   "msg_hy": 536,
+   "posted": true,
+   "posted_at": "2026-12-07T19:34:24+04:00",
+   "posted_hy": true,
    "price": 11450000,
-   "title": "Վարդենիս ք. Վ. Համբարձումյան փողոց 123 բնակելի տուն"
+   "ru": "Дом · Варденис (Гегаркуник)",
+   "title": "Վարդենիս ք. Վ. Համբարձումյան փողոց 123 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/gegharkunik?lang=hy"
   },
   "ardshinbank:gegharkunik-aaf50d56b3fb": {
    "active": true,
@@ -5580,6 +5742,23 @@
    "posted": false,
    "price": 3325000,
    "title": "ք. Վարդենիս, Կոմիտասի փողոց 14 բն. տուն Ծ"
+  },
+  "ardshinbank:kotayk-4db4f8b814ff": {
+   "active": true,
+   "cat": "apartment",
+   "first_seen": "2026-12-07T15:33:19+00:00",
+   "hy": "Հրազդան, Կենտրոն թաղամաս 88 շենք, 20 բնակարան",
+   "hy_at": "2026-12-07T19:33:23+04:00",
+   "last_seen": "2026-12-07T15:33:19+00:00",
+   "msg": 769,
+   "msg_hy": 528,
+   "posted": true,
+   "posted_at": "2026-12-07T19:33:19+04:00",
+   "posted_hy": true,
+   "price": 18000000,
+   "ru": "Квартира · Раздан (Котайк)",
+   "title": "Հրազդան, Կենտրոն թաղամաս 88 շենք, 20 բնակարան",
+   "url": "https://ardshinbank.am/Information/kotayk?lang=hy"
   },
   "ardshinbank:kotayk-5565b01af81c": {
    "active": true,
@@ -7379,6 +7558,23 @@
    "price": 3800000,
    "title": "Ռիգայի 126/4 շ., թիվ 5 ավտոկայանատեղի"
   },
+  "ardshinbank:yerevan-9e9792af9772": {
+   "active": true,
+   "cat": "land",
+   "first_seen": "2026-12-07T15:33:11+00:00",
+   "hy": "Աջափնյակ, Ա. Տերտերյան փողոց 82/1",
+   "hy_at": "2026-12-07T19:33:15+04:00",
+   "last_seen": "2026-12-07T15:33:11+00:00",
+   "msg": 768,
+   "msg_hy": 527,
+   "posted": true,
+   "posted_at": "2026-12-07T19:33:11+04:00",
+   "posted_hy": true,
+   "price": 40000000,
+   "ru": "Участок · Ереван, Аджапняк",
+   "title": "Աջափնյակ, Ա. Տերտերյան փողոց 82/1",
+   "url": "https://ardshinbank.am/Information/yerevan?lang=hy"
+  },
   "ardshinbank:yerevan-a1775a15b1f0": {
    "active": true,
    "first_seen": "2026-11-04T12:13:06+00:00",
@@ -7819,7 +8015,7 @@
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:gold-ԱԳԿ-165-232": {
-   "active": true,
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-12-03T09:12:45+00:00",
    "hy": "Ոսկյա զարդերի աճուրդ (լոտեր՝ 79) — վաճառվում են առանձին",
@@ -7833,6 +8029,23 @@
    "price": 13794,
    "ru": "Аукцион золотых украшений (лотов: 79) — продаются по отдельности",
    "title": "Аукцион золотых украшений (лотов: 79) — продаются по отдельности",
+   "url": "https://borsa.am/lots/gold.html?lang=hy"
+  },
+  "borsa:gold-ԱԳԿ-165-234": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-07T15:33:27+00:00",
+   "hy": "Ոսկյա զարդերի աճուրդ (լոտեր՝ 96) — վաճառվում են առանձին",
+   "hy_at": "2026-12-07T19:33:31+04:00",
+   "last_seen": "2026-12-07T15:33:27+00:00",
+   "msg": 770,
+   "msg_hy": 529,
+   "posted": true,
+   "posted_at": "2026-12-07T19:33:27+04:00",
+   "posted_hy": true,
+   "price": 7440,
+   "ru": "Аукцион золотых украшений (лотов: 96) — продаются по отдельности",
+   "title": "Аукцион золотых украшений (лотов: 96) — продаются по отдельности",
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:gold-ԱԳԿ-2026-10-22": {
@@ -9570,12 +9783,21 @@
    "title": "Բնակելի տուն, մակերեսը՝ 512,25 ք.մ., 18 ք․մ․ ջրավազան, 5,20 ք․մ հավաբուն, 8 ք․մ․ կաթսայատուն, 63,5 գծմ․ պարիսպ և 0,104 հ"
   },
   "borsa:realty-ՀԿԵ Ֆ 25/3-1485d44064": {
-   "active": false,
+   "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "9994 ք․մ․ երկաթբետոնե ծածկույթով բաց և 2647,9 ք․մ․ փակ տարածքներ: Նշված է մեկ ամսվա վարձավ",
+   "hy_at": "2026-12-07T19:34:49+04:00",
+   "last_seen": "2026-12-07T15:34:40+00:00",
+   "msg": 779,
+   "msg_hy": 539,
+   "posted": true,
+   "posted_at": "2026-12-07T19:34:40+04:00",
+   "posted_hy": true,
    "price": 10865699,
-   "title": "9994 ք․մ․ երկաթբետոնե ծածկույթով բաց և 2647,9 ք․մ․ փակ տարածքներ: Նշված է մեկ ամսվա վարձավճարի մեկնարկային գինը:"
+   "ru": "Коммерческая недвижимость 9 994 м² · Ереван",
+   "title": "9994 ք․մ․ երկաթբետոնե ծածկույթով բաց և 2647,9 ք․մ․ փակ տարածքներ: Նշված է մեկ ամսվա վարձավճարի մեկնարկային գինը:",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ՀԿԵ Ֆ 26/1-310696b138": {
    "active": true,
@@ -10254,8 +10476,12 @@
   "borsa:transport-ՀԿՑ 21/1-046ef2e41a": {
    "active": true,
    "first_seen": "2026-10-22T20:30:22+00:00",
+   "hy": "Զրահապատ ավտոմեքենա VOLKSWAGEN Caddy 1.6Լ, Հաշվ. համար.` 219SL01, Տարեթիվ՝ 2008, Նույն. հա",
+   "hy_at": "2026-12-07T19:35:01+04:00",
    "last_seen": "2026-11-02T12:32:09+00:00",
+   "msg_hy": 542,
    "posted": true,
+   "posted_hy": true,
    "price": 616000,
    "title": "Զրահապատ ավտոմեքենա VOLKSWAGEN Caddy 1.6Լ, Հաշվ. համար.` 219SL01, Տարեթիվ՝ 2008, Նույն. համար՝ WV1ZZZ2KZ8X148131"
   },
@@ -10270,16 +10496,24 @@
   "borsa:transport-ՀԿՑ 21/1-83c1a62042": {
    "active": true,
    "first_seen": "2026-10-22T20:30:22+00:00",
+   "hy": "Զրահապատ ավտոմեքենա RENAULT MASTER Ա/ՄԹ -105769Շ, Հաշվ. համար.` 041ԼՕ61, Տարեթիվ՝ 2011, Նո",
+   "hy_at": "2026-12-07T19:34:45+04:00",
    "last_seen": "2026-11-02T12:31:57+00:00",
+   "msg_hy": 538,
    "posted": true,
+   "posted_hy": true,
    "price": 792000,
    "title": "Զրահապատ ավտոմեքենա RENAULT MASTER Ա/ՄԹ -105769Շ, Հաշվ. համար.` 041ԼՕ61, Տարեթիվ՝ 2011, Նույն. համար՝ VF1MAFEAA46338740"
   },
   "borsa:transport-ՀԿՑ 21/1-8dd9b32ba2": {
    "active": true,
    "first_seen": "2026-10-22T20:30:22+00:00",
+   "hy": "Զրահապատ ավտոմեքենա RENAULT MASTER Ա/ՄԹ -338741Հ, Հաշվ. համար.` 205LO61, Տարեթիվ՝ 2011, Նո",
+   "hy_at": "2026-12-07T19:34:57+04:00",
    "last_seen": "2026-11-02T12:32:05+00:00",
+   "msg_hy": 541,
    "posted": true,
+   "posted_hy": true,
    "price": 792000,
    "title": "Զրահապատ ավտոմեքենա RENAULT MASTER Ա/ՄԹ -338741Հ, Հաշվ. համար.` 205LO61, Տարեթիվ՝ 2011, Նույն. համար՝ VF1MAFEAA46338743"
   },
@@ -10302,16 +10536,24 @@
   "borsa:transport-ՀԿՑ 21/1-cddbcb74a7": {
    "active": true,
    "first_seen": "2026-10-22T20:30:22+00:00",
+   "hy": "Զրահապատ ավտոմեքենա VW T5 բազայի վրա VOLKSWAGEN, Հաշվ. համար.` 236SL01, Տարեթիվ՝ 2008, Նու",
+   "hy_at": "2026-12-07T19:35:05+04:00",
    "last_seen": "2026-11-02T12:32:13+00:00",
+   "msg_hy": 543,
    "posted": true,
+   "posted_hy": true,
    "price": 616000,
    "title": "Զրահապատ ավտոմեքենա VW T5 բազայի վրա VOLKSWAGEN, Հաշվ. համար.` 236SL01, Տարեթիվ՝ 2008, Նույն. համար՝ WV1ZZZ7HZ8H28H182"
   },
   "borsa:transport-ՀԿՑ 21/1-ebd87b9865": {
    "active": true,
    "first_seen": "2026-10-22T20:30:22+00:00",
+   "hy": "Զրահապատ ավտոմեքենա VOLKSWAGEN Caddy 1.6Լ, Հաշվ. համար.` 203SL01, Տարեթիվ՝ 2007, Նույն. հա",
+   "hy_at": "2026-12-07T19:34:53+04:00",
    "last_seen": "2026-11-02T12:32:01+00:00",
+   "msg_hy": 540,
    "posted": true,
+   "posted_hy": true,
    "price": 616000,
    "title": "Զրահապատ ավտոմեքենա VOLKSWAGEN Caddy 1.6Լ, Հաշվ. համար.` 203SL01, Տարեթիվ՝ 2007, Նույն. համար՝ WV1ZZZ2K28X062516"
   },
@@ -11543,5 +11785,5 @@
   "digest_week": "2026-W49",
   "digest_week_hy": "2026-W49"
  },
- "updated": "2026-12-06T22:54:24+00:00"
+ "updated": "2026-12-07T15:35:05+00:00"
 }
