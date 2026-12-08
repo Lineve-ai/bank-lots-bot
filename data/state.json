@@ -1337,12 +1337,21 @@
    "title": "Ավտոմեքենա NISSAN SENTRA SV 1.8"
   },
   "ajurd:27488": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
-   "price": 419904,
-   "title": "Ավտոմեքենա OPEL VECTRA 1.6 I"
+   "hy": "Ավտոմեքենա OPEL VECTRA 1.6 I",
+   "hy_at": "2026-12-08T23:40:38+04:00",
+   "last_seen": "2026-12-08T19:40:34+00:00",
+   "msg": 803,
+   "msg_hy": 569,
+   "posted": true,
+   "posted_at": "2026-12-08T23:40:34+04:00",
+   "posted_hy": true,
+   "price": 340123,
+   "ru": "OPEL VECTRA 1.6 I · 1996 г.",
+   "title": "Ավտոմեքենա OPEL VECTRA 1.6 I",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27488"
   },
   "ajurd:27493": {
    "active": false,
@@ -2923,18 +2932,20 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27794"
   },
   "ajurd:27795": {
-   "active": false,
+   "active": true,
    "cat": "car",
+   "drop": 10,
+   "drop_at": "2026-12-08T23:39:20+04:00",
    "first_seen": "2026-11-23T14:51:30+00:00",
    "hy": "Ավտոմեքենա KIA FORTE 2.0L",
-   "hy_at": "2026-11-23T18:51:34+04:00",
-   "last_seen": "2026-11-23T14:51:30+00:00",
-   "msg": 437,
-   "msg_hy": 52,
+   "hy_at": "2026-12-08T23:39:23+04:00",
+   "last_seen": "2026-12-08T19:39:20+00:00",
+   "msg": 794,
+   "msg_hy": 560,
    "posted": true,
    "posted_at": "2026-11-23T18:51:30+04:00",
    "posted_hy": true,
-   "price": 3435200,
+   "price": 3091680,
    "ru": "KIA FORTE 2.0L · 2017 г.",
    "title": "Ավտոմեքենա KIA FORTE 2.0L",
    "url": "https://www.ajurd.am/hy/lot-item?i=27795"
@@ -3335,6 +3346,23 @@
    "title": "Ավտոմեքենա NETA U PRO 500",
    "url": "https://www.ajurd.am/hy/lot-item?i=27854"
   },
+  "ajurd:27855": {
+   "active": true,
+   "cat": "car",
+   "first_seen": "2026-12-08T19:40:09+00:00",
+   "hy": "Ավտոմեքենա UAZ 469 B",
+   "hy_at": "2026-12-08T23:40:13+04:00",
+   "last_seen": "2026-12-08T19:40:09+00:00",
+   "msg": 800,
+   "msg_hy": 566,
+   "posted": true,
+   "posted_at": "2026-12-08T23:40:09+04:00",
+   "posted_hy": true,
+   "price": 680000,
+   "ru": "UAZ 469 B · 1978 г.",
+   "title": "Ավտոմեքենա UAZ 469 B",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27855"
+  },
   "ajurd:27864": {
    "active": true,
    "cat": "gold",
@@ -3362,11 +3390,20 @@
   },
   "ajurd:27866": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-07T15:33:07+00:00",
-   "last_seen": "2026-12-07T15:33:07+00:00",
-   "posted": false,
+   "hy": "Ոսկյա խաչ",
+   "hy_at": "2026-12-08T23:40:21+04:00",
+   "last_seen": "2026-12-08T19:40:17+00:00",
+   "msg": 801,
+   "msg_hy": 567,
+   "posted": true,
+   "posted_at": "2026-12-08T23:40:17+04:00",
+   "posted_hy": true,
    "price": 29250,
-   "title": "Ոսկյա խաչ"
+   "ru": "Ոսկյա խաչ",
+   "title": "Ոսկյա խաչ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27866"
   },
   "ajurd:27867": {
    "active": true,
@@ -3442,6 +3479,23 @@
    "ru": "VAZ 21074-120-21. · 2006 г.",
    "title": "Ավտոմեքենա VAZ 21074-120-21.",
    "url": "https://www.ajurd.am/hy/lot-item?i=27873"
+  },
+  "ajurd:27874": {
+   "active": true,
+   "cat": "apartment",
+   "first_seen": "2026-12-08T19:40:00+00:00",
+   "hy": "Բնակարան, Տաշիր",
+   "hy_at": "2026-12-08T23:40:04+04:00",
+   "last_seen": "2026-12-08T19:40:00+00:00",
+   "msg": 799,
+   "msg_hy": 565,
+   "posted": true,
+   "posted_at": "2026-12-08T23:40:00+04:00",
+   "posted_hy": true,
+   "price": 13360000,
+   "ru": "Квартира 80,6 м², 3-комн. · Ташир (Лори)",
+   "title": "Բնակարան, Տաշիր",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27874"
   },
   "ajurd:27875": {
    "active": true,
@@ -6922,11 +6976,20 @@
   },
   "ardshinbank:tavush-2e0743d46e04": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Դիլիջան, Կամոյի 30 բնակելի տուն",
+   "hy_at": "2026-12-08T23:40:29+04:00",
+   "last_seen": "2026-12-08T19:40:25+00:00",
+   "msg": 802,
+   "msg_hy": 568,
+   "posted": true,
+   "posted_at": "2026-12-08T23:40:25+04:00",
+   "posted_hy": true,
    "price": 12700000,
-   "title": "համայնք Դիլիջան, Կամոյի 30 բնակելի տուն"
+   "ru": "Дом · Дилижан (Тавуш)",
+   "title": "համայնք Դիլիջան, Կամոյի 30 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/tavush?lang=hy"
   },
   "ardshinbank:tavush-4d9825a82531": {
    "active": true,
@@ -7050,7 +7113,7 @@
    "title": "Համայնք Ջերմուկ, ք.Ձախափնյակ թաղամաս 40/33"
   },
   "ardshinbank:yerevan-02ea0641433b": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-10-22T20:30:22+00:00",
    "last_seen": "2026-10-22T20:30:22+00:00",
    "posted": false,
@@ -8275,7 +8338,7 @@
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:gold-ԱՄԻՕ-95.26-98.26": {
-   "active": true,
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-12-04T23:21:15+00:00",
    "hy": "Ոսկյա զարդերի խմբաքանակ (լոտեր՝ 11) — վաճառվում է միայն ամբողջությամբ",
@@ -8552,6 +8615,23 @@
    "price": 14235012,
    "ru": "Партия золотых украшений (лотов: 19) — продаётся только целиком",
    "title": "Партия золотых украшений (лотов: 19) — продаётся только целиком",
+   "url": "https://borsa.am/lots/gold.html?lang=hy"
+  },
+  "borsa:gold-ՎՏԲ-26.2092-26.2148": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-08T19:39:51+00:00",
+   "hy": "Ոսկյա զարդերի խմբաքանակ (լոտեր՝ 57) — վաճառվում է միայն ամբողջությամբ",
+   "hy_at": "2026-12-08T23:39:55+04:00",
+   "last_seen": "2026-12-08T19:39:51+00:00",
+   "msg": 798,
+   "msg_hy": 564,
+   "posted": true,
+   "posted_at": "2026-12-08T23:39:51+04:00",
+   "posted_hy": true,
+   "price": 42493354,
+   "ru": "Партия золотых украшений (лотов: 57) — продаётся только целиком",
+   "title": "Партия золотых украшений (лотов: 57) — продаётся только целиком",
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:realty-.-05b79b6320": {
@@ -8997,8 +9077,42 @@
    "price": 300000000,
    "title": "Հիմք, մակերեսը՝ 88,14 ք․մ․ և 0,446 հա հողամաս։"
   },
-  "borsa:realty-ԱԺԶ Ֆ 26/1-39a61fc2dc": {
+  "borsa:realty-ԱԲ- Բ 26/14-85b5a41dcc": {
    "active": true,
+   "cat": "land",
+   "first_seen": "2026-12-08T19:39:35+00:00",
+   "hy": "Կառուցվող բնակելի տան նկատմամբ կառուցապատողի իրավունք (ավարտվածության աստիճանը՝ մինչև 50%)",
+   "hy_at": "2026-12-08T23:39:39+04:00",
+   "last_seen": "2026-12-08T19:39:35+00:00",
+   "msg": 796,
+   "msg_hy": 562,
+   "posted": true,
+   "posted_at": "2026-12-08T23:39:35+04:00",
+   "posted_hy": true,
+   "price": 94000000,
+   "ru": "Участок 492 м² · Ереван, Аджапняк",
+   "title": "Կառուցվող բնակելի տան նկատմամբ կառուցապատողի իրավունք (ավարտվածության աստիճանը՝ մինչև 50%), մակերեսը՝120,6 ք․մ. և 0,0492",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
+  },
+  "borsa:realty-ԱԲ- Բ 26/15-cc591e3ade": {
+   "active": true,
+   "cat": "apartment",
+   "first_seen": "2026-12-08T19:39:27+00:00",
+   "hy": "Բնակարան, մակերեսը՝67,5 ք․մ.։",
+   "hy_at": "2026-12-08T23:39:31+04:00",
+   "last_seen": "2026-12-08T19:39:27+00:00",
+   "msg": 795,
+   "msg_hy": 561,
+   "posted": true,
+   "posted_at": "2026-12-08T23:39:27+04:00",
+   "posted_hy": true,
+   "price": 32400000,
+   "ru": "Квартира 67,5 м² · Абовян (Котайк)",
+   "title": "Բնակարան, մակերեսը՝67,5 ք․մ.։",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
+  },
+  "borsa:realty-ԱԺԶ Ֆ 26/1-39a61fc2dc": {
+   "active": false,
    "cat": "commercial",
    "drop": 4,
    "drop_at": "2026-11-11T16:00:10+04:00",
@@ -9022,6 +9136,23 @@
    "posted": true,
    "price": 38758500,
    "title": "Տարածք, մակերեսը՝ 68,9 ք․մ, 34,2 ք․մ․ ինքնակամ կառուցված շինություն և 0,02116 հա հողամաս: Հասցե՝ ՀՀ, ք․ Երևան, Արաբկիր, "
+  },
+  "borsa:realty-ԱԺԶ Ֆ 26/1-9a93ff0f72": {
+   "active": true,
+   "cat": "commercial",
+   "first_seen": "2026-12-08T19:39:43+00:00",
+   "hy": "Տարածք, մակերեսը՝ 68,9 ք․մ:",
+   "hy_at": "2026-12-08T23:39:47+04:00",
+   "last_seen": "2026-12-08T19:39:43+00:00",
+   "msg": 797,
+   "msg_hy": 563,
+   "posted": true,
+   "posted_at": "2026-12-08T23:39:43+04:00",
+   "posted_hy": true,
+   "price": 27000000,
+   "ru": "Коммерческая недвижимость 68,9 м² · Ереван, Арабкир",
+   "title": "Տարածք, մակերեսը՝ 68,9 ք․մ:",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱՄԻՕ-23/30-b2417969c3": {
    "active": false,
@@ -9462,12 +9593,21 @@
    "title": "Սպանդանոց, մակերեսը՝ 591,98 ք․մ․և 0,12 հա հողամաս:"
   },
   "borsa:realty-ԱՄԻՕ-25/21-3b5890bdf9": {
-   "active": false,
+   "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Խանութ, մակերեսը՝ 86,3 ք․մ․ և 0,0107 հա հողամաս:",
+   "hy_at": "2026-12-08T23:40:46+04:00",
+   "last_seen": "2026-12-08T19:40:42+00:00",
+   "msg": 804,
+   "msg_hy": 570,
+   "posted": true,
+   "posted_at": "2026-12-08T23:40:42+04:00",
+   "posted_hy": true,
    "price": 13200000,
-   "title": "Խանութ, մակերեսը՝ 86,3 ք․մ․ և 0,0107 հա հողամաս:"
+   "ru": "Магазин 86,3 м², участок 107 м² · Гавар (Гегаркуник)",
+   "title": "Խանութ, մակերեսը՝ 86,3 ք․մ․ և 0,0107 հա հողամաս:",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱՄԻՕ-25/21-78941e0426": {
    "active": true,
@@ -9620,7 +9760,7 @@
    "title": "Տարածք, մակերեսը՝ 68,9 ք․մ, 34,2 ք․մ․ ինքնակամ կառուցված շինություն և 0,02116 հա հողամաս:"
   },
   "borsa:realty-ԱՍԵ Ֆ 26/1-77a5c42d20": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "first_seen": "2026-11-19T21:43:56+00:00",
    "hy": "Բնակելի տուն, մակերեսը՝ 22,75 ք․մ և 0,045 հա հողամաս (առկա է 1,4 ք․մ․ մակերեսով ինքնակամ շ",
@@ -10253,18 +10393,18 @@
   "borsa:transport-ԳԿՎ 26/05-803673a2b9": {
    "active": true,
    "cat": "car",
-   "drop": 10,
-   "drop_at": "2026-11-30T19:38:55+04:00",
+   "drop": 11,
+   "drop_at": "2026-12-08T23:39:04+04:00",
    "first_seen": "2026-11-17T13:34:59+00:00",
    "hy": "BMW 325 I",
-   "hy_at": "2026-11-30T19:38:59+04:00",
-   "last_seen": "2026-11-30T15:38:55+00:00",
-   "msg": 613,
-   "msg_hy": 306,
+   "hy_at": "2026-12-08T23:39:08+04:00",
+   "last_seen": "2026-12-08T19:39:04+00:00",
+   "msg": 792,
+   "msg_hy": 558,
    "posted": true,
    "posted_at": "2026-11-17T17:34:59+04:00",
    "posted_hy": true,
-   "price": 1845000,
+   "price": 1640000,
    "ru": "BMW 325 I · 2006 г.",
    "title": "BMW 325 I",
    "url": "https://borsa.am/lots/transport.html?lang=hy"
@@ -10530,7 +10670,7 @@
    "title": "Kamaz 53213, Հաշվ. համար.` 205 SL 01, Տարեթիվ՝ 1984"
   },
   "borsa:transport-ՀԿՑ 21/1-83c1a62042": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-10-22T20:30:22+00:00",
    "hy": "Զրահապատ ավտոմեքենա RENAULT MASTER Ա/ՄԹ -105769Շ, Հաշվ. համար.` 041ԼՕ61, Տարեթիվ՝ 2011, Նո",
    "hy_at": "2026-12-07T19:34:45+04:00",
@@ -10566,7 +10706,7 @@
    "title": "Զրահապատ ավտոմեքենա VOLKSWAGEN Caddy 1.6Լ, Հաշվ. համար.` 262SL01, Տարեթիվ՝ 2008, Նույն. համար՝ WV1ZZZ2KZ8X148125"
   },
   "borsa:transport-ՀԿՑ 21/1-bd77d28f53": {
-   "active": true,
+   "active": false,
    "first_seen": "2026-10-29T19:00:57+00:00",
    "hy": "Ավտոմեքենա Volkswagen Transporter 2.0, Հաշվ. համար.` 243 SL 01, Տարեթիվ՝ 2008, Նույն. համա",
    "hy_at": "2026-12-08T09:10:54+04:00",
@@ -10644,18 +10784,18 @@
   "borsa:transport-ՄԳՈւ 26/13-d56c672aaf": {
    "active": true,
    "cat": "car",
-   "drop": 10,
-   "drop_at": "2026-12-01T11:00:18+04:00",
+   "drop": 6,
+   "drop_at": "2026-12-08T23:39:12+04:00",
    "first_seen": "2026-11-10T12:47:05+00:00",
    "hy": "CADILLAC XT5 LUXURY 3.6",
-   "hy_at": "2026-12-01T11:00:21+04:00",
-   "last_seen": "2026-12-01T07:00:18+00:00",
-   "msg": 626,
-   "msg_hy": 325,
+   "hy_at": "2026-12-08T23:39:16+04:00",
+   "last_seen": "2026-12-08T19:39:12+00:00",
+   "msg": 793,
+   "msg_hy": 559,
    "posted": true,
    "posted_at": "2026-11-10T16:47:05+04:00",
    "posted_hy": true,
-   "price": 3851307,
+   "price": 3605000,
    "ru": "CADILLAC XT5 LUXURY 3.6 · 2016 г.",
    "title": "CADILLAC XT5 LUXURY 3.6",
    "url": "https://borsa.am/lots/transport.html?lang=hy"
@@ -11846,5 +11986,5 @@
   "digest_week": "2026-W49",
   "digest_week_hy": "2026-W49"
  },
- "updated": "2026-12-08T05:10:54+00:00"
+ "updated": "2026-12-08T19:40:46+00:00"
 }

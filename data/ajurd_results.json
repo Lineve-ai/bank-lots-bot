@@ -10138,11 +10138,11 @@
   "27385": {
    "appraisal": 7897386,
    "area": 218.0,
-   "bids": 3,
+   "bids": 5,
    "category": "house",
    "city": "Արմավիր",
    "community": "Արմավիր",
-   "current": 7050000,
+   "current": 8100000,
    "end": "11.12.2026 15:04",
    "last_seen": "2026-12-08",
    "round": 3,
@@ -10432,11 +10432,11 @@
   "27689": {
    "appraisal": 1900000,
    "area": null,
-   "bids": 0,
+   "bids": 2,
    "category": "car",
    "city": "",
    "community": "",
-   "current": 1108080,
+   "current": 1208080,
    "end": "14.12.2026 14:40",
    "last_seen": "2026-12-08",
    "round": 4,
@@ -10627,6 +10627,20 @@
    "title": "Ոսկյա մատանի",
    "weight": 5.3
   },
+  "27784": {
+   "appraisal": 1287350,
+   "area": null,
+   "bids": 0,
+   "category": "car",
+   "city": "",
+   "community": "",
+   "current": 926892,
+   "end": "18.12.2026 15:00",
+   "last_seen": "2026-12-08",
+   "round": 2,
+   "start": 926892,
+   "title": "Ավտոմեքենա OPEL ASTRA 1.4 I"
+  },
   "27789": {
    "appraisal": 4015000,
    "area": null,
@@ -10640,6 +10654,34 @@
    "round": 2,
    "start": 2890800,
    "title": "Ավտոմեքենա RENAULT DUSTER 1.6"
+  },
+  "27793": {
+   "appraisal": 1800000,
+   "area": null,
+   "bids": 0,
+   "category": "car",
+   "city": "",
+   "community": "",
+   "current": 1296000,
+   "end": "18.12.2026 15:10",
+   "last_seen": "2026-12-08",
+   "round": 2,
+   "start": 1296000,
+   "title": "Ավտոմեքենա MITSUBISHI PAJERO 3.0I"
+  },
+  "27795": {
+   "appraisal": 4294000,
+   "area": null,
+   "bids": 0,
+   "category": "car",
+   "city": "",
+   "community": "",
+   "current": 3091680,
+   "end": "18.12.2026 15:12",
+   "last_seen": "2026-12-08",
+   "round": 2,
+   "start": 3091680,
+   "title": "Ավտոմեքենա KIA FORTE 2.0L"
   },
   "27819": {
    "appraisal": 1443720,
@@ -10783,6 +10825,20 @@
    "start": 640000,
    "title": "Ավտոմեքենա VAZ 21154-110-20"
   },
+  "27839": {
+   "appraisal": 1460000,
+   "area": null,
+   "bids": 0,
+   "category": "car",
+   "city": "",
+   "community": "",
+   "current": 1051200,
+   "end": "18.12.2026 15:05",
+   "last_seen": "2026-12-08",
+   "round": 2,
+   "start": 1051200,
+   "title": "Ավտոմեքենա OPEL ZAFIRA 1.8L"
+  },
   "27845": {
    "appraisal": 2500000,
    "area": null,
@@ -10866,6 +10922,20 @@
    "round": 1,
    "start": 5840000,
    "title": "Ավտոմեքենա NETA U PRO 500"
+  },
+  "27855": {
+   "appraisal": 850000,
+   "area": null,
+   "bids": 0,
+   "category": "car",
+   "city": "",
+   "community": "",
+   "current": 680000,
+   "end": "18.12.2026 14:30",
+   "last_seen": "2026-12-08",
+   "round": 1,
+   "start": 680000,
+   "title": "Ավտոմեքենա UAZ 469 B"
   },
   "27864": {
    "appraisal": null,
@@ -11000,6 +11070,20 @@
    "round": 1,
    "start": 1200000,
    "title": "Ավտոմեքենա VAZ 21074-120-21."
+  },
+  "27874": {
+   "appraisal": 16700000,
+   "area": 80.6,
+   "bids": 0,
+   "category": "apartment",
+   "city": "Լոռի",
+   "community": "Տաշիր",
+   "current": 13360000,
+   "end": "18.12.2026 14:35",
+   "last_seen": "2026-12-08",
+   "round": 1,
+   "start": 13360000,
+   "title": "Բնակարան, Տաշիր"
   },
   "27875": {
    "appraisal": 1500000,
