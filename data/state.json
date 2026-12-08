@@ -379,12 +379,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=26838"
   },
   "ajurd:26848": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
+   "hy": "Ավտոմեքենա BMW 525 I",
+   "hy_at": "2026-12-08T09:10:38+04:00",
+   "last_seen": "2026-12-08T05:10:34+00:00",
+   "msg": 790,
+   "msg_hy": 554,
+   "posted": true,
+   "posted_at": "2026-12-08T09:10:34+04:00",
+   "posted_hy": true,
    "price": 338916,
-   "title": "Ավտոմեքենա BMW 525 I"
+   "ru": "BMW 525 I · 1992 г.",
+   "title": "Ավտոմեքենա BMW 525 I",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26848"
   },
   "ajurd:26852": {
    "active": false,
@@ -3328,11 +3337,20 @@
   },
   "ajurd:27864": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-07T15:33:07+00:00",
-   "last_seen": "2026-12-07T15:33:07+00:00",
-   "posted": false,
+   "hy": "Ոսկյա խաչ",
+   "hy_at": "2026-12-08T09:10:22+04:00",
+   "last_seen": "2026-12-08T05:10:18+00:00",
+   "msg": 788,
+   "msg_hy": 552,
+   "posted": true,
+   "posted_at": "2026-12-08T09:10:18+04:00",
+   "posted_hy": true,
    "price": 18000,
-   "title": "Ոսկյա խաչ"
+   "ru": "Ոսկյա խաչ",
+   "title": "Ոսկյա խաչ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27864"
   },
   "ajurd:27865": {
    "active": true,
@@ -6071,11 +6089,20 @@
   },
   "ardshinbank:lori-38d820d353b0": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "ք. Սպիտակ, Պանրագործների 226 բնակելի տուն",
+   "hy_at": "2026-12-08T09:10:30+04:00",
+   "last_seen": "2026-12-08T05:10:26+00:00",
+   "msg": 789,
+   "msg_hy": 553,
+   "posted": true,
+   "posted_at": "2026-12-08T09:10:26+04:00",
+   "posted_hy": true,
    "price": 12300000,
-   "title": "ք. Սպիտակ, Պանրագործների 226 բնակելի տուն"
+   "ru": "Дом · Спитак (Лори)",
+   "title": "ք. Սպիտակ, Պանրագործների 226 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/lori?lang=hy"
   },
   "ardshinbank:lori-3f8feb0e9c56": {
    "active": false,
@@ -8806,12 +8833,21 @@
    "title": "Սպասարկման սրահ, մակերեսը՝ 69,99 ք․մ. (առկա է 30,92 ք․մ․ մակերեսով ընդհանուր օգտագործման աստիճանահարթակ) և ընդհանուր բաժ"
   },
   "borsa:realty-ԱԲ- Բ 26/03-7d38fb2956": {
-   "active": false,
+   "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Սպասարկման սրահ, մակերեսը՝ 38,49 ք․մ.,(առկա է 30,92 ք․մ․ մակերեսով ընդհանուր օգտագործման ա",
+   "hy_at": "2026-12-08T09:10:46+04:00",
+   "last_seen": "2026-12-08T05:10:42+00:00",
+   "msg": 791,
+   "msg_hy": 555,
+   "posted": true,
+   "posted_at": "2026-12-08T09:10:42+04:00",
+   "posted_hy": true,
    "price": 11000000,
-   "title": "Սպասարկման սրահ, մակերեսը՝ 38,49 ք․մ.,(առկա է 30,92 ք․մ․ մակերեսով ընդհանուր օգտագործման աստիճանահարթակ) և ընդհանուր բաժ"
+   "ru": "Коммерческая недвижимость 38,5 м², участок 892 м² · Гюмри (Ширак)",
+   "title": "Սպասարկման սրահ, մակերեսը՝ 38,49 ք․մ.,(առկա է 30,92 ք․մ․ մակերեսով ընդհանուր օգտագործման աստիճանահարթակ) և ընդհանուր բաժ",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱԲ- Բ 26/03-8b04707589": {
    "active": false,
@@ -10520,16 +10556,24 @@
   "borsa:transport-ՀԿՑ 21/1-a6f9dd4c24": {
    "active": true,
    "first_seen": "2026-10-22T20:30:22+00:00",
+   "hy": "Զրահապատ ավտոմեքենա VOLKSWAGEN Caddy 1.6Լ, Հաշվ. համար.` 262SL01, Տարեթիվ՝ 2008, Նույն. հա",
+   "hy_at": "2026-12-08T09:10:50+04:00",
    "last_seen": "2026-11-02T12:32:17+00:00",
+   "msg_hy": 556,
    "posted": true,
+   "posted_hy": true,
    "price": 616000,
    "title": "Զրահապատ ավտոմեքենա VOLKSWAGEN Caddy 1.6Լ, Հաշվ. համար.` 262SL01, Տարեթիվ՝ 2008, Նույն. համար՝ WV1ZZZ2KZ8X148125"
   },
   "borsa:transport-ՀԿՑ 21/1-bd77d28f53": {
    "active": true,
    "first_seen": "2026-10-29T19:00:57+00:00",
+   "hy": "Ավտոմեքենա Volkswagen Transporter 2.0, Հաշվ. համար.` 243 SL 01, Տարեթիվ՝ 2008, Նույն. համա",
+   "hy_at": "2026-12-08T09:10:54+04:00",
    "last_seen": "2026-11-03T12:00:40+00:00",
+   "msg_hy": 557,
    "posted": true,
+   "posted_hy": true,
    "price": 616000,
    "title": "Ավտոմեքենա Volkswagen Transporter 2.0, Հաշվ. համար.` 243 SL 01, Տարեթիվ՝ 2008, Նույն. համար՝ WV1ZZZ7HZ8H162448"
   },
@@ -11385,6 +11429,23 @@
    "title": "Аукционы золота на 08.12: аукционов — 6, лотов — 234",
    "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
+  "fastbank:gold-day-2026-12-09": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-08T05:10:10+00:00",
+   "hy": "Ոսկու աճուրդներ 09.12-ին՝ աճուրդներ — 6, լոտեր — 293",
+   "hy_at": "2026-12-08T09:10:14+04:00",
+   "last_seen": "2026-12-08T05:10:10+00:00",
+   "msg": 780,
+   "msg_hy": 544,
+   "posted": true,
+   "posted_at": "2026-12-08T09:10:10+04:00",
+   "posted_hy": true,
+   "price": 7850,
+   "ru": "Аукционы золота на 09.12: аукционов — 6, лотов — 293",
+   "title": "Аукционы золота на 09.12: аукционов — 6, лотов — 293",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
+  },
   "grav:appartement/anastas-mikoyan": {
    "active": true,
    "cat": "apartment",
@@ -11785,5 +11846,5 @@
   "digest_week": "2026-W49",
   "digest_week_hy": "2026-W49"
  },
- "updated": "2026-12-07T15:35:05+00:00"
+ "updated": "2026-12-08T05:10:54+00:00"
 }
