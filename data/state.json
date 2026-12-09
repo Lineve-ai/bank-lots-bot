@@ -286,12 +286,21 @@
    "title": "Ավտոմեքենա MERCEDES-BENZ 200"
   },
   "ajurd:26754": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
-   "price": 307142,
-   "title": "Ավտոմեքենա CHEVROLET MALIBU LT, 1.5 TURBO"
+   "hy": "Ավտոմեքենա CHEVROLET MALIBU LT, 1.5 TURBO",
+   "hy_at": "2026-12-09T22:04:58+04:00",
+   "last_seen": "2026-12-09T18:04:54+00:00",
+   "msg": 826,
+   "msg_hy": 592,
+   "posted": true,
+   "posted_at": "2026-12-09T22:04:54+04:00",
+   "posted_hy": true,
+   "price": 276428,
+   "ru": "CHEVROLET MALIBU LT · 2021 г.",
+   "title": "Ավտոմեքենա CHEVROLET MALIBU LT, 1.5 TURBO",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26754"
   },
   "ajurd:26758": {
    "active": false,
@@ -672,12 +681,22 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=26987"
   },
   "ajurd:26997": {
-   "active": false,
+   "active": true,
+   "cat": "car",
+   "drop": 10,
+   "drop_at": "2026-12-09T22:03:06+04:00",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
-   "price": 7188587,
-   "title": "Բեռնատար ավտոմեքենա MERCEDES-BENZ ACTROS 4850"
+   "hy": "Բեռնատար ավտոմեքենա MERCEDES-BENZ ACTROS 4850",
+   "hy_at": "2026-12-09T22:03:10+04:00",
+   "last_seen": "2026-12-09T18:03:06+00:00",
+   "msg": 806,
+   "msg_hy": 572,
+   "posted": true,
+   "posted_hy": true,
+   "price": 6469728,
+   "ru": "Բեռնատար ավտոմեքենա MERCEDES-BENZ ACTROS 4850 · 2008 г.",
+   "title": "Բեռնատար ավտոմեքենա MERCEDES-BENZ ACTROS 4850",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26997"
   },
   "ajurd:26999": {
    "active": true,
@@ -748,6 +767,23 @@
    "ru": "OPEL ASTRA 1.6 · 1998 г.",
    "title": "Ավտոմեքենա OPEL ASTRA 1.6",
    "url": "https://www.ajurd.am/hy/lot-item?i=27018"
+  },
+  "ajurd:27021": {
+   "active": true,
+   "cat": "house",
+   "first_seen": "2026-12-09T18:04:21+00:00",
+   "hy": "ԲՆԱԿԵԼԻ ՏՈՒՆ, ԵՐԵՎԱՆ, ԱՎԱՆ",
+   "hy_at": "2026-12-09T22:04:25+04:00",
+   "last_seen": "2026-12-09T18:04:21+00:00",
+   "msg": 822,
+   "msg_hy": 588,
+   "posted": true,
+   "posted_at": "2026-12-09T22:04:21+04:00",
+   "posted_hy": true,
+   "price": 80856000,
+   "ru": "Дом 262,9 м², участок 226 м² · Ереван, Аван",
+   "title": "ԲՆԱԿԵԼԻ ՏՈՒՆ, ԵՐԵՎԱՆ, ԱՎԱՆ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27021"
   },
   "ajurd:27023": {
    "active": false,
@@ -1950,20 +1986,20 @@
    "title": "Ավտոմեքենա NISSAN TEANA 2.3"
   },
   "ajurd:27694": {
-   "active": false,
+   "active": true,
    "cat": "house",
    "drop": 10,
-   "drop_at": "2026-11-25T04:53:12+04:00",
+   "drop_at": "2026-12-09T22:02:57+04:00",
    "first_seen": "2026-11-09T13:00:00+00:00",
    "hy": "Բնակելի տուն, Աղձք",
-   "hy_at": "2026-11-25T04:53:17+04:00",
-   "last_seen": "2026-11-25T00:53:12+00:00",
-   "msg": 468,
-   "msg_hy": 101,
+   "hy_at": "2026-12-09T22:03:01+04:00",
+   "last_seen": "2026-12-09T18:02:57+00:00",
+   "msg": 805,
+   "msg_hy": 571,
    "posted": true,
    "posted_at": "2026-11-17T03:00:01+04:00",
    "posted_hy": true,
-   "price": 20505600,
+   "price": 18455040,
    "ru": "Дом 128,9 м², участок 1 638 м² · с. Агдзк (Арагацотн)",
    "title": "Բնակելի տուն, Աղձք",
    "url": "https://www.ajurd.am/hy/lot-item?i=27694"
@@ -3382,11 +3418,20 @@
   },
   "ajurd:27865": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-07T15:33:07+00:00",
-   "last_seen": "2026-12-07T15:33:07+00:00",
-   "posted": false,
+   "hy": "Ոսկյա խաչ",
+   "hy_at": "2026-12-09T22:04:41+04:00",
+   "last_seen": "2026-12-09T18:04:37+00:00",
+   "msg": 824,
+   "msg_hy": 590,
+   "posted": true,
+   "posted_at": "2026-12-09T22:04:37+04:00",
+   "posted_hy": true,
    "price": 29250,
-   "title": "Ոսկյա խաչ"
+   "ru": "Ոսկյա խաչ",
+   "title": "Ոսկյա խաչ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27865"
   },
   "ajurd:27866": {
    "active": true,
@@ -3530,6 +3575,24 @@
    "ru": "OPEL ASTRA 1.6 I · 1998 г.",
    "title": "Ավտոմեքենա OPEL ASTRA 1.6 I",
    "url": "https://www.ajurd.am/hy/lot-item?i=27876"
+  },
+  "ajurd:27880": {
+   "active": true,
+   "cat": "apartment",
+   "first_seen": "2026-12-09T18:04:13+00:00",
+   "hy": "ԲՆԱԿԱՐԱՆ, ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ",
+   "hy_at": "2026-12-09T22:04:17+04:00",
+   "last_seen": "2026-12-09T18:04:13+00:00",
+   "mkt": 0,
+   "msg": 821,
+   "msg_hy": 587,
+   "posted": true,
+   "posted_at": "2026-12-09T22:04:13+04:00",
+   "posted_hy": true,
+   "price": 52068750,
+   "ru": "Квартира 69,4 м² · Ереван, Арабкир",
+   "title": "ԲՆԱԿԱՐԱՆ, ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27880"
   },
   "ajurd:27881": {
    "active": true,
@@ -3759,6 +3822,23 @@
    "ru": "Ոսկյա մատանի",
    "title": "Ոսկյա մատանի",
    "url": "https://www.ajurd.am/hy/lot-item?i=27899"
+  },
+  "ajurd:27908": {
+   "active": true,
+   "cat": "apartment",
+   "first_seen": "2026-12-09T18:04:05+00:00",
+   "hy": "Բնակարան, Կապան",
+   "hy_at": "2026-12-09T22:04:09+04:00",
+   "last_seen": "2026-12-09T18:04:05+00:00",
+   "msg": 820,
+   "msg_hy": 586,
+   "posted": true,
+   "posted_at": "2026-12-09T22:04:05+04:00",
+   "posted_hy": true,
+   "price": 9148391,
+   "ru": "Квартира 109,4 м², 3-комн. · Капан (Сюник)",
+   "title": "Բնակարան, Կապան",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27908"
   },
   "ajurd:27929": {
    "active": true,
@@ -4307,6 +4387,23 @@
    "posted_hy": true,
    "price": 15000000,
    "title": "Հանքաարդյունաբերության լաբորատորիա"
+  },
+  "amiobank:e06a9211-53e2-4830-8fc1-445d648cc081": {
+   "active": true,
+   "cat": "house",
+   "first_seen": "2026-12-09T18:03:15+00:00",
+   "hy": "Բնակելի տուն",
+   "hy_at": "2026-12-09T22:03:19+04:00",
+   "last_seen": "2026-12-09T18:03:15+00:00",
+   "msg": 807,
+   "msg_hy": 573,
+   "posted": true,
+   "posted_at": "2026-12-09T22:03:15+04:00",
+   "posted_hy": true,
+   "price": 104500000,
+   "ru": "Дом 447 м², участок 254 м² · Ереван, Давташен",
+   "title": "Բնակելի տուն",
+   "url": "https://amiobank.am/alienable-assets/immovable/e06a9211-53e2-4830-8fc1-445d648cc081"
   },
   "amiobank:ef094118-d262-4c5e-9012-b5377d8eaf9c": {
    "active": true,
@@ -5631,11 +5728,20 @@
   },
   "ardshinbank:gegharkunik-aaf50d56b3fb": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Լճաշեն, 0.43 հա",
+   "hy_at": "2026-12-09T22:04:33+04:00",
+   "last_seen": "2026-12-09T18:04:29+00:00",
+   "msg": 823,
+   "msg_hy": 589,
+   "posted": true,
+   "posted_at": "2026-12-09T22:04:29+04:00",
+   "posted_hy": true,
    "price": 2100000,
-   "title": "համայնք Լճաշեն, 0.43 հա"
+   "ru": "Участок 4 300 м² · Лчашен (Гегаркуник)",
+   "title": "համայնք Լճաշեն, 0.43 հա",
+   "url": "https://ardshinbank.am/Information/gegharkunik?lang=hy"
   },
   "ardshinbank:gegharkunik-bd7a0f7b7f73": {
    "active": true,
@@ -6368,11 +6474,20 @@
   },
   "ardshinbank:lori-a4881d6bd4ec": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Սպիտակ ք. Ս.Ավետիսյան փ 4-րդ նրբ 79 բնակելի տուն",
+   "hy_at": "2026-12-09T22:04:50+04:00",
+   "last_seen": "2026-12-09T18:04:45+00:00",
+   "msg": 825,
+   "msg_hy": 591,
+   "posted": true,
+   "posted_at": "2026-12-09T22:04:45+04:00",
+   "posted_hy": true,
    "price": 13400000,
-   "title": "համայնք Սպիտակ ք. Ս.Ավետիսյան փ 4-րդ նրբ 79 բնակելի տուն"
+   "ru": "Дом · Спитак (Лори)",
+   "title": "համայնք Սպիտակ ք. Ս.Ավետիսյան փ 4-րդ նրբ 79 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/lori?lang=hy"
   },
   "ardshinbank:lori-a7b08741a825": {
    "active": true,
@@ -6989,6 +7104,23 @@
    "price": 12700000,
    "ru": "Дом · Дилижан (Тавуш)",
    "title": "համայնք Դիլիջան, Կամոյի 30 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/tavush?lang=hy"
+  },
+  "ardshinbank:tavush-4265fd7527f7": {
+   "active": true,
+   "cat": "apartment",
+   "first_seen": "2026-12-09T18:03:23+00:00",
+   "hy": "Իջևան, Գ. Բլբուլյան փողոց 99 շենք, 15 բնակարան",
+   "hy_at": "2026-12-09T22:03:27+04:00",
+   "last_seen": "2026-12-09T18:03:23+00:00",
+   "msg": 808,
+   "msg_hy": 574,
+   "posted": true,
+   "posted_at": "2026-12-09T22:03:23+04:00",
+   "posted_hy": true,
+   "price": 16700000,
+   "ru": "Квартира · Иджеван (Тавуш)",
+   "title": "Իջևան, Գ. Բլբուլյան փողոց 99 շենք, 15 բնակարան",
    "url": "https://ardshinbank.am/Information/tavush?lang=hy"
   },
   "ardshinbank:tavush-4d9825a82531": {
@@ -8617,8 +8749,25 @@
    "title": "Партия золотых украшений (лотов: 19) — продаётся только целиком",
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
-  "borsa:gold-ՎՏԲ-26.2092-26.2148": {
+  "borsa:gold-ՎՏԲ-26.2092-26.2146": {
    "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-09T18:03:39+00:00",
+   "hy": "Ոսկյա զարդերի խմբաքանակ (լոտեր՝ 54) — վաճառվում է միայն ամբողջությամբ",
+   "hy_at": "2026-12-09T22:03:43+04:00",
+   "last_seen": "2026-12-09T18:03:39+00:00",
+   "msg": 810,
+   "msg_hy": 576,
+   "posted": true,
+   "posted_at": "2026-12-09T22:03:39+04:00",
+   "posted_hy": true,
+   "price": 40674210,
+   "ru": "Партия золотых украшений (лотов: 54) — продаётся только целиком",
+   "title": "Партия золотых украшений (лотов: 54) — продаётся только целиком",
+   "url": "https://borsa.am/lots/gold.html?lang=hy"
+  },
+  "borsa:gold-ՎՏԲ-26.2092-26.2148": {
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-12-08T19:39:51+00:00",
    "hy": "Ոսկյա զարդերի խմբաքանակ (լոտեր՝ 57) — վաճառվում է միայն ամբողջությամբ",
@@ -8632,6 +8781,23 @@
    "price": 42493354,
    "ru": "Партия золотых украшений (лотов: 57) — продаётся только целиком",
    "title": "Партия золотых украшений (лотов: 57) — продаётся только целиком",
+   "url": "https://borsa.am/lots/gold.html?lang=hy"
+  },
+  "borsa:gold-ՎՏԲ-26.2148-26.2148": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-09T18:03:47+00:00",
+   "hy": "Ոսկյա զարդերի աճուրդ (լոտեր՝ 1) — վաճառվում են առանձին",
+   "hy_at": "2026-12-09T22:03:51+04:00",
+   "last_seen": "2026-12-09T18:03:47+00:00",
+   "msg": 811,
+   "msg_hy": 577,
+   "posted": true,
+   "posted_at": "2026-12-09T22:03:47+04:00",
+   "posted_hy": true,
+   "price": 1413969,
+   "ru": "Аукцион золотых украшений (лотов: 1) — продаются по отдельности",
+   "title": "Аукцион золотых украшений (лотов: 1) — продаются по отдельности",
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:realty-.-05b79b6320": {
@@ -10102,7 +10268,7 @@
    "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ՎԲՊՀ Ֆ 26/1-f8c40f7b18": {
-   "active": true,
+   "active": false,
    "cat": "other",
    "first_seen": "2026-11-20T13:01:40+00:00",
    "hy": "Անշարժ գույքի 2-րդ հարկի 5,8 ք․մ․ մակերեսով հատավաճառ մթերքի կետ: Նշված է մեկ ամսվա վարձավ",
@@ -10328,6 +10494,23 @@
    "price": 5400000,
    "ru": "TOYOTA CAMTY 2",
    "title": "TOYOTA CAMTY 2,5 Պետ. համար 05 GO 005 Տարեթիվ 2018 VIN JTNF3HK903014696 գույնը սպիտակ մարգարիտ սեդան",
+   "url": "https://borsa.am/lots/transport.html?lang=hy"
+  },
+  "borsa:transport-ԱՄ 114-4208b439d8": {
+   "active": true,
+   "cat": "car",
+   "first_seen": "2026-12-09T18:03:31+00:00",
+   "hy": "OPEl ZAFiRA 1,8 L Պետ. համար 36 CL 775 Տարեթիվ 2004 VIN W0L0TGF7752000209 գույնը մուգ կանա",
+   "hy_at": "2026-12-09T22:03:35+04:00",
+   "last_seen": "2026-12-09T18:03:31+00:00",
+   "msg": 809,
+   "msg_hy": 575,
+   "posted": true,
+   "posted_at": "2026-12-09T22:03:31+04:00",
+   "posted_hy": true,
+   "price": 1800000,
+   "ru": "OPEl ZAFiRA 1",
+   "title": "OPEl ZAFiRA 1,8 L Պետ. համար 36 CL 775 Տարեթիվ 2004 VIN W0L0TGF7752000209 գույնը մուգ կանաչ մարգարիտ ունիվերսալ",
    "url": "https://borsa.am/lots/transport.html?lang=hy"
   },
   "borsa:transport-ԱՄ 90-005e26b6dc": {
@@ -11586,6 +11769,23 @@
    "title": "Аукционы золота на 09.12: аукционов — 6, лотов — 293",
    "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
+  "fastbank:gold-day-2026-12-10": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-09T18:03:56+00:00",
+   "hy": "Ոսկու աճուրդներ 10.12-ին՝ աճուրդներ — 6, լոտեր — 276",
+   "hy_at": "2026-12-09T22:04:00+04:00",
+   "last_seen": "2026-12-09T18:03:56+00:00",
+   "msg": 812,
+   "msg_hy": 578,
+   "posted": true,
+   "posted_at": "2026-12-09T22:03:56+04:00",
+   "posted_hy": true,
+   "price": 12400,
+   "ru": "Аукционы золота на 10.12: аукционов — 6, лотов — 276",
+   "title": "Аукционы золота на 10.12: аукционов — 6, лотов — 276",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
+  },
   "grav:appartement/anastas-mikoyan": {
    "active": true,
    "cat": "apartment",
@@ -11986,5 +12186,5 @@
   "digest_week": "2026-W49",
   "digest_week_hy": "2026-W49"
  },
- "updated": "2026-12-08T19:40:46+00:00"
+ "updated": "2026-12-09T18:04:58+00:00"
 }
