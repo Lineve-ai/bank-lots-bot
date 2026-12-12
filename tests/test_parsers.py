@@ -913,6 +913,13 @@ def test_sold_week_cars():
     hy = sold_week.build_cars(done, tracking, {}, now, "@bank_lots_hy", "hy")
     assert not has_russian(hy) and "բեռնատար MERCEDES" in hy and "lot-item?i=27024" in hy
     assert sold_week.build_cars(done[3:], {}, {}, now) is None
+    odd = {"id": "27699", "category": "car", "outcome": "sold", "title": "Ավտոմեքենա LIXIANG L7 PRO", "round": 3,
+           "start": 13_608_000, "final": 156_766_222, "appraisal": 21_000_000, "bids": 20, "checked": "2026-12-08"}
+    ru = sold_week.build_cars([odd], {}, {}, datetime(2026, 12, 12, 12, tzinfo=now.tzinfo))
+    assert "156,8 млн ֏</b> = 747% оценки" in ru and "похоже на опечатку в ставке" in ru
+    hy = sold_week.build_cars([odd], {}, {}, datetime(2026, 12, 12, 12, tzinfo=now.tzinfo), lang="hy")
+    assert "վրիպակ" in hy and not has_russian(hy)
+    assert not sold_week.suspicious(done[0])
 
 
 def test_fastbank_album():

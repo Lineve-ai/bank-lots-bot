@@ -58,6 +58,21 @@ TEXT = {
 }
 
 
+# Итог в 2,5+ раза выше старта — почти всегда опечатка в ставке (лишняя цифра) или ставка-
+# пустышка: LiXiang L7 Pro, 13,6 млн старта → «156 766 222 ֏» (декабрь 2026). Показываем с пометкой.
+SUSPICIOUS = 2.5
+WARN = {
+    "ru": "   ⚠️ Итог в разы выше обычного — похоже на опечатку в ставке или ставку-пустышку. "
+          "Если победитель не заплатит, лот вернётся в торги.",
+    "hy": "   ⚠️ Արդյունքը մի քանի անգամ գերազանցում է սովորականը՝ հավանաբար վրիպակ է հայտում կամ կեղծ հայտ։ "
+          "Եթե հաղթողը չվճարի, լոտը կվերադառնա աճուրդ։",
+}
+
+
+def suspicious(d: dict) -> bool:
+    return bool(d.get("start") and d.get("final") and d["final"] > SUSPICIOUS * d["start"])
+
+
 def is_due(meta: dict, now: datetime, lang: str = "ru") -> bool:
     """Суббота с 11:00 — и всё воскресенье, если субботний запуск GitHub пропустил
     (суббота и воскресенье — одна ISO-неделя, так что дважды пост не выйдет)."""
@@ -131,6 +146,8 @@ def build(done: list[dict], lots_state: dict, now: datetime, channel: str = "", 
         bids = _bids_ru(d.get("bids") or 0) if lang == "ru" else f"{d.get('bids') or 0} հայտ"
         lines.append(t["item"].format(place=e(place), area=area_txt, start=_money(d["start"], t),
                                       final=_money(d["final"], t), pct=pct_txt, bids=bids))
+        if suspicious(d):
+            lines.append(WARN[lang])
         avg = YEREVAN_APARTMENT_M2.get(dist)
         if area and avg:
             per_m2 = d["final"] / area
@@ -248,6 +265,8 @@ def build_cars(done: list[dict], tracking: dict, lots_state: dict, now: datetime
         lines.append(t["item"].format(url=_car_url(d["id"], lots_state, channel, lang),
                                       name=e(_car_name(d.get("title"), lang)), round=d.get("round") or "?",
                                       final=_money(d["final"], m), pct=pct, bids=bids))
+        if suspicious(d):
+            lines.append(WARN[lang])
     if len(sold) > MAX_ITEMS:
         lines.append(m["more"].format(n=len(sold) - MAX_ITEMS))
     if cheap:

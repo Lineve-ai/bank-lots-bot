@@ -277,7 +277,8 @@ def run() -> int:
                 continue
             if text:
                 try:
-                    api.post(text)
+                    msg = api.post(text)
+                    state.meta[f"results_msg_{'flats' if what == 'квартиры' else 'cars'}_{lang}"] = msg
                     digest_line += f"\n🔨 Итоги торгов недели: {what} опубликованы ({lang})"
                 except Exception as e:
                     digest_line += f"\nНе удалось отправить итоги торгов недели: {what} ({lang}): {e}"
