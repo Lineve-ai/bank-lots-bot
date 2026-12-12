@@ -775,7 +775,11 @@ def test_second_channel_flow(tmp_path):
             sent.append((self.channel, text))
             return len(sent)
 
-    saved = (main.SOURCES.copy(), main.STATE_PATH, main.TelegramChannel, dict(os.environ))
+    from bot import digest
+    from datetime import datetime
+    saved = (main.SOURCES.copy(), main.STATE_PATH, main.TelegramChannel, dict(os.environ), digest.now_yerevan)
+    # обычная среда: в субботу/воскресенье в тот же запуск вышли бы ещё итоги недели и подборка
+    digest.now_yerevan = lambda: datetime(2026, 11, 11, 14, 0, tzinfo=digest.YEREVAN)
     main.SOURCES.clear()
     main.SOURCES["borsa"] = lambda: realty + old[len(realty) - 1:]
     main.STATE_PATH, main.TelegramChannel = state_path, FakeChannel
@@ -787,6 +791,7 @@ def test_second_channel_flow(tmp_path):
         main.SOURCES.clear(); main.SOURCES.update(saved[0])
         main.STATE_PATH, main.TelegramChannel = saved[1], saved[2]
         os.environ.clear(); os.environ.update(saved[3])
+        digest.now_yerevan = saved[4]
     ru = [t for c, t in sent if c == "@lots_ru"]
     hy_posts = [t for c, t in sent if c == "@lots_hy"]
     assert len(ru) == 1 and "Кафе 465,3 м²" in ru[0]                    # новый лот — по-русски
@@ -867,6 +872,9 @@ def test_sold_week_post():
     assert sold_week.build([d for d in done if d["outcome"] != "sold"], lots, now) is None
     assert sold_week.is_due({}, now) and not sold_week.is_due({"results_week": now.strftime("%G-W%V")}, now)
     assert not sold_week.is_due({}, now - timedelta(days=1))
+    assert sold_week.is_due({}, now + timedelta(hours=14))                     # воскресенье 01:30 — догоняем
+    assert not sold_week.is_due({"results_week": "2026-W48"}, now + timedelta(hours=14))
+    assert not sold_week.is_due({}, now + timedelta(days=2))                   # понедельник — уже нет
 
 
 def test_sold_week_cars():

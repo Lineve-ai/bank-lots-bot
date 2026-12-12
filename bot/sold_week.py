@@ -59,8 +59,11 @@ TEXT = {
 
 
 def is_due(meta: dict, now: datetime, lang: str = "ru") -> bool:
+    """Суббота с 11:00 — и всё воскресенье, если субботний запуск GitHub пропустил
+    (суббота и воскресенье — одна ISO-неделя, так что дважды пост не выйдет)."""
     key = "results_week" if lang == "ru" else "results_week_hy"
-    return now.weekday() == WEEKDAY and now.hour >= HOUR and meta.get(key) != now.strftime("%G-W%V")
+    in_window = (now.weekday() == WEEKDAY and now.hour >= HOUR) or now.weekday() == WEEKDAY + 1
+    return in_window and meta.get(key) != now.strftime("%G-W%V")
 
 
 def mark_done(meta: dict, now: datetime, lang: str = "ru") -> None:
