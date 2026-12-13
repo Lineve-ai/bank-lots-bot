@@ -1950,12 +1950,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27676"
   },
   "ajurd:27678": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-10T12:46:57+00:00",
-   "last_seen": "2026-11-10T12:46:57+00:00",
-   "posted": false,
-   "price": 457200,
-   "title": "Ավտոմեքենա VAZ 21099"
+   "hy": "Ավտոմեքենա VAZ 21099",
+   "hy_at": "2026-12-13T23:24:01+04:00",
+   "last_seen": "2026-12-13T19:23:57+00:00",
+   "msg": 888,
+   "msg_hy": 660,
+   "posted": true,
+   "posted_at": "2026-12-13T23:23:57+04:00",
+   "posted_hy": true,
+   "price": 370332,
+   "ru": "VAZ 21099 · 1996 г.",
+   "title": "Ավտոմեքենա VAZ 21099",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27678"
   },
   "ajurd:27683": {
    "active": true,
@@ -6047,11 +6056,20 @@
   },
   "ardshinbank:kotayk-10965c6f862b": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Հրազդան, քաղաք Հրազդան, Շահումյան փողոց 197",
+   "hy_at": "2026-12-13T23:23:52+04:00",
+   "last_seen": "2026-12-13T19:23:48+00:00",
+   "msg": 887,
+   "msg_hy": 659,
+   "posted": true,
+   "posted_at": "2026-12-13T23:23:48+04:00",
+   "posted_hy": true,
    "price": 14000000,
-   "title": "Հրազդան, քաղաք Հրազդան, Շահումյան փողոց 197"
+   "ru": "Дом · Раздан (Котайк)",
+   "title": "Հրազդան, քաղաք Հրազդան, Շահումյան փողոց 197",
+   "url": "https://ardshinbank.am/Information/kotayk?lang=hy"
   },
   "ardshinbank:kotayk-1364e87e0af0": {
    "active": true,
@@ -6604,11 +6622,20 @@
   },
   "ardshinbank:lori-7fca77cd534e": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Սարչապետ գյուղ Պրիվոլնոյե հողամաս, 0.5853 հա",
+   "hy_at": "2026-12-13T23:24:17+04:00",
+   "last_seen": "2026-12-13T19:24:13+00:00",
+   "msg": 890,
+   "msg_hy": 662,
+   "posted": true,
+   "posted_at": "2026-12-13T23:24:13+04:00",
+   "posted_hy": true,
    "price": 2400000,
-   "title": "համայնք Սարչապետ գյուղ Պրիվոլնոյե հողամաս, 0.5853 հա"
+   "ru": "Участок 5 853 м² · с. Приволное (Лори)",
+   "title": "համայնք Սարչապետ գյուղ Պրիվոլնոյե հողամաս, 0.5853 հա",
+   "url": "https://ardshinbank.am/Information/lori?lang=hy"
   },
   "ardshinbank:lori-866ca1445c47": {
    "active": true,
@@ -7418,11 +7445,20 @@
   },
   "ardshinbank:vayots-dzor-f63d583c586a": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Համայնք Ջերմուկ, ք.Ձախափնյակ թաղամաս 40/33",
+   "hy_at": "2026-12-13T23:24:09+04:00",
+   "last_seen": "2026-12-13T19:24:05+00:00",
+   "msg": 889,
+   "msg_hy": 661,
+   "posted": true,
+   "posted_at": "2026-12-13T23:24:05+04:00",
+   "posted_hy": true,
    "price": 19700000,
-   "title": "Համայնք Ջերմուկ, ք.Ձախափնյակ թաղամաս 40/33"
+   "ru": "Коммерческая недвижимость · Джермук (Вайоц Дзор)",
+   "title": "Համայնք Ջերմուկ, ք.Ձախափնյակ թաղամաս 40/33",
+   "url": "https://ardshinbank.am/Information/vayots-dzor?lang=hy"
   },
   "ardshinbank:yerevan-02ea0641433b": {
    "active": false,
@@ -12097,11 +12133,15 @@
    "active": true,
    "cat": "apartment",
    "first_seen": "2026-11-08T11:23:30+00:00",
+   "hy": "Բնակարան Երևանում",
+   "hy_at": "2026-12-13T23:24:21+04:00",
    "last_seen": "2026-11-08T18:28:23+00:00",
    "mkt": -12,
    "msg": 188,
+   "msg_hy": 663,
    "posted": true,
    "posted_at": "2026-11-08T22:28:23+04:00",
+   "posted_hy": true,
    "price": null,
    "ru": "Квартира 110 м² · Ереван, Давташен",
    "title": "Բնակարան Երևանում",
@@ -12177,10 +12217,14 @@
    "active": true,
    "cat": "apartment",
    "first_seen": "2026-11-08T11:23:52+00:00",
+   "hy": "Բնակարան Երևանում",
+   "hy_at": "2026-12-13T23:24:37+04:00",
    "last_seen": "2026-11-08T11:23:52+00:00",
    "msg": 178,
+   "msg_hy": 667,
    "posted": true,
    "posted_at": "2026-11-08T15:23:52+04:00",
+   "posted_hy": true,
    "price": null,
    "ru": "Квартира 105 м², 3-комн. · Ереван",
    "title": "Բնակարան Երևանում",
@@ -12203,16 +12247,24 @@
   "grav:businesss-sale/business-taracq-ararat": {
    "active": true,
    "first_seen": "2026-11-06T12:27:02+00:00",
+   "hy": "Բիզնես տարածք Արարատի մարզում",
+   "hy_at": "2026-12-13T23:24:33+04:00",
    "last_seen": "2026-11-06T12:27:02+00:00",
+   "msg_hy": 666,
    "posted": true,
+   "posted_hy": true,
    "price": null,
    "title": "Բիզնես տարածք Արարատի մարզում"
   },
   "grav:businesss-sale/handisutyunneri-srah-lori": {
    "active": true,
    "first_seen": "2026-11-06T12:27:06+00:00",
+   "hy": "Հանդիսությունների սրահ Լոռիում",
+   "hy_at": "2026-12-13T23:24:41+04:00",
    "last_seen": "2026-11-06T12:27:06+00:00",
+   "msg_hy": 668,
    "posted": true,
+   "posted_hy": true,
    "price": null,
    "title": "Հանդիսությունների սրահ Լոռիում"
   },
@@ -12244,8 +12296,12 @@
   "grav:cars/iveco-cars": {
    "active": true,
    "first_seen": "2026-11-06T12:26:57+00:00",
+   "hy": "Վաճառվում են IVECO STARLIS 460, IVECO STARLIS 480, IVEO MAGIRUS AS440T մակնիշի",
+   "hy_at": "2026-12-13T23:24:29+04:00",
    "last_seen": "2026-11-06T12:26:57+00:00",
+   "msg_hy": 665,
    "posted": true,
+   "posted_hy": true,
    "price": null,
    "title": "Վաճառվում են IVECO STARLIS 460, IVECO STARLIS 480, IVEO MAGIRUS AS440T մակնիշի"
   },
@@ -12320,8 +12376,12 @@
   "grav:flat-sale/private-house-sale-vanadzor": {
    "active": true,
    "first_seen": "2026-11-06T12:26:25+00:00",
+   "hy": "Առանձնատուն Վանաձորում",
+   "hy_at": "2026-12-13T23:24:25+04:00",
    "last_seen": "2026-11-06T12:26:25+00:00",
+   "msg_hy": 664,
    "posted": true,
+   "posted_hy": true,
    "price": null,
    "title": "Title"
   },
@@ -12514,10 +12574,10 @@
   }
  },
  "meta": {
-  "digest_week": "2026-W49",
-  "digest_week_hy": "2026-W49",
+  "digest_week": "2026-W50",
+  "digest_week_hy": "2026-W50",
   "results_week": "2026-W50",
   "results_week_hy": "2026-W50"
  },
- "updated": "2026-12-12T21:50:47+00:00"
+ "updated": "2026-12-13T19:24:48+00:00"
 }
