@@ -270,12 +270,21 @@
    "title": "Ավտոմեքենա SUBARU FORESTER 2.0"
   },
   "ajurd:26712": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
-   "price": 549512,
-   "title": "Ավտոմեքենա MERCEDES-BENZ E 200"
+   "hy": "Ավտոմեքենա MERCEDES-BENZ E 200",
+   "hy_at": "2026-12-17T03:15:34+04:00",
+   "last_seen": "2026-12-16T23:15:31+00:00",
+   "msg": 973,
+   "msg_hy": 763,
+   "posted": true,
+   "posted_at": "2026-12-17T03:15:31+04:00",
+   "posted_hy": true,
+   "price": 445105,
+   "ru": "MERCEDES-BENZ E 200 · 1996 г.",
+   "title": "Ավտոմեքենա MERCEDES-BENZ E 200",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26712"
   },
   "ajurd:26729": {
    "active": false,
@@ -6176,11 +6185,20 @@
   },
   "ardshinbank:gegharkunik-bd7a0f7b7f73": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Սևան Սևան ք. Գրիբոյեդովի փողոց 7/44",
+   "hy_at": "2026-12-17T03:15:42+04:00",
+   "last_seen": "2026-12-16T23:15:38+00:00",
+   "msg": 974,
+   "msg_hy": 764,
+   "posted": true,
+   "posted_at": "2026-12-17T03:15:38+04:00",
+   "posted_hy": true,
    "price": 22000000,
-   "title": "համայնք Սևան Սևան ք. Գրիբոյեդովի փողոց 7/44"
+   "ru": "Коммерческая недвижимость · Севан (Гегаркуник)",
+   "title": "համայնք Սևան Սևան ք. Գրիբոյեդովի փողոց 7/44",
+   "url": "https://ardshinbank.am/Information/gegharkunik?lang=hy"
   },
   "ardshinbank:gegharkunik-db4b90c007bb": {
    "active": false,
@@ -6765,11 +6783,20 @@
   },
   "ardshinbank:lori-586a4e22ada3": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Սարչապետ գյուղ Պրիվոլնոյե հողամաս, 0.704 հա",
+   "hy_at": "2026-12-17T03:15:50+04:00",
+   "last_seen": "2026-12-16T23:15:46+00:00",
+   "msg": 975,
+   "msg_hy": 765,
+   "posted": true,
+   "posted_at": "2026-12-17T03:15:46+04:00",
+   "posted_hy": true,
    "price": 2800000,
-   "title": "համայնք Սարչապետ գյուղ Պրիվոլնոյե հողամաս, 0.704 հա"
+   "ru": "Участок 704 га · с. Приволное (Лори)",
+   "title": "համայնք Սարչապետ գյուղ Պրիվոլնոյե հողամաս, 0.704 հա",
+   "url": "https://ardshinbank.am/Information/lori?lang=hy"
   },
   "ardshinbank:lori-58c37d8b74a6": {
    "active": true,
@@ -8842,6 +8869,23 @@
    "title": "Аукцион золотых украшений (лотов: 96) — продаются по отдельности",
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
+  "borsa:gold-ԱԳԿ-165-237": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-16T23:15:14+00:00",
+   "hy": "Ոսկյա զարդերի աճուրդ (լոտեր՝ 99) — վաճառվում են առանձին",
+   "hy_at": "2026-12-17T03:15:18+04:00",
+   "last_seen": "2026-12-16T23:15:14+00:00",
+   "msg": 964,
+   "msg_hy": 754,
+   "posted": true,
+   "posted_at": "2026-12-17T03:15:14+04:00",
+   "posted_hy": true,
+   "price": 12700,
+   "ru": "Аукцион золотых украшений (лотов: 99) — продаются по отдельности",
+   "title": "Аукцион золотых украшений (лотов: 99) — продаются по отдельности",
+   "url": "https://borsa.am/lots/gold.html?lang=hy"
+  },
   "borsa:gold-ԱԳԿ-2026-10-22": {
    "active": false,
    "first_seen": "2026-10-22T20:30:22+00:00",
@@ -9476,11 +9520,20 @@
   },
   "borsa:gold-ՎՏԲ-26.2227-26.2263": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-16T15:37:11+00:00",
-   "last_seen": "2026-12-16T15:37:11+00:00",
-   "posted": false,
+   "hy": "Ոսկյա զարդերի աճուրդ (լոտեր՝ 32) — վաճառվում են առանձին",
+   "hy_at": "2026-12-17T03:15:57+04:00",
+   "last_seen": "2026-12-16T23:15:54+00:00",
+   "msg": 976,
+   "msg_hy": 766,
+   "posted": true,
+   "posted_at": "2026-12-17T03:15:54+04:00",
+   "posted_hy": true,
    "price": 24806,
-   "title": "Аукцион золотых украшений (лотов: 32) — продаются по отдельности"
+   "ru": "Аукцион золотых украшений (лотов: 32) — продаются по отдельности",
+   "title": "Аукцион золотых украшений (лотов: 32) — продаются по отдельности",
+   "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:realty-.-05b79b6320": {
    "active": false,
@@ -12637,6 +12690,23 @@
    "title": "Аукционы золота на 17.12: аукционов — 6, лотов — 294",
    "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
+  "fastbank:gold-day-2026-12-18": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-16T23:15:23+00:00",
+   "hy": "Ոսկու աճուրդներ 18.12-ին՝ աճուրդներ — 6, լոտեր — 241",
+   "hy_at": "2026-12-17T03:15:27+04:00",
+   "last_seen": "2026-12-16T23:15:23+00:00",
+   "msg": 965,
+   "msg_hy": 755,
+   "posted": true,
+   "posted_at": "2026-12-17T03:15:23+04:00",
+   "posted_hy": true,
+   "price": 17350,
+   "ru": "Аукционы золота на 18.12: аукционов — 6, лотов — 241",
+   "title": "Аукционы золота на 18.12: аукционов — 6, лотов — 241",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
+  },
   "grav:appartement/anastas-mikoyan": {
    "active": true,
    "cat": "apartment",
@@ -13135,5 +13205,5 @@
   "results_week": "2026-W50",
   "results_week_hy": "2026-W50"
  },
- "updated": "2026-12-16T15:39:02+00:00"
+ "updated": "2026-12-16T23:15:57+00:00"
 }
