@@ -46,7 +46,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=22490"
   },
   "ajurd:24530": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "drop": 10,
    "drop_at": "2026-12-10T23:53:23+04:00",
@@ -1198,12 +1198,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27349"
   },
   "ajurd:27350": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
-   "price": 544195,
-   "title": "Ավտոմեքենա OPEL ASTRA 1.6"
+   "hy": "Ավտոմեքենա OPEL ASTRA 1.6",
+   "hy_at": "2026-12-16T19:39:02+04:00",
+   "last_seen": "2026-12-16T15:38:49+00:00",
+   "msg": 962,
+   "msg_hy": 753,
+   "posted": true,
+   "posted_at": "2026-12-16T19:38:49+04:00",
+   "posted_hy": true,
+   "price": 440798,
+   "ru": "OPEL ASTRA 1.6 · 1998 г.",
+   "title": "Ավտոմեքենա OPEL ASTRA 1.6",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27350"
   },
   "ajurd:27352": {
    "active": false,
@@ -1548,12 +1557,22 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27561"
   },
   "ajurd:27563": {
-   "active": false,
+   "active": true,
+   "cat": "car",
+   "drop": 10,
+   "drop_at": "2026-12-16T19:37:48+04:00",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
-   "price": 2322302,
-   "title": "Ավտոմեքենա NISSAN ALTIMA 2.5"
+   "hy": "Ավտոմեքենա NISSAN ALTIMA 2.5",
+   "hy_at": "2026-12-16T19:37:52+04:00",
+   "last_seen": "2026-12-16T15:37:48+00:00",
+   "msg": 955,
+   "msg_hy": 745,
+   "posted": true,
+   "posted_hy": true,
+   "price": 2090072,
+   "ru": "NISSAN ALTIMA 2.5 · 2018 г.",
+   "title": "Ավտոմեքենա NISSAN ALTIMA 2.5",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27563"
   },
   "ajurd:27573": {
    "active": true,
@@ -2940,20 +2959,20 @@
    "title": "Ավտոմեքենա OPEL ASTRA 1.4 I"
   },
   "ajurd:27789": {
-   "active": false,
+   "active": true,
    "cat": "car",
    "drop": 10,
-   "drop_at": "2026-12-02T08:37:21+04:00",
+   "drop_at": "2026-12-16T19:37:40+04:00",
    "first_seen": "2026-11-16T12:54:26+00:00",
    "hy": "Ավտոմեքենա RENAULT DUSTER 1.6",
-   "hy_at": "2026-12-02T08:37:25+04:00",
-   "last_seen": "2026-12-02T04:37:21+00:00",
-   "msg": 639,
-   "msg_hy": 344,
+   "hy_at": "2026-12-16T19:37:44+04:00",
+   "last_seen": "2026-12-16T15:37:40+00:00",
+   "msg": 954,
+   "msg_hy": 744,
    "posted": true,
    "posted_at": "2026-11-16T16:54:26+04:00",
    "posted_hy": true,
-   "price": 2890800,
+   "price": 2601720,
    "ru": "RENAULT DUSTER 1.6 · 2017 г. · пробег 137 км",
    "title": "Ավտոմեքենա RENAULT DUSTER 1.6",
    "url": "https://www.ajurd.am/hy/lot-item?i=27789"
@@ -3466,18 +3485,20 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27852"
   },
   "ajurd:27854": {
-   "active": false,
+   "active": true,
    "cat": "car",
+   "drop": 10,
+   "drop_at": "2026-12-16T19:37:31+04:00",
    "first_seen": "2026-12-02T04:38:40+00:00",
    "hy": "Ավտոմեքենա NETA U PRO 500",
-   "hy_at": "2026-12-02T08:38:44+04:00",
-   "last_seen": "2026-12-02T04:38:40+00:00",
-   "msg": 655,
-   "msg_hy": 360,
+   "hy_at": "2026-12-16T19:37:36+04:00",
+   "last_seen": "2026-12-16T15:37:31+00:00",
+   "msg": 953,
+   "msg_hy": 743,
    "posted": true,
    "posted_at": "2026-12-02T08:38:40+04:00",
    "posted_hy": true,
-   "price": 5840000,
+   "price": 5256000,
    "ru": "NETA U PRO 500 · 2023 г.",
    "title": "Ավտոմեքենա NETA U PRO 500",
    "url": "https://www.ajurd.am/hy/lot-item?i=27854"
@@ -5478,11 +5499,20 @@
   },
   "ardshinbank:aragatsotn-aa47f0b0eb50": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Արագածոտնի մարզ, համայնք Աշտարակ, Օշական ճանապարհի հողամաս",
+   "hy_at": "2026-12-16T19:38:35+04:00",
+   "last_seen": "2026-12-16T15:38:31+00:00",
+   "msg": 960,
+   "msg_hy": 750,
+   "posted": true,
+   "posted_at": "2026-12-16T19:38:31+04:00",
+   "posted_hy": true,
    "price": 2700000,
-   "title": "Արագածոտնի մարզ, համայնք Աշտարակ, Օշական ճանապարհի հողամաս"
+   "ru": "Участок · Аштарак (Арагацотн)",
+   "title": "Արագածոտնի մարզ, համայնք Աշտարակ, Օշական ճանապարհի հողամաս",
+   "url": "https://ardshinbank.am/Information/aragatsotn?lang=hy"
   },
   "ardshinbank:aragatsotn-aba9d6864bbe": {
    "active": true,
@@ -6693,11 +6723,20 @@
   },
   "ardshinbank:lori-3ff5d5a175a1": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "ք. Ստեփանավան 4-րդ միկրոշրջան 13-րդ փողոց26 բնակելի տուն",
+   "hy_at": "2026-12-16T19:38:44+04:00",
+   "last_seen": "2026-12-16T15:38:39+00:00",
+   "msg": 961,
+   "msg_hy": 751,
+   "posted": true,
+   "posted_at": "2026-12-16T19:38:39+04:00",
+   "posted_hy": true,
    "price": 15500000,
-   "title": "ք. Ստեփանավան 4-րդ միկրոշրջան 13-րդ փողոց26 բնակելի տուն"
+   "ru": "Дом · Степанаван (Лори)",
+   "title": "ք. Ստեփանավան 4-րդ միկրոշրջան 13-րդ փողոց26 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/lori?lang=hy"
   },
   "ardshinbank:lori-4d9825a82531": {
    "active": true,
@@ -8787,7 +8826,7 @@
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:gold-ԱԳԿ-165-236": {
-   "active": true,
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-12-16T03:10:15+00:00",
    "hy": "Ոսկյա զարդերի աճուրդ (լոտեր՝ 96) — վաճառվում են առանձին",
@@ -8898,6 +8937,23 @@
    "price": 20183,
    "ru": "Аукцион золотых украшений (лотов: 54) — продаются по отдельности",
    "title": "Аукцион золотых украшений (лотов: 54) — продаются по отдельности",
+   "url": "https://borsa.am/lots/gold.html?lang=hy"
+  },
+  "borsa:gold-ԱԴԲ-19.26-19.26": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-16T15:38:12+00:00",
+   "hy": "Ոսկյա զարդերի աճուրդ (լոտեր՝ 69) — վաճառվում են առանձին",
+   "hy_at": "2026-12-16T19:38:16+04:00",
+   "last_seen": "2026-12-16T15:38:12+00:00",
+   "msg": 958,
+   "msg_hy": 748,
+   "posted": true,
+   "posted_at": "2026-12-16T19:38:12+04:00",
+   "posted_hy": true,
+   "price": 22340,
+   "ru": "Аукцион золотых украшений (лотов: 69) — продаются по отдельности",
+   "title": "Аукцион золотых украшений (лотов: 69) — продаются по отдельности",
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:gold-ԱԴԲ-2026-10-28": {
@@ -9020,7 +9076,7 @@
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:gold-ԱՑԲ-1-2": {
-   "active": true,
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-12-15T07:01:24+00:00",
    "hy": "Ոսկյա զարդերի աճուրդ (լոտեր՝ 2) — վաճառվում են առանձին",
@@ -9034,6 +9090,23 @@
    "price": 505000,
    "ru": "Аукцион золотых украшений (лотов: 2) — продаются по отдельности",
    "title": "Аукцион золотых украшений (лотов: 2) — продаются по отдельности",
+   "url": "https://borsa.am/lots/gold.html?lang=hy"
+  },
+  "borsa:gold-ԱՑԲ-1-4": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-16T15:38:20+00:00",
+   "hy": "Ոսկյա զարդերի աճուրդ (լոտեր՝ 4) — վաճառվում են առանձին",
+   "hy_at": "2026-12-16T19:38:24+04:00",
+   "last_seen": "2026-12-16T15:38:20+00:00",
+   "msg": 959,
+   "msg_hy": 749,
+   "posted": true,
+   "posted_at": "2026-12-16T19:38:20+04:00",
+   "posted_hy": true,
+   "price": 139440,
+   "ru": "Аукцион золотых украшений (лотов: 4) — продаются по отдельности",
+   "title": "Аукцион золотых украшений (лотов: 4) — продаются по отдельности",
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:gold-ԿՎԲ-2026-10-27": {
@@ -9367,8 +9440,25 @@
    "title": "Партия золотых украшений (лотов: 45) — продаётся только целиком",
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
-  "borsa:gold-ՎՏԲ-26.2194-26.2263": {
+  "borsa:gold-ՎՏԲ-26.2194-26.2225": {
    "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-16T15:38:04+00:00",
+   "hy": "Ոսկյա զարդերի խմբաքանակ (լոտեր՝ 31) — վաճառվում է միայն ամբողջությամբ",
+   "hy_at": "2026-12-16T19:38:08+04:00",
+   "last_seen": "2026-12-16T15:38:04+00:00",
+   "msg": 957,
+   "msg_hy": 747,
+   "posted": true,
+   "posted_at": "2026-12-16T19:38:04+04:00",
+   "posted_hy": true,
+   "price": 39901603,
+   "ru": "Партия золотых украшений (лотов: 31) — продаётся только целиком",
+   "title": "Партия золотых украшений (лотов: 31) — продаётся только целиком",
+   "url": "https://borsa.am/lots/gold.html?lang=hy"
+  },
+  "borsa:gold-ՎՏԲ-26.2194-26.2263": {
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-12-16T03:10:07+00:00",
    "hy": "Ոսկյա զարդերի խմբաքանակ (լոտեր՝ 70) — վաճառվում է միայն ամբողջությամբ",
@@ -9383,6 +9473,14 @@
    "ru": "Партия золотых украшений (лотов: 70) — продаётся только целиком",
    "title": "Партия золотых украшений (лотов: 70) — продаётся только целиком",
    "url": "https://borsa.am/lots/gold.html?lang=hy"
+  },
+  "borsa:gold-ՎՏԲ-26.2227-26.2263": {
+   "active": true,
+   "first_seen": "2026-12-16T15:37:11+00:00",
+   "last_seen": "2026-12-16T15:37:11+00:00",
+   "posted": false,
+   "price": 24806,
+   "title": "Аукцион золотых украшений (лотов: 32) — продаются по отдельности"
   },
   "borsa:realty-.-05b79b6320": {
    "active": false,
@@ -9492,16 +9590,16 @@
    "active": true,
    "cat": "land",
    "drop": 10,
-   "drop_at": "2026-12-15T11:00:59+04:00",
+   "drop_at": "2026-12-16T19:37:15+04:00",
    "first_seen": "2026-10-22T20:30:22+00:00",
    "hy": "Պարիսպ, մակերեսը՝ 4.71 ք.մ., /7.06 խ.մ./ և 0.01544 հա մակերեսով հողամաս:",
-   "hy_at": "2026-12-15T11:01:03+04:00",
-   "last_seen": "2026-12-15T07:00:59+00:00",
-   "msg": 911,
-   "msg_hy": 695,
+   "hy_at": "2026-12-16T19:37:19+04:00",
+   "last_seen": "2026-12-16T15:37:15+00:00",
+   "msg": 951,
+   "msg_hy": 741,
    "posted": true,
    "posted_hy": true,
-   "price": 7873200,
+   "price": 7085880,
    "ru": "Участок 154 м² · Котайк",
    "title": "Պարիսպ, մակերեսը՝ 4.71 ք.մ., /7.06 խ.մ./ և 0.01544 հա մակերեսով հողամաս:",
    "url": "https://borsa.am/lots/realty.html?lang=hy"
@@ -9548,12 +9646,21 @@
    "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱԲ- Բ 23/6-9abb49c7e2": {
-   "active": false,
+   "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Տարածք, մակերեսը՝ 31,6 ք.մ.։",
+   "hy_at": "2026-12-16T19:38:58+04:00",
+   "last_seen": "2026-12-16T15:38:54+00:00",
+   "msg": 963,
+   "msg_hy": 752,
+   "posted": true,
+   "posted_at": "2026-12-16T19:38:54+04:00",
+   "posted_hy": true,
    "price": 21800000,
-   "title": "Տարածք, մակերեսը՝ 31,6 ք.մ.։"
+   "ru": "Коммерческая недвижимость 31,6 м² · Ереван",
+   "title": "Տարածք, մակերեսը՝ 31,6 ք.մ.։",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱԲ- Բ 24/09-cf80f08da0": {
    "active": false,
@@ -9887,6 +9994,23 @@
    "price": 32400000,
    "ru": "Квартира 67,5 м² · Абовян (Котайк)",
    "title": "Բնակարան, մակերեսը՝67,5 ք․մ.։",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
+  },
+  "borsa:realty-ԱԲ- Բ 26/16-f44d90e3ad": {
+   "active": true,
+   "cat": "apartment",
+   "first_seen": "2026-12-16T15:37:56+00:00",
+   "hy": "Բնակարան, մակերեսը՝ 76,42 ք․մ., կառուցվող բազմաբնակարան շենքի, 3Ե մասնաշենք թիվ 24 բնակարա",
+   "hy_at": "2026-12-16T19:38:00+04:00",
+   "last_seen": "2026-12-16T15:37:56+00:00",
+   "msg": 956,
+   "msg_hy": 746,
+   "posted": true,
+   "posted_at": "2026-12-16T19:37:56+04:00",
+   "posted_hy": true,
+   "price": 35000000,
+   "ru": "Квартира 76,4 м² · с. Ариндж (Котайк)",
+   "title": "Բնակարան, մակերեսը՝ 76,42 ք․մ., կառուցվող բազմաբնակարան շենքի, 3Ե մասնաշենք թիվ 24 բնակարան:",
    "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱԺԶ Ֆ 26/1-39a61fc2dc": {
@@ -11138,17 +11262,17 @@
    "active": true,
    "cat": "car",
    "drop": 20,
-   "drop_at": "2026-12-15T11:01:07+04:00",
+   "drop_at": "2026-12-16T19:37:23+04:00",
    "first_seen": "2026-12-09T18:03:31+00:00",
    "hy": "OPEl ZAFiRA 1,8 L Պետ. համար 36 CL 775 Տարեթիվ 2004 VIN W0L0TGF7752000209 գույնը մուգ կանա",
-   "hy_at": "2026-12-15T11:01:11+04:00",
-   "last_seen": "2026-12-15T07:01:07+00:00",
-   "msg": 912,
-   "msg_hy": 696,
+   "hy_at": "2026-12-16T19:37:27+04:00",
+   "last_seen": "2026-12-16T15:37:23+00:00",
+   "msg": 952,
+   "msg_hy": 742,
    "posted": true,
    "posted_at": "2026-12-09T22:03:31+04:00",
    "posted_hy": true,
-   "price": 921600,
+   "price": 737280,
    "ru": "OPEl ZAFiRA 1",
    "title": "OPEl ZAFiRA 1,8 L Պետ. համար 36 CL 775 Տարեթիվ 2004 VIN W0L0TGF7752000209 գույնը մուգ կանաչ մարգարիտ ունիվերսալ",
    "url": "https://borsa.am/lots/transport.html?lang=hy"
@@ -13011,5 +13135,5 @@
   "results_week": "2026-W50",
   "results_week_hy": "2026-W50"
  },
- "updated": "2026-12-16T03:11:31+00:00"
+ "updated": "2026-12-16T15:39:02+00:00"
 }

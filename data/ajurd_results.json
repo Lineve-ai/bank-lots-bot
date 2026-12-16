@@ -12415,6 +12415,34 @@
    "round": 1,
    "start": 400000,
    "title": "Ավտոմեքենա VAZ 21063"
+  },
+  {
+   "appraisal": null,
+   "area": 233.0,
+   "bids": 0,
+   "category": "house",
+   "checked": "2026-12-16",
+   "city": "Գեղարքունիք",
+   "community": "Կարմիրգյուղ",
+   "current": 7107750,
+   "end": "21.12.2026 14:50",
+   "final": 7107750,
+   "id": "24530",
+   "last_seen": "2026-12-16",
+   "next_start_price": null,
+   "outcome": "withdrawn",
+   "raw": {
+    "bids": "0 առաջարկ",
+    "current": "7,107,750 դրամ",
+    "dates": "",
+    "reason": "Լոտացուցակից հանված",
+    "round": "4",
+    "start": "7,107,750 դրամ"
+   },
+   "reason": "Լոտացուցակից հանված",
+   "round": 4,
+   "start": 7107750,
+   "title": "Բնակելի տուն, Կարմիրգյուղ"
   }
  ],
  "tracking": {
@@ -12431,20 +12459,6 @@
    "round": 4,
    "start": 33597788,
    "title": "ԲՆԱԿԵԼԻ ՏՈՒՆ, ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ"
-  },
-  "24530": {
-   "appraisal": null,
-   "area": 233.0,
-   "bids": 0,
-   "category": "house",
-   "city": "Գեղարքունիք",
-   "community": "Կարմիրգյուղ",
-   "current": 7107750,
-   "end": "21.12.2026 14:50",
-   "last_seen": "2026-12-16",
-   "round": 4,
-   "start": 7107750,
-   "title": "Բնակելի տուն, Կարմիրգյուղ"
   },
   "26637": {
    "appraisal": null,
@@ -12515,6 +12529,20 @@
    "round": 15,
    "start": 73206,
    "title": "Ավտոմեքենա VAZ 2109"
+  },
+  "26848": {
+   "appraisal": 1500000,
+   "area": null,
+   "bids": 0,
+   "category": "car",
+   "city": "",
+   "community": "",
+   "current": 305024,
+   "end": "28.12.2026 14:45",
+   "last_seen": "2026-12-16",
+   "round": 15,
+   "start": 305024,
+   "title": "Ավտոմեքենա BMW 525 I"
   },
   "26855": {
    "appraisal": 900000,
@@ -12950,6 +12978,20 @@
    "start": 708588,
    "title": "Ավտոմեքենա AUDI A6 2.4 I"
   },
+  "27563": {
+   "appraisal": 3982000,
+   "area": null,
+   "bids": 0,
+   "category": "car",
+   "city": "",
+   "community": "",
+   "current": 2090072,
+   "end": "28.12.2026 14:36",
+   "last_seen": "2026-12-16",
+   "round": 6,
+   "start": 2090072,
+   "title": "Ավտոմեքենա NISSAN ALTIMA 2.5"
+  },
   "27573": {
    "appraisal": 800000,
    "area": null,
@@ -12991,6 +13033,20 @@
    "round": 5,
    "start": 419904,
    "title": "Ավտոմեքենա VAZ 21063"
+  },
+  "27624": {
+   "appraisal": null,
+   "area": 525.0,
+   "bids": 0,
+   "category": "land",
+   "city": "Կոտայք",
+   "community": "Արզնի",
+   "current": 1421550,
+   "end": "28.12.2026 14:38",
+   "last_seen": "2026-12-16",
+   "round": 5,
+   "start": 1421550,
+   "title": "Հողամաս, Արզնի"
   },
   "27632": {
    "appraisal": null,
@@ -13230,6 +13286,20 @@
    "start": 9409500,
    "title": "Բնակելի տուն, Եղնիկ"
   },
+  "27747": {
+   "appraisal": 1800000,
+   "area": null,
+   "bids": 0,
+   "category": "car",
+   "city": "",
+   "community": "",
+   "current": 1166400,
+   "end": "28.12.2026 14:44",
+   "last_seen": "2026-12-16",
+   "round": 3,
+   "start": 1166400,
+   "title": "ԱՎՏՈԲՈՒՍ ZIL 325010"
+  },
   "27754": {
    "appraisal": 950000,
    "area": null,
@@ -13390,6 +13460,20 @@
    "round": 2,
    "start": 926892,
    "title": "Ավտոմեքենա OPEL ASTRA 1.4 I"
+  },
+  "27789": {
+   "appraisal": 4015000,
+   "area": null,
+   "bids": 0,
+   "category": "car",
+   "city": "",
+   "community": "",
+   "current": 2601720,
+   "end": "28.12.2026 14:35",
+   "last_seen": "2026-12-16",
+   "round": 3,
+   "start": 2601720,
+   "title": "Ավտոմեքենա RENAULT DUSTER 1.6"
   },
   "27791": {
    "appraisal": 1500000,
@@ -13662,6 +13746,20 @@
    "start": 1800000,
    "title": "Ավտոմեքենա MERCEDES-BENZ C 280"
   },
+  "27854": {
+   "appraisal": 7300000,
+   "area": null,
+   "bids": 0,
+   "category": "car",
+   "city": "",
+   "community": "",
+   "current": 5256000,
+   "end": "28.12.2026 15:02",
+   "last_seen": "2026-12-16",
+   "round": 2,
+   "start": 5256000,
+   "title": "Ավտոմեքենա NETA U PRO 500"
+  },
   "27855": {
    "appraisal": 850000,
    "area": null,
@@ -13794,6 +13892,20 @@
    "round": 1,
    "start": 13360000,
    "title": "Բնակարան, Տաշիր"
+  },
+  "27875": {
+   "appraisal": 1500000,
+   "area": null,
+   "bids": 0,
+   "category": "car",
+   "city": "",
+   "community": "",
+   "current": 1080000,
+   "end": "28.12.2026 14:29",
+   "last_seen": "2026-12-16",
+   "round": 2,
+   "start": 1080000,
+   "title": "Ավտոմեքենա HYUNDAI GETZ 1.3GL"
   },
   "27876": {
    "appraisal": 1150000,
