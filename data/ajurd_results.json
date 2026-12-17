@@ -12744,6 +12744,36 @@
    "round": 1,
    "start": 9148391,
    "title": "Բնակարան, Կապան"
+  },
+  {
+   "appraisal": 49800000,
+   "area": 98.0,
+   "bids": 68,
+   "category": "apartment",
+   "checked": "2026-12-17",
+   "city": "Երևան",
+   "community": "Նոր Նորք",
+   "current": 52200000,
+   "deadline": "25-12-2026 15:42",
+   "end": "17.12.2026 15:00",
+   "final": 53500000,
+   "final_pct_start": 134.3,
+   "id": "27881",
+   "last_seen": "2026-12-17",
+   "next_start_price": null,
+   "outcome": "sold",
+   "raw": {
+    "bids": "68 առաջարկ",
+    "current": "53,500,000 դրամ",
+    "dates": "25-12-2026 15:42",
+    "reason": "",
+    "round": "1",
+    "start": "39,840,000 դրամ"
+   },
+   "reason": "",
+   "round": 1,
+   "start": 39840000,
+   "title": "Կառուցվող շենքից անշարժ գույք գնելու իրավունք"
   }
  ],
  "tracking": {
@@ -13797,6 +13827,20 @@
    "start": 577368,
    "title": "Բեռնատար ավտոմեքենա VOLKSWAGEN CADDY 1.9 D"
   },
+  "27658": {
+   "appraisal": null,
+   "area": 58.4,
+   "bids": 0,
+   "category": "commercial",
+   "city": "Երևան",
+   "community": "Նոր Նորք",
+   "current": 20557800,
+   "end": "28.12.2026 15:13",
+   "last_seen": "2026-12-17",
+   "round": 4,
+   "start": 20557800,
+   "title": "ՇԻՆՈՒԹՅՈՒՆ, ԵՐԵՎԱՆ, ՆՈՐ-ՆՈՐՔ"
+  },
   "27659": {
    "appraisal": 984244,
    "area": null,
@@ -14118,6 +14162,20 @@
    "round": 3,
    "start": 615600,
    "title": "Ավտոմեքենա OPEL ASTRA 1.6"
+  },
+  "27759": {
+   "appraisal": 2594000,
+   "area": null,
+   "bids": 0,
+   "category": "car",
+   "city": "",
+   "community": "",
+   "current": 1680912,
+   "end": "28.12.2026 15:15",
+   "last_seen": "2026-12-17",
+   "round": 3,
+   "start": 1680912,
+   "title": "Ավտոմեքենա JEEP GRAND CHEROKEE 3.7"
   },
   "27760": {
    "appraisal": 32000,
@@ -14705,19 +14763,19 @@
    "start": 52068750,
    "title": "ԲՆԱԿԱՐԱՆ, ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ"
   },
-  "27881": {
-   "appraisal": 49800000,
-   "area": 98.0,
-   "bids": 58,
-   "category": "apartment",
-   "city": "Երևան",
-   "community": "Նոր Նորք",
-   "current": 52200000,
-   "end": "17.12.2026 15:00",
+  "27884": {
+   "appraisal": 500000,
+   "area": null,
+   "bids": 0,
+   "category": "car",
+   "city": "",
+   "community": "",
+   "current": 360000,
+   "end": "28.12.2026 15:27",
    "last_seen": "2026-12-17",
-   "round": 1,
-   "start": 39840000,
-   "title": "Կառուցվող շենքից անշարժ գույք գնելու իրավունք"
+   "round": 2,
+   "start": 360000,
+   "title": "Ավտոմեքենա VAZ 21063"
   },
   "27887": {
    "appraisal": null,

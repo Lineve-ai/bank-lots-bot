@@ -79,20 +79,20 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=26318"
   },
   "ajurd:26398": {
-   "active": false,
+   "active": true,
    "cat": "commercial",
    "drop": 10,
-   "drop_at": "2026-12-04T11:18:10+04:00",
+   "drop_at": "2026-12-17T21:24:31+04:00",
    "first_seen": "2026-11-09T13:00:00+00:00",
    "hy": "Անասնաշենք, Եղեգիս",
-   "hy_at": "2026-12-04T11:18:14+04:00",
-   "last_seen": "2026-12-04T07:18:10+00:00",
-   "msg": 695,
-   "msg_hy": 412,
+   "hy_at": "2026-12-17T21:24:35+04:00",
+   "last_seen": "2026-12-17T17:24:31+00:00",
+   "msg": 997,
+   "msg_hy": 787,
    "posted": true,
    "posted_at": "2026-11-11T16:01:02+04:00",
    "posted_hy": true,
-   "price": 4184141,
+   "price": 3765727,
    "ru": "Производство 454 м², участок 1 008 м² · Егегис (Вайоц Дзор)",
    "title": "Անասնաշենք, Եղեգիս",
    "url": "https://www.ajurd.am/hy/lot-item?i=26398"
@@ -572,12 +572,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=26920"
   },
   "ajurd:26933": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
-   "price": 456909,
-   "title": "Ավտոմեքենա BMW 525 I"
+   "hy": "Ավտոմեքենա BMW 525 I",
+   "hy_at": "2026-12-17T21:26:08+04:00",
+   "last_seen": "2026-12-17T17:26:04+00:00",
+   "msg": 1008,
+   "msg_hy": 798,
+   "posted": true,
+   "posted_at": "2026-12-17T21:26:04+04:00",
+   "posted_hy": true,
+   "price": 333086,
+   "ru": "BMW 525 I · 1989 г.",
+   "title": "Ավտոմեքենա BMW 525 I",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26933"
   },
   "ajurd:26935": {
    "active": true,
@@ -1859,19 +1868,19 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27647"
   },
   "ajurd:27648": {
-   "active": false,
+   "active": true,
    "cat": "car",
    "drop": 10,
-   "drop_at": "2026-12-04T11:18:26+04:00",
+   "drop_at": "2026-12-17T21:24:55+04:00",
    "first_seen": "2026-11-09T13:00:00+00:00",
    "hy": "Ավտոմեքենա MERCEDES-BENZ C300 4MATIC",
-   "hy_at": "2026-12-04T11:18:30+04:00",
-   "last_seen": "2026-12-04T07:18:26+00:00",
-   "msg": 697,
-   "msg_hy": 414,
+   "hy_at": "2026-12-17T21:24:59+04:00",
+   "last_seen": "2026-12-17T17:24:55+00:00",
+   "msg": 1000,
+   "msg_hy": 790,
    "posted": true,
    "posted_hy": true,
-   "price": 2440692,
+   "price": 2196623,
    "ru": "MERCEDES-BENZ C300 4MATIC · 2011 г.",
    "title": "Ավտոմեքենա MERCEDES-BENZ C300 4MATIC",
    "url": "https://www.ajurd.am/hy/lot-item?i=27648"
@@ -1903,19 +1912,19 @@
    "title": "Բեռնատար ավտոմեքենա VOLKSWAGEN CADDY 1.9 D"
   },
   "ajurd:27658": {
-   "active": false,
+   "active": true,
    "cat": "commercial",
    "drop": 10,
-   "drop_at": "2026-12-03T13:12:21+04:00",
+   "drop_at": "2026-12-17T21:24:23+04:00",
    "first_seen": "2026-11-09T13:00:00+00:00",
    "hy": "ՇԻՆՈՒԹՅՈՒՆ, ԵՐԵՎԱՆ, ՆՈՐ-ՆՈՐՔ",
-   "hy_at": "2026-12-03T13:12:25+04:00",
-   "last_seen": "2026-12-03T09:12:21+00:00",
-   "msg": 668,
-   "msg_hy": 379,
+   "hy_at": "2026-12-17T21:24:27+04:00",
+   "last_seen": "2026-12-17T17:24:23+00:00",
+   "msg": 996,
+   "msg_hy": 786,
    "posted": true,
    "posted_hy": true,
-   "price": 22842000,
+   "price": 20557800,
    "ru": "Нежилое помещение 58,4 м², участок 72 м² · Ереван, Нор Норк",
    "title": "ՇԻՆՈՒԹՅՈՒՆ, ԵՐԵՎԱՆ, ՆՈՐ-ՆՈՐՔ",
    "url": "https://www.ajurd.am/hy/lot-item?i=27658"
@@ -2616,20 +2625,20 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27755"
   },
   "ajurd:27759": {
-   "active": false,
+   "active": true,
    "cat": "car",
    "drop": 10,
-   "drop_at": "2026-12-03T13:12:29+04:00",
+   "drop_at": "2026-12-17T21:24:47+04:00",
    "first_seen": "2026-11-17T13:35:16+00:00",
    "hy": "Ավտոմեքենա JEEP GRAND CHEROKEE 3.7",
-   "hy_at": "2026-12-03T13:12:33+04:00",
-   "last_seen": "2026-12-03T09:12:29+00:00",
-   "msg": 669,
-   "msg_hy": 380,
+   "hy_at": "2026-12-17T21:24:51+04:00",
+   "last_seen": "2026-12-17T17:24:47+00:00",
+   "msg": 999,
+   "msg_hy": 789,
    "posted": true,
    "posted_at": "2026-11-17T17:35:16+04:00",
    "posted_hy": true,
-   "price": 1867680,
+   "price": 1680912,
    "ru": "JEEP GRAND CHEROKEE 3.7 · 2005 г.",
    "title": "Ավտոմեքենա JEEP GRAND CHEROKEE 3.7",
    "url": "https://www.ajurd.am/hy/lot-item?i=27759"
@@ -3265,20 +3274,20 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27829"
   },
   "ajurd:27830": {
-   "active": false,
+   "active": true,
    "cat": "car",
    "drop": 10,
-   "drop_at": "2026-12-04T11:18:18+04:00",
+   "drop_at": "2026-12-17T21:24:39+04:00",
    "first_seen": "2026-11-20T13:01:53+00:00",
    "hy": "Ավտոմեքենա HYUNDAI SONATA 2.4 L",
-   "hy_at": "2026-12-04T11:18:22+04:00",
-   "last_seen": "2026-12-04T07:18:18+00:00",
-   "msg": 696,
-   "msg_hy": 413,
+   "hy_at": "2026-12-17T21:24:43+04:00",
+   "last_seen": "2026-12-17T17:24:39+00:00",
+   "msg": 998,
+   "msg_hy": 788,
    "posted": true,
    "posted_at": "2026-11-20T17:01:53+04:00",
    "posted_hy": true,
-   "price": 3913272,
+   "price": 3521945,
    "ru": "HYUNDAI SONATA 2.4 L · 2018 г.",
    "title": "Ավտոմեքենա HYUNDAI SONATA 2.4 L",
    "url": "https://www.ajurd.am/hy/lot-item?i=27830"
@@ -3782,7 +3791,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27880"
   },
   "ajurd:27881": {
-   "active": true,
+   "active": false,
    "cat": "apartment",
    "first_seen": "2026-12-07T15:33:42+00:00",
    "hy": "Կառուցվող շենքից անշարժ գույք գնելու իրավունք",
@@ -4111,6 +4120,23 @@
    "price": 1040000,
    "title": "Ավտոմեքենա OPEL ASTRA 1.6"
   },
+  "ajurd:27926": {
+   "active": true,
+   "cat": "house",
+   "first_seen": "2026-12-17T17:25:37+00:00",
+   "hy": "Բնակելի տուն, Արզական",
+   "hy_at": "2026-12-17T21:25:41+04:00",
+   "last_seen": "2026-12-17T17:25:37+00:00",
+   "msg": 1005,
+   "msg_hy": 795,
+   "posted": true,
+   "posted_at": "2026-12-17T21:25:37+04:00",
+   "posted_hy": true,
+   "price": 18256000,
+   "ru": "Дом 156 м², участок 791 м² · с. Арзакан (Котайк)",
+   "title": "Բնակելի տուն, Արզական",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27926"
+  },
   "ajurd:27928": {
    "active": true,
    "first_seen": "2026-12-15T07:00:47+00:00",
@@ -4204,6 +4230,23 @@
    "ru": "VAZ 21074 · 2007 г.",
    "title": "Ավտոմեքենա VAZ 21074",
    "url": "https://www.ajurd.am/hy/lot-item?i=27936"
+  },
+  "ajurd:27949": {
+   "active": true,
+   "cat": "car",
+   "first_seen": "2026-12-17T17:25:46+00:00",
+   "hy": "Ավտոմեքենա KIA OPTIMA LX 2.4",
+   "hy_at": "2026-12-17T21:25:51+04:00",
+   "last_seen": "2026-12-17T17:25:46+00:00",
+   "msg": 1006,
+   "msg_hy": 796,
+   "posted": true,
+   "posted_at": "2026-12-17T21:25:46+04:00",
+   "posted_hy": true,
+   "price": 3440000,
+   "ru": "KIA OPTIMA LX 2.4 · 2019 г.",
+   "title": "Ավտոմեքենա KIA OPTIMA LX 2.4",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27949"
   },
   "ajurd:27972": {
    "active": true,
@@ -4507,7 +4550,7 @@
    "title": "Չորանոց"
   },
   "amiobank:79bada3a-7ecf-4c57-8380-40585c6aef5e": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
    "hy": "Բնակելի տուն",
@@ -6071,7 +6114,7 @@
    "title": "համայնք Սևան գյուղ Գեղամավան, 0.996 հա"
   },
   "ardshinbank:gegharkunik-343c1ac62982": {
-   "active": true,
+   "active": false,
    "cat": "apartment",
    "first_seen": "2026-10-22T20:30:22+00:00",
    "hy": "Սևան ք. գ. Գագարին Գայի փողոց 1 շենք, 24 բնակարան",
@@ -6655,11 +6698,20 @@
   },
   "ardshinbank:lori-0174006c4711": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Վանաձոր , Տավրոս 21-րդ փ. 10 բն.տուն",
+   "hy_at": "2026-12-17T21:25:59+04:00",
+   "last_seen": "2026-12-17T17:25:55+00:00",
+   "msg": 1007,
+   "msg_hy": 797,
+   "posted": true,
+   "posted_at": "2026-12-17T21:25:55+04:00",
+   "posted_hy": true,
    "price": 15600000,
-   "title": "Վանաձոր , Տավրոս 21-րդ փ. 10 բն.տուն"
+   "ru": "Дом · Ванадзор (Лори)",
+   "title": "Վանաձոր , Տավրոս 21-րդ փ. 10 բն.տուն",
+   "url": "https://ardshinbank.am/Information/lori?lang=hy"
   },
   "ardshinbank:lori-01fd10cc9d03": {
    "active": true,
@@ -6957,11 +7009,20 @@
   },
   "ardshinbank:lori-866ca1445c47": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Ջաղացաձոր 1-ին փող. 63 բն. տուն Ծ",
+   "hy_at": "2026-12-17T21:26:24+04:00",
+   "last_seen": "2026-12-17T17:26:20+00:00",
+   "msg": 1010,
+   "msg_hy": 800,
+   "posted": true,
+   "posted_at": "2026-12-17T21:26:20+04:00",
+   "posted_hy": true,
    "price": 2880000,
-   "title": "համայնք Ջաղացաձոր 1-ին փող. 63 բն. տուն Ծ"
+   "ru": "Участок · Джагацадзор (Лори)",
+   "title": "համայնք Ջաղացաձոր 1-ին փող. 63 բն. տուն Ծ",
+   "url": "https://ardshinbank.am/Information/lori?lang=hy"
   },
   "ardshinbank:lori-908c83c36f5d": {
    "active": true,
@@ -7016,11 +7077,20 @@
   },
   "ardshinbank:lori-a7b08741a825": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "ք. Վանաձոր, Մոսկովյան փողոց թիվ 29 պահեստ",
+   "hy_at": "2026-12-17T21:26:16+04:00",
+   "last_seen": "2026-12-17T17:26:12+00:00",
+   "msg": 1009,
+   "msg_hy": 799,
+   "posted": true,
+   "posted_at": "2026-12-17T21:26:12+04:00",
+   "posted_hy": true,
    "price": 30000000,
-   "title": "ք. Վանաձոր, Մոսկովյան փողոց թիվ 29 պահեստ"
+   "ru": "Склад · Ванадзор (Лори)",
+   "title": "ք. Վանաձոր, Մոսկովյան փողոց թիվ 29 պահեստ",
+   "url": "https://ardshinbank.am/Information/lori?lang=hy"
   },
   "ardshinbank:lori-aa1a472abe62": {
    "active": true,
@@ -9161,6 +9231,23 @@
    "title": "Партия золотых украшений (лотов: 11) — продаётся только целиком",
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
+  "borsa:gold-ԱՄԻՕ-99.26-102.26": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-17T17:25:03+00:00",
+   "hy": "Ոսկյա զարդերի խմբաքանակ (լոտեր՝ 19) — վաճառվում է միայն ամբողջությամբ",
+   "hy_at": "2026-12-17T21:25:07+04:00",
+   "last_seen": "2026-12-17T17:25:03+00:00",
+   "msg": 1001,
+   "msg_hy": 791,
+   "posted": true,
+   "posted_at": "2026-12-17T21:25:03+04:00",
+   "posted_hy": true,
+   "price": 4941853,
+   "ru": "Партия золотых украшений (лотов: 19) — продаётся только целиком",
+   "title": "Партия золотых украшений (лотов: 19) — продаётся только целиком",
+   "url": "https://borsa.am/lots/gold.html?lang=hy"
+  },
   "borsa:gold-ԱՑԲ-1-2": {
    "active": false,
    "cat": "gold",
@@ -9195,6 +9282,23 @@
    "title": "Аукцион золотых украшений (лотов: 4) — продаются по отдельности",
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
+  "borsa:gold-ԱՑԲ-1-5": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-17T17:25:20+00:00",
+   "hy": "Ոսկյա զարդերի աճուրդ (լոտեր՝ 5) — վաճառվում են առանձին",
+   "hy_at": "2026-12-17T21:25:24+04:00",
+   "last_seen": "2026-12-17T17:25:20+00:00",
+   "msg": 1003,
+   "msg_hy": 793,
+   "posted": true,
+   "posted_at": "2026-12-17T21:25:20+04:00",
+   "posted_hy": true,
+   "price": 139440,
+   "ru": "Аукцион золотых украшений (лотов: 5) — продаются по отдельности",
+   "title": "Аукцион золотых украшений (лотов: 5) — продаются по отдельности",
+   "url": "https://borsa.am/lots/gold.html?lang=hy"
+  },
   "borsa:gold-ԿՎԲ-2026-10-27": {
    "active": false,
    "first_seen": "2026-10-27T09:53:23+00:00",
@@ -9210,6 +9314,23 @@
    "posted": false,
    "price": 81510,
    "title": "Аукцион золотых украшений (лотов: 21) — продаются по отдельности"
+  },
+  "borsa:gold-ԿՎԲ-26.12-26.12": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-17T17:25:28+00:00",
+   "hy": "Ոսկյա զարդերի աճուրդ (լոտեր՝ 30) — վաճառվում են առանձին",
+   "hy_at": "2026-12-17T21:25:32+04:00",
+   "last_seen": "2026-12-17T17:25:28+00:00",
+   "msg": 1004,
+   "msg_hy": 794,
+   "posted": true,
+   "posted_at": "2026-12-17T21:25:28+04:00",
+   "posted_hy": true,
+   "price": 83650,
+   "ru": "Аукцион золотых украшений (лотов: 30) — продаются по отдельности",
+   "title": "Аукцион золотых украшений (лотов: 30) — продаются по отдельности",
+   "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:gold-ՀԷԲ-2026-10-27": {
    "active": false,
@@ -9575,6 +9696,23 @@
    "price": 24806,
    "ru": "Аукцион золотых украшений (лотов: 32) — продаются по отдельности",
    "title": "Аукцион золотых украшений (лотов: 32) — продаются по отдельности",
+   "url": "https://borsa.am/lots/gold.html?lang=hy"
+  },
+  "borsa:gold-ՎՏԲ-26.2264-26.2287": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-17T17:25:12+00:00",
+   "hy": "Ոսկյա զարդերի խմբաքանակ (լոտեր՝ 24) — վաճառվում է միայն ամբողջությամբ",
+   "hy_at": "2026-12-17T21:25:16+04:00",
+   "last_seen": "2026-12-17T17:25:12+00:00",
+   "msg": 1002,
+   "msg_hy": 792,
+   "posted": true,
+   "posted_at": "2026-12-17T21:25:12+04:00",
+   "posted_hy": true,
+   "price": 13631241,
+   "ru": "Партия золотых украшений (лотов: 24) — продаётся только целиком",
+   "title": "Партия золотых украшений (лотов: 24) — продаётся только целиком",
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:realty-.-05b79b6320": {
@@ -13247,5 +13385,5 @@
   "results_week": "2026-W50",
   "results_week_hy": "2026-W50"
  },
- "updated": "2026-12-17T11:16:26+00:00"
+ "updated": "2026-12-17T17:26:24+00:00"
 }
