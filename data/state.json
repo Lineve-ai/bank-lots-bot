@@ -2461,12 +2461,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27734"
   },
   "ajurd:27737": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
-   "price": 560000,
-   "title": "Ավտոմեքենա OPEL ASTRA 1.6"
+   "hy": "Ավտոմեքենա OPEL ASTRA 1.6",
+   "hy_at": "2026-12-18T01:31:14+04:00",
+   "last_seen": "2026-12-17T21:31:10+00:00",
+   "msg": 1020,
+   "msg_hy": 810,
+   "posted": true,
+   "posted_at": "2026-12-18T01:31:10+04:00",
+   "posted_hy": true,
+   "price": 408240,
+   "ru": "OPEL ASTRA 1.6 · 1996 г.",
+   "title": "Ավտոմեքենա OPEL ASTRA 1.6",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27737"
   },
   "ajurd:27739": {
    "active": false,
@@ -6908,11 +6917,20 @@
   },
   "ardshinbank:lori-639539c7f1f2": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "ք. Սպիտակ Պանրագործների փողոց 230 բնակելի տուն",
+   "hy_at": "2026-12-18T01:31:06+04:00",
+   "last_seen": "2026-12-17T21:31:02+00:00",
+   "msg": 1019,
+   "msg_hy": 809,
+   "posted": true,
+   "posted_at": "2026-12-18T01:31:02+04:00",
+   "posted_hy": true,
    "price": 15700000,
-   "title": "ք. Սպիտակ Պանրագործների փողոց 230 բնակելի տուն"
+   "ru": "Дом · Лори",
+   "title": "ք. Սպիտակ Պանրագործների փողոց 230 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/lori?lang=hy"
   },
   "ardshinbank:lori-663085926871": {
    "active": true,
@@ -7737,11 +7755,20 @@
   },
   "ardshinbank:tavush-866ca1445c47": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Ջաղացաձոր 1-ին փող. 63 բն. տուն Ծ",
+   "hy_at": "2026-12-18T01:31:29+04:00",
+   "last_seen": "2026-12-17T21:31:26+00:00",
+   "msg": 1022,
+   "msg_hy": 812,
+   "posted": true,
+   "posted_at": "2026-12-18T01:31:26+04:00",
+   "posted_hy": true,
    "price": 2880000,
-   "title": "համայնք Ջաղացաձոր 1-ին փող. 63 բն. տուն Ծ"
+   "ru": "Участок · Джагацадзор (Тавуш)",
+   "title": "համայնք Ջաղացաձոր 1-ին փող. 63 բն. տուն Ծ",
+   "url": "https://ardshinbank.am/Information/tavush?lang=hy"
   },
   "ardshinbank:tavush-930717e02c61": {
    "active": true,
@@ -8073,11 +8100,20 @@
   },
   "ardshinbank:yerevan-390567168117": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Ռիգայի 126/4 շ., 60 տարածք",
+   "hy_at": "2026-12-18T01:31:22+04:00",
+   "last_seen": "2026-12-17T21:31:18+00:00",
+   "msg": 1021,
+   "msg_hy": 811,
+   "posted": true,
+   "posted_at": "2026-12-18T01:31:18+04:00",
+   "posted_hy": true,
    "price": 38300000,
-   "title": "Ռիգայի 126/4 շ., 60 տարածք"
+   "ru": "Коммерческая недвижимость · Ереван",
+   "title": "Ռիգայի 126/4 շ., 60 տարածք",
+   "url": "https://ardshinbank.am/Information/yerevan?lang=hy"
   },
   "ardshinbank:yerevan-3c8e73abaff6": {
    "active": true,
@@ -12887,6 +12923,23 @@
    "title": "Аукционы золота на 18.12: аукционов — 6, лотов — 241",
    "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
+  "fastbank:gold-day-2026-12-19": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-17T21:30:54+00:00",
+   "hy": "Ոսկու աճուրդներ 19.12-ին՝ աճուրդներ — 6, լոտեր — 253",
+   "hy_at": "2026-12-18T01:30:58+04:00",
+   "last_seen": "2026-12-17T21:30:54+00:00",
+   "msg": 1011,
+   "msg_hy": 801,
+   "posted": true,
+   "posted_at": "2026-12-18T01:30:54+04:00",
+   "posted_hy": true,
+   "price": 17350,
+   "ru": "Аукционы золота на 19.12: аукционов — 6, лотов — 253",
+   "title": "Аукционы золота на 19.12: аукционов — 6, лотов — 253",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
+  },
   "grav:appartement/anastas-mikoyan": {
    "active": true,
    "cat": "apartment",
@@ -13385,5 +13438,5 @@
   "results_week": "2026-W50",
   "results_week_hy": "2026-W50"
  },
- "updated": "2026-12-17T17:26:24+00:00"
+ "updated": "2026-12-17T21:31:29+00:00"
 }
