@@ -998,12 +998,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27147"
   },
   "ajurd:27154": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
-   "price": 654311,
-   "title": "Ավտոմեքենա HONDA CR-V 2.0 I"
+   "hy": "Ավտոմեքենա HONDA CR-V 2.0 I",
+   "hy_at": "2026-12-18T20:58:54+04:00",
+   "last_seen": "2026-12-18T16:58:50+00:00",
+   "msg": 1038,
+   "msg_hy": 828,
+   "posted": true,
+   "posted_at": "2026-12-18T20:58:50+04:00",
+   "posted_hy": true,
+   "price": 476993,
+   "ru": "HONDA CR-V 2.0 I · 2000 г.",
+   "title": "Ավտոմեքենա HONDA CR-V 2.0 I",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27154"
   },
   "ajurd:27162": {
    "active": true,
@@ -3141,7 +3150,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27794"
   },
   "ajurd:27795": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "drop": 10,
    "drop_at": "2026-12-08T23:39:20+04:00",
@@ -3486,11 +3495,20 @@
   },
   "ajurd:27840": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-18T10:47:50+00:00",
-   "last_seen": "2026-12-18T10:47:50+00:00",
-   "posted": false,
+   "hy": "Ոսկյա խաչ",
+   "hy_at": "2026-12-18T20:59:17+04:00",
+   "last_seen": "2026-12-18T16:59:13+00:00",
+   "msg": 1041,
+   "msg_hy": 831,
+   "posted": true,
+   "posted_at": "2026-12-18T20:59:13+04:00",
+   "posted_hy": true,
    "price": 23400,
-   "title": "Ոսկյա խաչ"
+   "ru": "Ոսկյա խաչ",
+   "title": "Ոսկյա խաչ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27840"
   },
   "ajurd:27841": {
    "active": true,
@@ -4223,6 +4241,23 @@
    "title": "ՇԻՆՈՒԹՅՈՒՆ, ԵՐԵՎԱՆ, ՇԵՆԳԱՎԻԹ",
    "url": "https://www.ajurd.am/hy/lot-item?i=27904"
   },
+  "ajurd:27905": {
+   "active": true,
+   "cat": "car",
+   "first_seen": "2026-12-18T16:58:42+00:00",
+   "hy": "Ավտոմեքենա Opel Astra 1.6",
+   "hy_at": "2026-12-18T20:58:46+04:00",
+   "last_seen": "2026-12-18T16:58:42+00:00",
+   "msg": 1037,
+   "msg_hy": 827,
+   "posted": true,
+   "posted_at": "2026-12-18T20:58:42+04:00",
+   "posted_hy": true,
+   "price": 1276800,
+   "ru": "Opel Astra 1.6 · 2000 г.",
+   "title": "Ավտոմեքենա Opel Astra 1.6",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27905"
+  },
   "ajurd:27908": {
    "active": false,
    "cat": "apartment",
@@ -4400,6 +4435,23 @@
    "ru": "VOLKSWAGEN JETTA 2.0 I · 2002 г.",
    "title": "Ավտոմեքենա VOLKSWAGEN JETTA 2.0 I",
    "url": "https://www.ajurd.am/hy/lot-item?i=27972"
+  },
+  "ajurd:27974": {
+   "active": true,
+   "cat": "apartment",
+   "first_seen": "2026-12-18T16:58:33+00:00",
+   "hy": "Բնակարան, Արտաշատ",
+   "hy_at": "2026-12-18T20:58:37+04:00",
+   "last_seen": "2026-12-18T16:58:33+00:00",
+   "msg": 1036,
+   "msg_hy": 826,
+   "posted": true,
+   "posted_at": "2026-12-18T20:58:33+04:00",
+   "posted_hy": true,
+   "price": 17120000,
+   "ru": "Квартира 59,2 м² · Арташат (Арарат)",
+   "title": "Բնակարան, Արտաշատ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27974"
   },
   "amiobank:02ef7405-d867-4781-a910-1bbd9bb8dbc9": {
    "active": true,
@@ -6778,11 +6830,20 @@
   },
   "ardshinbank:kotayk-dcb5d512844b": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Նոր Հաճն գյուղ Նոր Գեղի Առողջարանային փողոց 22/1",
+   "hy_at": "2026-12-18T20:59:02+04:00",
+   "last_seen": "2026-12-18T16:58:58+00:00",
+   "msg": 1039,
+   "msg_hy": 829,
+   "posted": true,
+   "posted_at": "2026-12-18T20:58:58+04:00",
+   "posted_hy": true,
    "price": 41800000,
-   "title": "Նոր Հաճն գյուղ Նոր Գեղի Առողջարանային փողոց 22/1"
+   "ru": "Коммерческая недвижимость · с. Нор (Котайк)",
+   "title": "Նոր Հաճն գյուղ Նոր Գեղի Առողջարանային փողոց 22/1",
+   "url": "https://ardshinbank.am/Information/kotayk?lang=hy"
   },
   "ardshinbank:kotayk-e21fbac7db7d": {
    "active": true,
@@ -7982,11 +8043,20 @@
   },
   "ardshinbank:vayots-dzor-866ca1445c47": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Ջաղացաձոր 1-ին փող. 63 բն. տուն Ծ",
+   "hy_at": "2026-12-18T20:59:09+04:00",
+   "last_seen": "2026-12-18T16:59:05+00:00",
+   "msg": 1040,
+   "msg_hy": 830,
+   "posted": true,
+   "posted_at": "2026-12-18T20:59:05+04:00",
+   "posted_hy": true,
    "price": 2880000,
-   "title": "համայնք Ջաղացաձոր 1-ին փող. 63 բն. տուն Ծ"
+   "ru": "Участок · Джагацадзор (Вайоц Дзор)",
+   "title": "համայնք Ջաղացաձոր 1-ին փող. 63 բն. տուն Ծ",
+   "url": "https://ardshinbank.am/Information/vayots-dzor?lang=hy"
   },
   "ardshinbank:vayots-dzor-9d22330e7f9c": {
    "active": true,
@@ -9478,6 +9548,23 @@
    "price": 139440,
    "ru": "Аукцион золотых украшений (лотов: 5) — продаются по отдельности",
    "title": "Аукцион золотых украшений (лотов: 5) — продаются по отдельности",
+   "url": "https://borsa.am/lots/gold.html?lang=hy"
+  },
+  "borsa:gold-ԱՑԲ-1-6": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-18T16:58:24+00:00",
+   "hy": "Ոսկյա զարդերի աճուրդ (լոտեր՝ 13) — վաճառվում են առանձին",
+   "hy_at": "2026-12-18T20:58:28+04:00",
+   "last_seen": "2026-12-18T16:58:24+00:00",
+   "msg": 1035,
+   "msg_hy": 825,
+   "posted": true,
+   "posted_at": "2026-12-18T20:58:24+04:00",
+   "posted_hy": true,
+   "price": 26950,
+   "ru": "Аукцион золотых украшений (лотов: 13) — продаются по отдельности",
+   "title": "Аукцион золотых украшений (лотов: 13) — продаются по отдельности",
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:gold-ԿՎԲ-2026-10-27": {
@@ -13583,5 +13670,5 @@
   "results_week": "2026-W50",
   "results_week_hy": "2026-W50"
  },
- "updated": "2026-12-18T10:49:28+00:00"
+ "updated": "2026-12-18T16:59:17+00:00"
 }
