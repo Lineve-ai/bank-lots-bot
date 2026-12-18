@@ -1462,12 +1462,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27462"
   },
   "ajurd:27464": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
-   "price": 682344,
-   "title": "Ավտոմեքենա OPEL ASTRA 1.6"
+   "hy": "Ավտոմեքենա OPEL ASTRA 1.6",
+   "hy_at": "2026-12-19T01:21:49+04:00",
+   "last_seen": "2026-12-18T21:21:45+00:00",
+   "msg": 1050,
+   "msg_hy": 840,
+   "posted": true,
+   "posted_at": "2026-12-19T01:21:45+04:00",
+   "posted_hy": true,
+   "price": 497429,
+   "ru": "OPEL ASTRA 1.6 · 1999 г.",
+   "title": "Ավտոմեքենա OPEL ASTRA 1.6",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27464"
   },
   "ajurd:27469": {
    "active": false,
@@ -4073,12 +4082,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27890"
   },
   "ajurd:27891": {
-   "active": false,
+   "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-03T09:11:13+00:00",
-   "last_seen": "2026-12-03T09:11:13+00:00",
-   "posted": false,
-   "price": 625950,
-   "title": "Ոսկյա շղթա"
+   "hy": "Ոսկյա շղթա",
+   "hy_at": "2026-12-19T01:22:12+04:00",
+   "last_seen": "2026-12-18T21:22:08+00:00",
+   "msg": 1053,
+   "msg_hy": 843,
+   "posted": true,
+   "posted_at": "2026-12-19T01:22:08+04:00",
+   "posted_hy": true,
+   "price": 563355,
+   "ru": "Ոսկյա շղթա",
+   "title": "Ոսկյա շղթա",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27891"
   },
   "ajurd:27892": {
    "active": false,
@@ -5660,11 +5678,20 @@
   },
   "ardshinbank:aragatsotn-83d5383ebff0": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Արագածոտն համայնք Ծիլքար 1.2490հա",
+   "hy_at": "2026-12-19T01:22:04+04:00",
+   "last_seen": "2026-12-18T21:22:01+00:00",
+   "msg": 1052,
+   "msg_hy": 842,
+   "posted": true,
+   "posted_at": "2026-12-19T01:22:01+04:00",
+   "posted_hy": true,
    "price": 2900000,
-   "title": "Արագածոտն համայնք Ծիլքար 1.2490հա"
+   "ru": "Участок 1,2 га · Цилкар (Арагацотн)",
+   "title": "Արագածոտն համայնք Ծիլքար 1.2490հա",
+   "url": "https://ardshinbank.am/Information/aragatsotn?lang=hy"
   },
   "ardshinbank:aragatsotn-87e06f2ea4a0": {
    "active": true,
@@ -10307,12 +10334,21 @@
    "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱԲ- Բ 26/03-8b04707589": {
-   "active": false,
+   "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Սպասարկման սրահ, մակերեսը՝ 135,11 ք.մ. և ընդհանուր բաժնային սեփականություն հանդիսացող 0,08",
+   "hy_at": "2026-12-19T01:21:57+04:00",
+   "last_seen": "2026-12-18T21:21:53+00:00",
+   "msg": 1051,
+   "msg_hy": 841,
+   "posted": true,
+   "posted_at": "2026-12-19T01:21:53+04:00",
+   "posted_hy": true,
    "price": 46500000,
-   "title": "Սպասարկման սրահ, մակերեսը՝ 135,11 ք.մ. և ընդհանուր բաժնային սեփականություն հանդիսացող 0,08925 հա հողամասի 1356/4126-րդ մ"
+   "ru": "Коммерческая недвижимость 135,1 м², участок 892 м² · Ширак",
+   "title": "Սպասարկման սրահ, մակերեսը՝ 135,11 ք.մ. և ընդհանուր բաժնային սեփականություն հանդիսացող 0,08925 հա հողամասի 1356/4126-րդ մ",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱԲ- Բ 26/03-90b43ff762": {
    "active": true,
@@ -13172,6 +13208,23 @@
    "title": "Аукционы золота на 19.12: аукционов — 6, лотов — 253",
    "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
+  "fastbank:gold-day-2026-12-20": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-18T21:21:36+00:00",
+   "hy": "Ոսկու աճուրդներ 20.12-ին՝ աճուրդներ — 6, լոտեր — 303",
+   "hy_at": "2026-12-19T01:21:40+04:00",
+   "last_seen": "2026-12-18T21:21:36+00:00",
+   "msg": 1042,
+   "msg_hy": 832,
+   "posted": true,
+   "posted_at": "2026-12-19T01:21:36+04:00",
+   "posted_hy": true,
+   "price": 7050,
+   "ru": "Аукционы золота на 20.12: аукционов — 6, лотов — 303",
+   "title": "Аукционы золота на 20.12: аукционов — 6, лотов — 303",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
+  },
   "grav:appartement/anastas-mikoyan": {
    "active": true,
    "cat": "apartment",
@@ -13670,5 +13723,5 @@
   "results_week": "2026-W50",
   "results_week_hy": "2026-W50"
  },
- "updated": "2026-12-18T16:59:17+00:00"
+ "updated": "2026-12-18T21:22:12+00:00"
 }
