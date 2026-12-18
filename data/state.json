@@ -45,6 +45,23 @@
    "title": "ԲՆԱԿԵԼԻ ՏՈՒՆ, ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ",
    "url": "https://www.ajurd.am/hy/lot-item?i=22490"
   },
+  "ajurd:23441": {
+   "active": true,
+   "cat": "car",
+   "first_seen": "2026-12-18T10:48:20+00:00",
+   "hy": "Բեռնաուղեվորատար ավտոմեքենա GAZ 33023-212",
+   "hy_at": "2026-12-18T14:48:24+04:00",
+   "last_seen": "2026-12-18T10:48:20+00:00",
+   "msg": 1026,
+   "msg_hy": 816,
+   "posted": true,
+   "posted_at": "2026-12-18T14:48:20+04:00",
+   "posted_hy": true,
+   "price": 1520000,
+   "ru": "Բեռնաուղեվորատար ավտոմեքենա GAZ 33023-212 · 2007 г.",
+   "title": "Բեռնաուղեվորատար ավտոմեքենա GAZ 33023-212",
+   "url": "https://www.ajurd.am/hy/lot-item?i=23441"
+  },
   "ajurd:24530": {
    "active": false,
    "cat": "house",
@@ -920,6 +937,22 @@
    "price": 413249,
    "title": "Ավտոմեքենա OPEL ASTRA 1.4 I"
   },
+  "ajurd:27128": {
+   "active": true,
+   "first_seen": "2026-12-18T10:47:50+00:00",
+   "last_seen": "2026-12-18T10:47:50+00:00",
+   "posted": false,
+   "price": 611250,
+   "title": "Ոսկյա շղթա"
+  },
+  "ajurd:27129": {
+   "active": true,
+   "first_seen": "2026-12-18T10:47:50+00:00",
+   "last_seen": "2026-12-18T10:47:50+00:00",
+   "posted": false,
+   "price": 683250,
+   "title": "Ոսկյա շղթա"
+  },
   "ajurd:27136": {
    "active": false,
    "cat": "car",
@@ -1487,12 +1520,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27499"
   },
   "ajurd:27501": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
-   "price": 577368,
-   "title": "Ավտոմեքենա NISSAN BLUEBIRD 2.0"
+   "hy": "Ավտոմեքենա NISSAN BLUEBIRD 2.0",
+   "hy_at": "2026-12-18T14:49:20+04:00",
+   "last_seen": "2026-12-18T10:49:17+00:00",
+   "msg": 1033,
+   "msg_hy": 823,
+   "posted": true,
+   "posted_at": "2026-12-18T14:49:17+04:00",
+   "posted_hy": true,
+   "price": 467668,
+   "ru": "NISSAN BLUEBIRD 2.0 · 2001 г.",
+   "title": "Ավտոմեքենա NISSAN BLUEBIRD 2.0",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27501"
   },
   "ajurd:27504": {
    "active": false,
@@ -3442,6 +3484,82 @@
    "title": "Ավտոմեքենա OPEL ZAFIRA 1.8L",
    "url": "https://www.ajurd.am/hy/lot-item?i=27839"
   },
+  "ajurd:27840": {
+   "active": true,
+   "first_seen": "2026-12-18T10:47:50+00:00",
+   "last_seen": "2026-12-18T10:47:50+00:00",
+   "posted": false,
+   "price": 23400,
+   "title": "Ոսկյա խաչ"
+  },
+  "ajurd:27841": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-18T10:48:52+00:00",
+   "hy": "Ոսկյա խաչ",
+   "hy_at": "2026-12-18T14:48:56+04:00",
+   "last_seen": "2026-12-18T10:48:52+00:00",
+   "msg": 1030,
+   "msg_hy": 820,
+   "posted": true,
+   "posted_at": "2026-12-18T14:48:52+04:00",
+   "posted_hy": true,
+   "price": 18000,
+   "ru": "Ոսկյա խաչ",
+   "title": "Ոսկյա խաչ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27841"
+  },
+  "ajurd:27842": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-18T10:48:44+00:00",
+   "hy": "Ոսկյա մատանի",
+   "hy_at": "2026-12-18T14:48:47+04:00",
+   "last_seen": "2026-12-18T10:48:44+00:00",
+   "msg": 1029,
+   "msg_hy": 819,
+   "posted": true,
+   "posted_at": "2026-12-18T14:48:44+04:00",
+   "posted_hy": true,
+   "price": 29700,
+   "ru": "Ոսկյա մատանի",
+   "title": "Ոսկյա մատանի",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27842"
+  },
+  "ajurd:27843": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-18T10:48:36+00:00",
+   "hy": "Ոսկյա ջարդոն",
+   "hy_at": "2026-12-18T14:48:40+04:00",
+   "last_seen": "2026-12-18T10:48:36+00:00",
+   "msg": 1028,
+   "msg_hy": 818,
+   "posted": true,
+   "posted_at": "2026-12-18T14:48:36+04:00",
+   "posted_hy": true,
+   "price": 5400,
+   "ru": "Ոսկյա ջարդոն",
+   "title": "Ոսկյա ջարդոն",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27843"
+  },
+  "ajurd:27844": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-18T10:48:28+00:00",
+   "hy": "Ոսկյա խաչ",
+   "hy_at": "2026-12-18T14:48:32+04:00",
+   "last_seen": "2026-12-18T10:48:28+00:00",
+   "msg": 1027,
+   "msg_hy": 817,
+   "posted": true,
+   "posted_at": "2026-12-18T14:48:28+04:00",
+   "posted_hy": true,
+   "price": 22500,
+   "ru": "Ոսկյա խաչ",
+   "title": "Ոսկյա խաչ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27844"
+  },
   "ajurd:27845": {
    "active": true,
    "cat": "car",
@@ -3544,7 +3662,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27854"
   },
   "ajurd:27855": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-12-08T19:40:09+00:00",
    "hy": "Ավտոմեքենա UAZ 469 B",
@@ -3714,7 +3832,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27873"
   },
   "ajurd:27874": {
-   "active": true,
+   "active": false,
    "cat": "apartment",
    "first_seen": "2026-12-08T19:40:00+00:00",
    "hy": "Բնակարան, Տաշիր",
@@ -3920,12 +4038,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27889"
   },
   "ajurd:27890": {
-   "active": false,
+   "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-03T09:11:13+00:00",
-   "last_seen": "2026-12-03T09:11:13+00:00",
-   "posted": false,
-   "price": 452070,
-   "title": "Ոսկյա շղթա"
+   "hy": "Ոսկյա շղթա",
+   "hy_at": "2026-12-18T14:49:04+04:00",
+   "last_seen": "2026-12-18T10:49:00+00:00",
+   "msg": 1031,
+   "msg_hy": 821,
+   "posted": true,
+   "posted_at": "2026-12-18T14:49:00+04:00",
+   "posted_hy": true,
+   "price": 406863,
+   "ru": "Ոսկյա շղթա",
+   "title": "Ոսկյա շղթա",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27890"
   },
   "ajurd:27891": {
    "active": false,
@@ -6626,11 +6753,20 @@
   },
   "ardshinbank:kotayk-c8b9deefefa2": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Ձորաղբյուր, 49 տեղամաս, թիվ 5 այգետնակ",
+   "hy_at": "2026-12-18T14:49:12+04:00",
+   "last_seen": "2026-12-18T10:49:08+00:00",
+   "msg": 1032,
+   "msg_hy": 822,
+   "posted": true,
+   "posted_at": "2026-12-18T14:49:08+04:00",
+   "posted_hy": true,
    "price": 16100000,
-   "title": "Ձորաղբյուր, 49 տեղամաս, թիվ 5 այգետնակ"
+   "ru": "Дом · Котайк",
+   "title": "Ձորաղբյուր, 49 տեղամաս, թիվ 5 այգետնակ",
+   "url": "https://ardshinbank.am/Information/kotayk?lang=hy"
   },
   "ardshinbank:kotayk-d54922ff8b97": {
    "active": true,
@@ -6766,11 +6902,20 @@
   },
   "ardshinbank:lori-0985de4c14ee": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "ք.Ստեփանավան,Վիրահայոց մայրուղի թիվ 10 շենք",
+   "hy_at": "2026-12-18T14:49:28+04:00",
+   "last_seen": "2026-12-18T10:49:24+00:00",
+   "msg": 1034,
+   "msg_hy": 824,
+   "posted": true,
+   "posted_at": "2026-12-18T14:49:24+04:00",
+   "posted_hy": true,
    "price": 39400000,
-   "title": "ք.Ստեփանավան,Վիրահայոց մայրուղի թիվ 10 շենք"
+   "ru": "Коммерческая недвижимость · Степанаван (Лори)",
+   "title": "ք.Ստեփանավան,Վիրահայոց մայրուղի թիվ 10 շենք",
+   "url": "https://ardshinbank.am/Information/lori?lang=hy"
   },
   "ardshinbank:lori-23616b415244": {
    "active": true,
@@ -9132,7 +9277,7 @@
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:gold-ԱԴԲ-19.26-19.26": {
-   "active": true,
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-12-16T15:38:12+00:00",
    "hy": "Ոսկյա զարդերի աճուրդ (լոտեր՝ 69) — վաճառվում են առանձին",
@@ -9319,7 +9464,7 @@
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:gold-ԱՑԲ-1-5": {
-   "active": true,
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-12-17T17:25:20+00:00",
    "hy": "Ոսկյա զարդերի աճուրդ (լոտեր՝ 5) — վաճառվում են առանձին",
@@ -9352,7 +9497,7 @@
    "title": "Аукцион золотых украшений (лотов: 21) — продаются по отдельности"
   },
   "borsa:gold-ԿՎԲ-26.12-26.12": {
-   "active": true,
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-12-17T17:25:28+00:00",
    "hy": "Ոսկյա զարդերի աճուրդ (լոտեր՝ 30) — վաճառվում են առանձին",
@@ -9858,17 +10003,17 @@
   "borsa:realty-ԱԲ- Բ 21/2-28b6bf0e72": {
    "active": true,
    "cat": "land",
-   "drop": 10,
-   "drop_at": "2026-12-17T15:14:10+04:00",
+   "drop": 6,
+   "drop_at": "2026-12-18T14:47:54+04:00",
    "first_seen": "2026-10-22T20:30:22+00:00",
    "hy": "Պարիսպ, մակերեսը՝ 4.71 ք.մ., /7.06 խ.մ./ և 0.01544 հա մակերեսով հողամաս:",
-   "hy_at": "2026-12-17T15:14:14+04:00",
-   "last_seen": "2026-12-17T11:14:10+00:00",
-   "msg": 978,
-   "msg_hy": 768,
+   "hy_at": "2026-12-18T14:47:58+04:00",
+   "last_seen": "2026-12-18T10:47:54+00:00",
+   "msg": 1023,
+   "msg_hy": 813,
    "posted": true,
    "posted_hy": true,
-   "price": 6377292,
+   "price": 6000000,
    "ru": "Участок 154 м² · Котайк",
    "title": "Պարիսպ, մակերեսը՝ 4.71 ք.մ., /7.06 խ.մ./ և 0.01544 հա մակերեսով հողամաս:",
    "url": "https://borsa.am/lots/realty.html?lang=hy"
@@ -11528,20 +11673,20 @@
    "url": "https://borsa.am/lots/transport.html?lang=hy"
   },
   "borsa:transport-ԱՄ 114-4208b439d8": {
-   "active": false,
+   "active": true,
    "cat": "car",
-   "drop": 20,
-   "drop_at": "2026-12-16T19:37:23+04:00",
+   "drop": 36,
+   "drop_at": "2026-12-18T14:48:02+04:00",
    "first_seen": "2026-12-09T18:03:31+00:00",
    "hy": "OPEl ZAFiRA 1,8 L Պետ. համար 36 CL 775 Տարեթիվ 2004 VIN W0L0TGF7752000209 գույնը մուգ կանա",
-   "hy_at": "2026-12-16T19:37:27+04:00",
-   "last_seen": "2026-12-16T15:37:23+00:00",
-   "msg": 952,
-   "msg_hy": 742,
+   "hy_at": "2026-12-18T14:48:06+04:00",
+   "last_seen": "2026-12-18T10:48:02+00:00",
+   "msg": 1024,
+   "msg_hy": 814,
    "posted": true,
    "posted_at": "2026-12-09T22:03:31+04:00",
    "posted_hy": true,
-   "price": 737280,
+   "price": 471859,
    "ru": "OPEl ZAFiRA 1",
    "title": "OPEl ZAFiRA 1,8 L Պետ. համար 36 CL 775 Տարեթիվ 2004 VIN W0L0TGF7752000209 գույնը մուգ կանաչ մարգարիտ ունիվերսալ",
    "url": "https://borsa.am/lots/transport.html?lang=hy"
@@ -11609,18 +11754,18 @@
   "borsa:transport-ԳԿՎ 26/05-803673a2b9": {
    "active": true,
    "cat": "car",
-   "drop": 11,
-   "drop_at": "2026-12-08T23:39:04+04:00",
+   "drop": 12,
+   "drop_at": "2026-12-18T14:48:10+04:00",
    "first_seen": "2026-11-17T13:34:59+00:00",
    "hy": "BMW 325 I",
-   "hy_at": "2026-12-08T23:39:08+04:00",
-   "last_seen": "2026-12-08T19:39:04+00:00",
-   "msg": 792,
-   "msg_hy": 558,
+   "hy_at": "2026-12-18T14:48:14+04:00",
+   "last_seen": "2026-12-18T10:48:10+00:00",
+   "msg": 1025,
+   "msg_hy": 815,
    "posted": true,
    "posted_at": "2026-11-17T17:34:59+04:00",
    "posted_hy": true,
-   "price": 1640000,
+   "price": 1435000,
    "ru": "BMW 325 I · 2006 г.",
    "title": "BMW 325 I",
    "url": "https://borsa.am/lots/transport.html?lang=hy"
@@ -13438,5 +13583,5 @@
   "results_week": "2026-W50",
   "results_week_hy": "2026-W50"
  },
- "updated": "2026-12-17T21:31:29+00:00"
+ "updated": "2026-12-18T10:49:28+00:00"
 }
