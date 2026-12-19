@@ -1990,12 +1990,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27658"
   },
   "ajurd:27659": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
-   "price": 637790,
-   "title": "Ավտոմեքենա OPEL VECTRA 2.1 I"
+   "hy": "Ավտոմեքենա OPEL VECTRA 2.1 I",
+   "hy_at": "2026-12-19T14:17:32+04:00",
+   "last_seen": "2026-12-19T10:17:28+00:00",
+   "msg": 1055,
+   "msg_hy": 845,
+   "posted": true,
+   "posted_at": "2026-12-19T14:17:28+04:00",
+   "posted_hy": true,
+   "price": 516610,
+   "ru": "OPEL VECTRA 2.1 I · 1997 г.",
+   "title": "Ավտոմեքենա OPEL VECTRA 2.1 I",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27659"
   },
   "ajurd:27660": {
    "active": false,
@@ -5401,11 +5410,20 @@
   },
   "ardshinbank:aragatsotn-01c359087ead": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Արագածոտնի մարզ, համայնք Օհանավան,հողամաս",
+   "hy_at": "2026-12-19T14:17:49+04:00",
+   "last_seen": "2026-12-19T10:17:45+00:00",
+   "msg": 1057,
+   "msg_hy": 847,
+   "posted": true,
+   "posted_at": "2026-12-19T14:17:45+04:00",
+   "posted_hy": true,
    "price": 3000000,
-   "title": "Արագածոտնի մարզ, համայնք Օհանավան,հողամաս"
+   "ru": "Участок · Оганаван (Арагацотн)",
+   "title": "Արագածոտնի մարզ, համայնք Օհանավան,հողամաս",
+   "url": "https://ardshinbank.am/Information/aragatsotn?lang=hy"
   },
   "ardshinbank:aragatsotn-0261451da349": {
    "active": true,
@@ -7527,11 +7545,20 @@
   },
   "ardshinbank:shirak-4f22fff242ed": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "ք. Գյումրի Ղուկասյան փողոց թիվ 18 բնակելի տուն",
+   "hy_at": "2026-12-19T14:17:23+04:00",
+   "last_seen": "2026-12-19T10:17:19+00:00",
+   "msg": 1054,
+   "msg_hy": 844,
+   "posted": true,
+   "posted_at": "2026-12-19T14:17:19+04:00",
+   "posted_hy": true,
    "price": 16400000,
-   "title": "ք. Գյումրի Ղուկասյան փողոց թիվ 18 բնակելի տուն"
+   "ru": "Дом · Ширак",
+   "title": "ք. Գյումրի Ղուկասյան փողոց թիվ 18 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/shirak?lang=hy"
   },
   "ardshinbank:shirak-708c95f78af8": {
    "active": true,
@@ -10824,12 +10851,21 @@
    "title": "Հողամաս, մակերեսը՝ 1,5018 հա:"
   },
   "borsa:realty-ԱՄԻՕ-24/23-d56a289a71": {
-   "active": false,
+   "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Ավտոտեխսպասարկման կայան, մակերեսը՝ 264,2 ք․մ․ և 0,14847 հա հողամաս՝ վարձակալության իրավուն",
+   "hy_at": "2026-12-19T14:17:40+04:00",
+   "last_seen": "2026-12-19T10:17:36+00:00",
+   "msg": 1056,
+   "msg_hy": 846,
+   "posted": true,
+   "posted_at": "2026-12-19T14:17:36+04:00",
+   "posted_hy": true,
    "price": 46650000,
-   "title": "Ավտոտեխսպասարկման կայան, մակերեսը՝ 264,2 ք․մ․ և 0,14847 հա հողամաս՝ վարձակալության իրավունքով (ժամկետը՝ մինչև 01․03․2025"
+   "ru": "Коммерческая недвижимость 264,2 м², участок 1 485 м² · Ереван, Эребуни",
+   "title": "Ավտոտեխսպասարկման կայան, մակերեսը՝ 264,2 ք․մ․ և 0,14847 հա հողամաս՝ վարձակալության իրավունքով (ժամկետը՝ մինչև 01․03․2025",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱՄԻՕ-25/03-cf61e8fadf": {
    "active": true,
@@ -13720,8 +13756,11 @@
  "meta": {
   "digest_week": "2026-W50",
   "digest_week_hy": "2026-W50",
-  "results_week": "2026-W50",
-  "results_week_hy": "2026-W50"
+  "results_msg_cars_hy": 849,
+  "results_msg_cars_ru": 1058,
+  "results_msg_flats_hy": 848,
+  "results_week": "2026-W51",
+  "results_week_hy": "2026-W51"
  },
- "updated": "2026-12-18T21:22:12+00:00"
+ "updated": "2026-12-19T10:18:02+00:00"
 }
