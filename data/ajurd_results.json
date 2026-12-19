@@ -13638,11 +13638,11 @@
   "27356": {
    "appraisal": 700000,
    "area": null,
-   "bids": 0,
+   "bids": 3,
    "category": "car",
    "city": "",
    "community": "",
-   "current": 267846,
+   "current": 271846,
    "end": "21.12.2026 15:00",
    "last_seen": "2026-12-19",
    "round": 8,

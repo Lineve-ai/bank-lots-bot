@@ -939,11 +939,20 @@
   },
   "ajurd:27128": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-18T10:47:50+00:00",
-   "last_seen": "2026-12-18T10:47:50+00:00",
-   "posted": false,
+   "hy": "Ոսկյա շղթա",
+   "hy_at": "2026-12-19T19:38:37+04:00",
+   "last_seen": "2026-12-19T15:38:33+00:00",
+   "msg": 1059,
+   "msg_hy": 850,
+   "posted": true,
+   "posted_at": "2026-12-19T19:38:33+04:00",
+   "posted_hy": true,
    "price": 611250,
-   "title": "Ոսկյա շղթա"
+   "ru": "Ոսկյա շղթա",
+   "title": "Ոսկյա շղթա",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27128"
   },
   "ajurd:27129": {
    "active": true,
@@ -3442,11 +3451,20 @@
   },
   "ajurd:27835": {
    "active": true,
+   "cat": "car",
    "first_seen": "2026-12-11T21:02:33+00:00",
-   "last_seen": "2026-12-11T21:02:33+00:00",
-   "posted": false,
+   "hy": "Ավտոմեքենա VAZ 21063",
+   "hy_at": "2026-12-19T19:38:53+04:00",
+   "last_seen": "2026-12-19T15:38:49+00:00",
+   "msg": 1061,
+   "msg_hy": 852,
+   "posted": true,
+   "posted_at": "2026-12-19T19:38:49+04:00",
+   "posted_hy": true,
    "price": 536000,
-   "title": "Ավտոմեքենա VAZ 21063"
+   "ru": "VAZ 21063 · 1988 г.",
+   "title": "Ավտոմեքենա VAZ 21063",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27835"
   },
   "ajurd:27836": {
    "active": true,
@@ -6407,11 +6425,20 @@
   },
   "ardshinbank:gegharkunik-683a2c485c9a": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Սևան ք. Ազատության փողոց 11 բնակելի տուն",
+   "hy_at": "2026-12-19T19:38:44+04:00",
+   "last_seen": "2026-12-19T15:38:41+00:00",
+   "msg": 1060,
+   "msg_hy": 851,
+   "posted": true,
+   "posted_at": "2026-12-19T19:38:41+04:00",
+   "posted_hy": true,
    "price": 16800000,
-   "title": "Սևան ք. Ազատության փողոց 11 բնակելի տուն"
+   "ru": "Дом · Севан (Гегаркуник)",
+   "title": "Սևան ք. Ազատության փողոց 11 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/gegharkunik?lang=hy"
   },
   "ardshinbank:gegharkunik-7647fecae819": {
    "active": false,
@@ -10976,12 +11003,21 @@
    "title": "Առևտրի սրահ, մակերեսը՝ 216 ք․մ., 32,9 ք․մ․ ինքնակամ կառույց, 32,9 ք․մ․ ինքնակամ հողամաս և 0,02615 հա հողամաս (հողամասը ը"
   },
   "borsa:realty-ԱՄԻՕ-25/16-a364e27b11": {
-   "active": false,
+   "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Տարածք, մակերեսը՝ 99.6 ք․մ.:",
+   "hy_at": "2026-12-19T19:39:01+04:00",
+   "last_seen": "2026-12-19T15:38:57+00:00",
+   "msg": 1062,
+   "msg_hy": 853,
+   "posted": true,
+   "posted_at": "2026-12-19T19:38:57+04:00",
+   "posted_hy": true,
    "price": 46900000,
-   "title": "Տարածք, մակերեսը՝ 99.6 ք․մ.:"
+   "ru": "Коммерческая недвижимость 99,6 м² · Ереван, Нор Норк",
+   "title": "Տարածք, մակերեսը՝ 99.6 ք․մ.:",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱՄԻՕ-25/16-b13599ae4c": {
    "active": false,
@@ -13762,5 +13798,5 @@
   "results_week": "2026-W51",
   "results_week_hy": "2026-W51"
  },
- "updated": "2026-12-19T10:18:02+00:00"
+ "updated": "2026-12-19T15:39:01+00:00"
 }
