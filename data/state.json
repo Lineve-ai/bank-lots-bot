@@ -956,11 +956,20 @@
   },
   "ajurd:27129": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-18T10:47:50+00:00",
-   "last_seen": "2026-12-18T10:47:50+00:00",
-   "posted": false,
+   "hy": "Ոսկյա շղթա",
+   "hy_at": "2026-12-20T00:01:18+04:00",
+   "last_seen": "2026-12-19T20:01:14+00:00",
+   "msg": 1064,
+   "msg_hy": 855,
+   "posted": true,
+   "posted_at": "2026-12-20T00:01:14+04:00",
+   "posted_hy": true,
    "price": 683250,
-   "title": "Ոսկյա շղթա"
+   "ru": "Ոսկյա շղթա",
+   "title": "Ոսկյա շղթա",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27129"
   },
   "ajurd:27136": {
    "active": false,
@@ -1135,12 +1144,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27227"
   },
   "ajurd:27242": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
-   "price": 707880,
-   "title": "Ավտոմեքենա NISSAN FUGA 3.5"
+   "hy": "Ավտոմեքենա NISSAN FUGA 3.5",
+   "hy_at": "2026-12-20T00:01:34+04:00",
+   "last_seen": "2026-12-19T20:01:30+00:00",
+   "msg": 1066,
+   "msg_hy": 857,
+   "posted": true,
+   "posted_at": "2026-12-20T00:01:30+04:00",
+   "posted_hy": true,
+   "price": 573383,
+   "ru": "NISSAN FUGA 3.5 · 2005 г.",
+   "title": "Ավտոմեքենա NISSAN FUGA 3.5",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27242"
   },
   "ajurd:27270": {
    "active": false,
@@ -6291,11 +6309,20 @@
   },
   "ardshinbank:armavir-d816dc16a5de": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Արմավիրի մարզ, գ. Ջանֆիդա 0.999 հա",
+   "hy_at": "2026-12-20T00:01:10+04:00",
+   "last_seen": "2026-12-19T20:01:06+00:00",
+   "msg": 1063,
+   "msg_hy": 854,
+   "posted": true,
+   "posted_at": "2026-12-20T00:01:06+04:00",
+   "posted_hy": true,
    "price": 3000000,
-   "title": "Արմավիրի մարզ, գ. Ջանֆիդա 0.999 հա"
+   "ru": "Участок 999 га · с. Джанфида (Армавир)",
+   "title": "Արմավիրի մարզ, գ. Ջանֆիդա 0.999 հա",
+   "url": "https://ardshinbank.am/Information/armavir?lang=hy"
   },
   "ardshinbank:armavir-e55a3f080314": {
    "active": true,
@@ -7749,11 +7776,20 @@
   },
   "ardshinbank:shirak-f0a82e718911": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Մարզ Շիրակ, համայնք Արթիկ ք. Շահումյան փողոց 25/2 բնակելի տուն",
+   "hy_at": "2026-12-20T00:01:26+04:00",
+   "last_seen": "2026-12-19T20:01:22+00:00",
+   "msg": 1065,
+   "msg_hy": 856,
+   "posted": true,
+   "posted_at": "2026-12-20T00:01:22+04:00",
+   "posted_hy": true,
    "price": 16900000,
-   "title": "Մարզ Շիրակ, համայնք Արթիկ ք. Շահումյան փողոց 25/2 բնակելի տուն"
+   "ru": "Дом · Артик (Ширак)",
+   "title": "Մարզ Շիրակ, համայնք Արթիկ ք. Շահումյան փողոց 25/2 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/shirak?lang=hy"
   },
   "ardshinbank:shirak-f18c4fc48ed2": {
    "active": true,
@@ -13798,5 +13834,5 @@
   "results_week": "2026-W51",
   "results_week_hy": "2026-W51"
  },
- "updated": "2026-12-19T15:39:01+00:00"
+ "updated": "2026-12-19T20:01:34+00:00"
 }
