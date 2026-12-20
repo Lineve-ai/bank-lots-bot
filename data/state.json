@@ -3523,12 +3523,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27837"
   },
   "ajurd:27838": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-30T15:38:02+00:00",
-   "last_seen": "2026-11-30T15:38:02+00:00",
-   "posted": false,
-   "price": 640000,
-   "title": "Ավտոմեքենա VAZ 21154-110-20"
+   "hy": "Ավտոմեքենա VAZ 21154-110-20",
+   "hy_at": "2026-12-20T14:24:57+04:00",
+   "last_seen": "2026-12-20T10:24:53+00:00",
+   "msg": 1078,
+   "msg_hy": 869,
+   "posted": true,
+   "posted_at": "2026-12-20T14:24:53+04:00",
+   "posted_hy": true,
+   "price": 576000,
+   "ru": "VAZ 21154-110-20 · 2007 г.",
+   "title": "Ավտոմեքենա VAZ 21154-110-20",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27838"
   },
   "ajurd:27839": {
    "active": false,
@@ -7574,11 +7583,20 @@
   },
   "ardshinbank:shirak-44e703311a68": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "ք. Գյումրի Հ. Սարգսյան փողոց 2-րդ անցում թիվ 25 բնակելի տուն",
+   "hy_at": "2026-12-20T14:24:47+04:00",
+   "last_seen": "2026-12-20T10:24:44+00:00",
+   "msg": 1077,
+   "msg_hy": 868,
+   "posted": true,
+   "posted_at": "2026-12-20T14:24:44+04:00",
+   "posted_hy": true,
    "price": 17600000,
-   "title": "ք. Գյումրի Հ. Սարգսյան փողոց 2-րդ անցում թիվ 25 բնակելի տուն"
+   "ru": "Дом · Гюмри (Ширак)",
+   "title": "ք. Գյումրի Հ. Սարգսյան փողոց 2-րդ անցում թիվ 25 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/shirak?lang=hy"
   },
   "ardshinbank:shirak-4d9825a82531": {
    "active": true,
@@ -10281,12 +10299,21 @@
    "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱԲ- Բ 24/09-cf80f08da0": {
-   "active": false,
+   "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Հողամաս, մակերեսը՝ 0,11406 հա:",
+   "hy_at": "2026-12-20T14:24:40+04:00",
+   "last_seen": "2026-12-20T10:24:36+00:00",
+   "msg": 1076,
+   "msg_hy": 867,
+   "posted": true,
+   "posted_at": "2026-12-20T14:24:36+04:00",
+   "posted_hy": true,
    "price": 3130000,
-   "title": "Հողամաս, մակերեսը՝ 0,11406 հա:"
+   "ru": "Участок 1 141 м² · Ачаджур (Тавуш)",
+   "title": "Հողամաս, մակերեսը՝ 0,11406 հա:",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱԲ- Բ 24/12-2cc2ddb64b": {
    "active": false,
@@ -11072,12 +11099,21 @@
    "title": "Պահեստ, մակերեսը՝ 204,9 ք․մ. և 0,02615 հա հողամաս (հողամասը ընդհանուր բաժնային սեփականություն, բաժնեմասը՝ 205/1676):"
   },
   "borsa:realty-ԱՄԻՕ-25/16-ba10a0e548": {
-   "active": false,
+   "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Տարածք, մակերեսը՝ 103,4 ք․մ.:",
+   "hy_at": "2026-12-20T14:24:32+04:00",
+   "last_seen": "2026-12-20T10:24:28+00:00",
+   "msg": 1075,
+   "msg_hy": 866,
+   "posted": true,
+   "posted_at": "2026-12-20T14:24:28+04:00",
+   "posted_hy": true,
    "price": 47900000,
-   "title": "Տարածք, մակերեսը՝ 103,4 ք․մ.:"
+   "ru": "Коммерческая недвижимость 103,4 м² · Ереван, Нор Норк",
+   "title": "Տարածք, մակերեսը՝ 103,4 ք․մ.:",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱՄԻՕ-25/16-dc15fbe84b": {
    "active": true,
@@ -13333,6 +13369,23 @@
    "title": "Аукционы золота на 20.12: аукционов — 6, лотов — 303",
    "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
+  "fastbank:gold-day-2026-12-21": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-20T10:24:20+00:00",
+   "hy": "Ոսկու աճուրդներ 21.12-ին՝ աճուրդներ — 6, լոտեր — 309",
+   "hy_at": "2026-12-20T14:24:24+04:00",
+   "last_seen": "2026-12-20T10:24:20+00:00",
+   "msg": 1067,
+   "msg_hy": 858,
+   "posted": true,
+   "posted_at": "2026-12-20T14:24:20+04:00",
+   "posted_hy": true,
+   "price": 24650,
+   "ru": "Аукционы золота на 21.12: аукционов — 6, лотов — 309",
+   "title": "Аукционы золота на 21.12: аукционов — 6, лотов — 309",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
+  },
   "grav:appartement/anastas-mikoyan": {
    "active": true,
    "cat": "apartment",
@@ -13826,13 +13879,13 @@
   }
  },
  "meta": {
-  "digest_week": "2026-W50",
-  "digest_week_hy": "2026-W50",
+  "digest_week": "2026-W51",
+  "digest_week_hy": "2026-W51",
   "results_msg_cars_hy": 849,
   "results_msg_cars_ru": 1058,
   "results_msg_flats_hy": 848,
   "results_week": "2026-W51",
   "results_week_hy": "2026-W51"
  },
- "updated": "2026-12-19T20:01:34+00:00"
+ "updated": "2026-12-20T10:25:05+00:00"
 }
