@@ -1196,12 +1196,21 @@
    "title": "Ավտոմեքենա TOYOTA RAV 4 2.0"
   },
   "ajurd:27291": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
-   "price": 803066,
-   "title": "Ավտոմեքենա OPEL ASTRA 1.8"
+   "hy": "Ավտոմեքենա OPEL ASTRA 1.8",
+   "hy_at": "2026-12-20T19:52:48+04:00",
+   "last_seen": "2026-12-20T15:52:44+00:00",
+   "msg": 1083,
+   "msg_hy": 874,
+   "posted": true,
+   "posted_at": "2026-12-20T19:52:44+04:00",
+   "posted_hy": true,
+   "price": 585435,
+   "ru": "OPEL ASTRA 1.8 · 2002 г.",
+   "title": "Ավտոմեքենա OPEL ASTRA 1.8",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27291"
   },
   "ajurd:27293": {
    "active": true,
@@ -5523,11 +5532,20 @@
   },
   "ardshinbank:aragatsotn-1d00489e6b69": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Ապարան ք. հողամաս 0.374հա",
+   "hy_at": "2026-12-20T19:52:32+04:00",
+   "last_seen": "2026-12-20T15:52:28+00:00",
+   "msg": 1081,
+   "msg_hy": 872,
+   "posted": true,
+   "posted_at": "2026-12-20T19:52:28+04:00",
+   "posted_hy": true,
    "price": 3200000,
-   "title": "համայնք Ապարան ք. հողամաս 0.374հա"
+   "ru": "Участок 374 га · Апаран (Арагацотн)",
+   "title": "համայնք Ապարան ք. հողամաս 0.374հա",
+   "url": "https://ardshinbank.am/Information/aragatsotn?lang=hy"
   },
   "ardshinbank:aragatsotn-26b8233d46e1": {
    "active": true,
@@ -6604,11 +6622,20 @@
   },
   "ardshinbank:gegharkunik-ff7e8130ba94": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Վարդենիս ք. Լեռնագործների փողոց 42 բնակելի տուն",
+   "hy_at": "2026-12-20T19:52:39+04:00",
+   "last_seen": "2026-12-20T15:52:35+00:00",
+   "msg": 1082,
+   "msg_hy": 873,
+   "posted": true,
+   "posted_at": "2026-12-20T19:52:35+04:00",
+   "posted_hy": true,
    "price": 18600000,
-   "title": "Վարդենիս ք. Լեռնագործների փողոց 42 բնակելի տուն"
+   "ru": "Дом · Варденис (Гегаркуник)",
+   "title": "Վարդենիս ք. Լեռնագործների փողոց 42 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/gegharkunik?lang=hy"
   },
   "ardshinbank:kotayk-01a6142e28b0": {
    "active": true,
@@ -10183,12 +10210,21 @@
    "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱԲ 19/9-f6fcd26aac": {
-   "active": false,
+   "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Գրասենյակ, մակերեսը`285.3 ք.մ., 46.1 ք.մ. մակերեսով աստիճան (ընդհանուր բաժնային սեփականութ",
+   "hy_at": "2026-12-20T19:52:24+04:00",
+   "last_seen": "2026-12-20T15:52:20+00:00",
+   "msg": 1080,
+   "msg_hy": 871,
+   "posted": true,
+   "posted_at": "2026-12-20T19:52:20+04:00",
+   "posted_hy": true,
    "price": 49000000,
-   "title": "Գրասենյակ, մակերեսը`285.3 ք.մ., 46.1 ք.մ. մակերեսով աստիճան (ընդհանուր բաժնային սեփականություն, բաժնեմասը՝1/3), 0.03504 "
+   "ru": "Офис 285,3 м², участок 350 м² · Ереван, Шенгавит",
+   "title": "Գրասենյակ, մակերեսը`285.3 ք.մ., 46.1 ք.մ. մակերեսով աստիճան (ընդհանուր բաժնային սեփականություն, բաժնեմասը՝1/3), 0.03504 ",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱԲ- Բ 20/15-228f39e49e": {
    "active": false,
@@ -13887,5 +13923,5 @@
   "results_week": "2026-W51",
   "results_week_hy": "2026-W51"
  },
- "updated": "2026-12-20T10:25:05+00:00"
+ "updated": "2026-12-20T15:52:48+00:00"
 }
