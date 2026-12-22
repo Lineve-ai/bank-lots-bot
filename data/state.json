@@ -4462,11 +4462,20 @@
   },
   "ajurd:27928": {
    "active": true,
+   "cat": "car",
    "first_seen": "2026-12-15T07:00:47+00:00",
-   "last_seen": "2026-12-15T07:00:47+00:00",
-   "posted": false,
+   "hy": "Ավտոմեքենա OPEL ASTRA 1.6",
+   "hy_at": "2026-12-22T15:53:37+04:00",
+   "last_seen": "2026-12-22T11:53:33+00:00",
+   "msg": 1131,
+   "msg_hy": 922,
+   "posted": true,
+   "posted_at": "2026-12-22T15:53:33+04:00",
+   "posted_hy": true,
    "price": 880000,
-   "title": "Ավտոմեքենա OPEL ASTRA 1.6"
+   "ru": "OPEL ASTRA 1.6 · 1999 г.",
+   "title": "Ավտոմեքենա OPEL ASTRA 1.6",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27928"
   },
   "ajurd:27929": {
    "active": false,
@@ -4590,11 +4599,20 @@
   },
   "ajurd:27939": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-21T21:20:04+00:00",
-   "last_seen": "2026-12-21T21:20:04+00:00",
-   "posted": false,
+   "hy": "Ոսկյա ականջօղեր",
+   "hy_at": "2026-12-22T15:53:20+04:00",
+   "last_seen": "2026-12-22T11:53:16+00:00",
+   "msg": 1129,
+   "msg_hy": 920,
+   "posted": true,
+   "posted_at": "2026-12-22T15:53:16+04:00",
+   "posted_hy": true,
    "price": 57600,
-   "title": "Ոսկյա ականջօղեր"
+   "ru": "Ոսկյա ականջօղեր",
+   "title": "Ոսկյա ականջօղեր",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27939"
   },
   "ajurd:27940": {
    "active": true,
@@ -4715,7 +4733,7 @@
    "title": "Ավտոմեքենա NISSAN TEANA 2.3"
   },
   "ajurd:27988": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "first_seen": "2026-12-22T11:19:21+00:00",
    "hy": "ԲՆԱԿԵԼԻ ՏՈՒՆ, ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ",
@@ -7492,11 +7510,20 @@
   },
   "ardshinbank:lori-4d9825a82531": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "ք. Վարդենիս, Կոմիտասի փողոց 14 բն. տուն Ծ",
+   "hy_at": "2026-12-22T15:53:12+04:00",
+   "last_seen": "2026-12-22T11:53:08+00:00",
+   "msg": 1128,
+   "msg_hy": 919,
+   "posted": true,
+   "posted_at": "2026-12-22T15:53:08+04:00",
+   "posted_hy": true,
    "price": 3325000,
-   "title": "ք. Վարդենիս, Կոմիտասի փողոց 14 բն. տուն Ծ"
+   "ru": "Участок · Варденис (Лори)",
+   "title": "ք. Վարդենիս, Կոմիտասի փողոց 14 բն. տուն Ծ",
+   "url": "https://ardshinbank.am/Information/lori?lang=hy"
   },
   "ardshinbank:lori-50f5dc019a2e": {
    "active": false,
@@ -7576,11 +7603,20 @@
   },
   "ardshinbank:lori-663085926871": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "ք. Ստեփանավան, քաղաք Ստեփանավան, Ե. Չարենցի փողոց 151 բնակելի տուն",
+   "hy_at": "2026-12-22T15:53:28+04:00",
+   "last_seen": "2026-12-22T11:53:24+00:00",
+   "msg": 1130,
+   "msg_hy": 921,
+   "posted": true,
+   "posted_at": "2026-12-22T15:53:24+04:00",
+   "posted_hy": true,
    "price": 20900000,
-   "title": "ք. Ստեփանավան, քաղաք Ստեփանավան, Ե. Չարենցի փողոց 151 բնակելի տուն"
+   "ru": "Дом · Степанаван (Лори)",
+   "title": "ք. Ստեփանավան, քաղաք Ստեփանավան, Ե. Չարենցի փողոց 151 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/lori?lang=hy"
   },
   "ardshinbank:lori-663fddc78e8e": {
    "active": true,
@@ -14348,5 +14384,5 @@
   "results_week": "2026-W51",
   "results_week_hy": "2026-W51"
  },
- "updated": "2026-12-22T11:20:17+00:00"
+ "updated": "2026-12-22T11:53:37+00:00"
 }

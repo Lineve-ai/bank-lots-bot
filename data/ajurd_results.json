@@ -15268,6 +15268,90 @@
    "round": 1,
    "start": 54112000,
    "title": "Բնակելի տուն, Արտաշատ"
+  },
+  {
+   "appraisal": 146683865,
+   "area": 437.1,
+   "bids": 0,
+   "category": "commercial",
+   "checked": "2026-12-22",
+   "city": "Երևան",
+   "community": "Շենգավիթ",
+   "current": 117347092,
+   "end": "21.12.2026 16:05",
+   "final": 117347092,
+   "id": "27904",
+   "last_seen": "2026-12-20",
+   "next_start_price": 117347092,
+   "outcome": "no_bids",
+   "raw": {
+    "bids": "0 առաջարկ",
+    "current": "117,347,092 դրամ",
+    "dates": "24-12-2026 16:05",
+    "reason": "",
+    "round": "1",
+    "start": "117,347,092 դրամ"
+   },
+   "reason": "",
+   "round": 1,
+   "start": 117347092,
+   "title": "ՇԻՆՈՒԹՅՈՒՆ, ԵՐԵՎԱՆ, ՇԵՆԳԱՎԻԹ"
+  },
+  {
+   "appraisal": 1000000,
+   "area": null,
+   "bids": 0,
+   "category": "car",
+   "checked": "2026-12-22",
+   "city": "",
+   "community": "",
+   "current": 800000,
+   "end": "21.12.2026 12:40",
+   "final": 800000,
+   "id": "27933",
+   "last_seen": "2026-12-20",
+   "next_start_price": 800000,
+   "outcome": "no_bids",
+   "raw": {
+    "bids": "0 առաջարկ",
+    "current": "800,000 դրամ",
+    "dates": "24-12-2026 12:40",
+    "reason": "",
+    "round": "1",
+    "start": "800,000 դրամ"
+   },
+   "reason": "",
+   "round": 1,
+   "start": 800000,
+   "title": "Ավտոբուս GAZ 322132-220"
+  },
+  {
+   "appraisal": 33667627,
+   "area": 246.2,
+   "bids": 0,
+   "category": "house",
+   "checked": "2026-12-22",
+   "city": "Երևան",
+   "community": "Կենտրոն",
+   "current": 26934102,
+   "end": "04.01.2027 15:01",
+   "final": 26934102,
+   "id": "27988",
+   "last_seen": "2026-12-22",
+   "next_start_price": null,
+   "outcome": "withdrawn",
+   "raw": {
+    "bids": "0 առաջարկ",
+    "current": "26,934,102 դրամ",
+    "dates": "",
+    "reason": "Կատարողական վարույթը կարճվել է",
+    "round": "1",
+    "start": "26,934,102 դրամ"
+   },
+   "reason": "Կատարողական վարույթը կարճվել է",
+   "round": 1,
+   "start": 26934102,
+   "title": "ԲՆԱԿԵԼԻ ՏՈՒՆ, ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ"
   }
  ],
  "tracking": {
@@ -16414,20 +16498,6 @@
    "start": 16991134,
    "title": "Բնակելի տուն, Աբովյան"
   },
-  "27904": {
-   "appraisal": 146683865,
-   "area": 437.1,
-   "bids": 0,
-   "category": "commercial",
-   "city": "Երևան",
-   "community": "Շենգավիթ",
-   "current": 117347092,
-   "end": "21.12.2026 16:05",
-   "last_seen": "2026-12-20",
-   "round": 1,
-   "start": 117347092,
-   "title": "ՇԻՆՈՒԹՅՈՒՆ, ԵՐԵՎԱՆ, ՇԵՆԳԱՎԻԹ"
-  },
   "27905": {
    "appraisal": 1596000,
    "area": null,
@@ -16539,20 +16609,6 @@
    "round": 1,
    "start": 1602400,
    "title": "Ավտոմեքենա CHEVROLET MALIBU 2.4"
-  },
-  "27933": {
-   "appraisal": 1000000,
-   "area": null,
-   "bids": 0,
-   "category": "car",
-   "city": "",
-   "community": "",
-   "current": 800000,
-   "end": "21.12.2026 12:40",
-   "last_seen": "2026-12-20",
-   "round": 1,
-   "start": 800000,
-   "title": "Ավտոբուս GAZ 322132-220"
   },
   "27934": {
    "appraisal": 77580000,
@@ -16739,20 +16795,6 @@
    "round": 1,
    "start": 1200000,
    "title": "Ավտոմեքենա NISSAN TEANA 2.3"
-  },
-  "27988": {
-   "appraisal": 33667627,
-   "area": 246.2,
-   "bids": 0,
-   "category": "house",
-   "city": "Երևան",
-   "community": "Կենտրոն",
-   "current": 26934102,
-   "end": "04.01.2027 15:01",
-   "last_seen": "2026-12-22",
-   "round": 1,
-   "start": 26934102,
-   "title": "ԲՆԱԿԵԼԻ ՏՈՒՆ, ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ"
   },
   "28017": {
    "appraisal": 6997848,
