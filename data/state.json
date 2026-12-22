@@ -2227,12 +2227,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27690"
   },
   "ajurd:27692": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
-   "price": 1296000,
-   "title": "Ավտոմեքենա NISSAN TEANA 2.3"
+   "hy": "Ավտոմեքենա NISSAN TEANA 2.3",
+   "hy_at": "2026-12-22T23:36:38+04:00",
+   "last_seen": "2026-12-22T19:36:34+00:00",
+   "msg": 1136,
+   "msg_hy": 927,
+   "posted": true,
+   "posted_at": "2026-12-22T23:36:34+04:00",
+   "posted_hy": true,
+   "price": 944784,
+   "ru": "NISSAN TEANA 2.3 · 2007 г.",
+   "title": "Ավտոմեքենա NISSAN TEANA 2.3",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27692"
   },
   "ajurd:27694": {
    "active": false,
@@ -4641,11 +4650,20 @@
   },
   "ajurd:27942": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-21T21:20:04+00:00",
-   "last_seen": "2026-12-21T21:20:04+00:00",
-   "posted": false,
+   "hy": "Ոսկյա կախազարդ",
+   "hy_at": "2026-12-22T23:36:22+04:00",
+   "last_seen": "2026-12-22T19:36:18+00:00",
+   "msg": 1134,
+   "msg_hy": 925,
+   "posted": true,
+   "posted_at": "2026-12-22T23:36:18+04:00",
+   "posted_hy": true,
    "price": 93600,
-   "title": "Ոսկյա կախազարդ"
+   "ru": "Ոսկյա կախազարդ",
+   "title": "Ոսկյա կախազարդ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27942"
   },
   "ajurd:27949": {
    "active": true,
@@ -7815,11 +7833,20 @@
   },
   "ardshinbank:lori-accd9c7caef1": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "ք. Ստեփանավան, Հարությունյան փողոց 7 բնակելի տուն",
+   "hy_at": "2026-12-22T23:36:30+04:00",
+   "last_seen": "2026-12-22T19:36:26+00:00",
+   "msg": 1135,
+   "msg_hy": 926,
+   "posted": true,
+   "posted_at": "2026-12-22T23:36:26+04:00",
+   "posted_hy": true,
    "price": 21400000,
-   "title": "ք. Ստեփանավան, Հարությունյան փողոց 7 բնակելի տուն"
+   "ru": "Дом · Степанаван (Лори)",
+   "title": "ք. Ստեփանավան, Հարությունյան փողոց 7 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/lori?lang=hy"
   },
   "ardshinbank:lori-b64d96990123": {
    "active": true,
@@ -8461,11 +8488,20 @@
   },
   "ardshinbank:tavush-4d9825a82531": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "ք. Վարդենիս, Կոմիտասի փողոց 14 բն. տուն Ծ",
+   "hy_at": "2026-12-22T23:36:14+04:00",
+   "last_seen": "2026-12-22T19:36:10+00:00",
+   "msg": 1133,
+   "msg_hy": 924,
+   "posted": true,
+   "posted_at": "2026-12-22T23:36:10+04:00",
+   "posted_hy": true,
    "price": 3325000,
-   "title": "ք. Վարդենիս, Կոմիտասի փողոց 14 բն. տուն Ծ"
+   "ru": "Участок · Варденис (Тавуш)",
+   "title": "ք. Վարդենիս, Կոմիտասի փողոց 14 բն. տուն Ծ",
+   "url": "https://ardshinbank.am/Information/tavush?lang=hy"
   },
   "ardshinbank:tavush-866ca1445c47": {
    "active": true,
@@ -10527,6 +10563,23 @@
    "price": 13631241,
    "ru": "Партия золотых украшений (лотов: 24) — продаётся только целиком",
    "title": "Партия золотых украшений (лотов: 24) — продаётся только целиком",
+   "url": "https://borsa.am/lots/gold.html?lang=hy"
+  },
+  "borsa:gold-ՎՏԲ-26.2288-26.2361": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-22T19:36:02+00:00",
+   "hy": "Ոսկյա զարդերի խմբաքանակ (լոտեր՝ 74) — վաճառվում է միայն ամբողջությամբ",
+   "hy_at": "2026-12-22T23:36:07+04:00",
+   "last_seen": "2026-12-22T19:36:02+00:00",
+   "msg": 1132,
+   "msg_hy": 923,
+   "posted": true,
+   "posted_at": "2026-12-22T23:36:02+04:00",
+   "posted_hy": true,
+   "price": 41609868,
+   "ru": "Партия золотых украшений (лотов: 74) — продаётся только целиком",
+   "title": "Партия золотых украшений (лотов: 74) — продаётся только целиком",
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:realty-.-05b79b6320": {
@@ -14384,5 +14437,5 @@
   "results_week": "2026-W51",
   "results_week_hy": "2026-W51"
  },
- "updated": "2026-12-22T11:53:37+00:00"
+ "updated": "2026-12-22T19:36:38+00:00"
 }
