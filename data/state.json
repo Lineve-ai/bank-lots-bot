@@ -988,6 +988,23 @@
    "title": "Ավտոմեքենա VOLKSWAGEN VENTO 1.6",
    "url": "https://www.ajurd.am/hy/lot-item?i=27136"
   },
+  "ajurd:27141": {
+   "active": true,
+   "cat": "house",
+   "first_seen": "2026-12-22T11:19:39+00:00",
+   "hy": "Բնակելի տուն, Քարինջ",
+   "hy_at": "2026-12-22T15:19:43+04:00",
+   "last_seen": "2026-12-22T11:19:39+00:00",
+   "msg": 1123,
+   "msg_hy": 914,
+   "posted": true,
+   "posted_at": "2026-12-22T15:19:39+04:00",
+   "posted_hy": true,
+   "price": 8640000,
+   "ru": "Дом 94,2 м², участок 3 370 м² · Лори",
+   "title": "Բնակելի տուն, Քարինջ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27141"
+  },
   "ajurd:27145": {
    "active": false,
    "first_seen": "2026-11-09T13:00:00+00:00",
@@ -3334,6 +3351,23 @@
    "title": "Ավտոմեքենա BYD F3 GL-I 1.5",
    "url": "https://www.ajurd.am/hy/lot-item?i=27822"
   },
+  "ajurd:27823": {
+   "active": true,
+   "cat": "house",
+   "first_seen": "2026-12-22T11:19:30+00:00",
+   "hy": "Բնակելի տուն, Աղիտու",
+   "hy_at": "2026-12-22T15:19:34+04:00",
+   "last_seen": "2026-12-22T11:19:30+00:00",
+   "msg": 1122,
+   "msg_hy": 913,
+   "posted": true,
+   "posted_at": "2026-12-22T15:19:30+04:00",
+   "posted_hy": true,
+   "price": 1079437,
+   "ru": "Дом 88,7 м², участок 2 600 м² · с. Агиту (Сюник)",
+   "title": "Բնակելի տուն, Աղիտու",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27823"
+  },
   "ajurd:27826": {
    "active": true,
    "first_seen": "2026-12-15T07:00:47+00:00",
@@ -4120,24 +4154,26 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27888"
   },
   "ajurd:27889": {
-   "active": false,
+   "active": true,
    "cat": "house",
+   "drop": 10,
+   "drop_at": "2026-12-22T15:18:46+04:00",
    "first_seen": "2026-12-07T15:33:50+00:00",
    "hy": "Բնակելի տուն, Աբովյան",
-   "hy_at": "2026-12-07T19:33:54+04:00",
-   "last_seen": "2026-12-07T15:33:50+00:00",
-   "msg": 773,
-   "msg_hy": 532,
+   "hy_at": "2026-12-22T15:18:50+04:00",
+   "last_seen": "2026-12-22T11:18:46+00:00",
+   "msg": 1117,
+   "msg_hy": 908,
    "posted": true,
    "posted_at": "2026-12-07T19:33:50+04:00",
    "posted_hy": true,
-   "price": 18879038,
+   "price": 16991134,
    "ru": "Дом 368,2 м², участок 513 м² · Абовян (Котайк)",
    "title": "Բնակելի տուն, Աբովյան",
    "url": "https://www.ajurd.am/hy/lot-item?i=27889"
   },
   "ajurd:27890": {
-   "active": true,
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-12-03T09:11:13+00:00",
    "hy": "Ոսկյա շղթա",
@@ -4154,7 +4190,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27890"
   },
   "ajurd:27891": {
-   "active": true,
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-12-03T09:11:13+00:00",
    "hy": "Ոսկյա շղթա",
@@ -4452,11 +4488,20 @@
   },
   "ajurd:27930": {
    "active": true,
+   "cat": "car",
    "first_seen": "2026-12-21T21:20:04+00:00",
-   "last_seen": "2026-12-21T21:20:04+00:00",
-   "posted": false,
+   "hy": "Ավտոմեքենա OPEL VECTRA 2․0 I",
+   "hy_at": "2026-12-22T15:20:09+04:00",
+   "last_seen": "2026-12-22T11:20:05+00:00",
+   "msg": 1126,
+   "msg_hy": 917,
+   "posted": true,
+   "posted_at": "2026-12-22T15:20:05+04:00",
+   "posted_hy": true,
    "price": 640000,
-   "title": "Ավտոմեքենա OPEL VECTRA 2․0 I"
+   "ru": "OPEL VECTRA 2․0 I · 1998 г.",
+   "title": "Ավտոմեքենա OPEL VECTRA 2․0 I",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27930"
   },
   "ajurd:27932": {
    "active": true,
@@ -4553,11 +4598,20 @@
   },
   "ajurd:27940": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-21T21:20:04+00:00",
-   "last_seen": "2026-12-21T21:20:04+00:00",
-   "posted": false,
+   "hy": "Ոսկյա ականջօղեր",
+   "hy_at": "2026-12-22T15:19:51+04:00",
+   "last_seen": "2026-12-22T11:19:47+00:00",
+   "msg": 1124,
+   "msg_hy": 915,
+   "posted": true,
+   "posted_at": "2026-12-22T15:19:47+04:00",
+   "posted_hy": true,
    "price": 28800,
-   "title": "Ոսկյա ականջօղեր"
+   "ru": "Ոսկյա ականջօղեր",
+   "title": "Ոսկյա ականջօղեր",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27940"
   },
   "ajurd:27941": {
    "active": true,
@@ -4659,6 +4713,40 @@
    "posted": false,
    "price": 1200000,
    "title": "Ավտոմեքենա NISSAN TEANA 2.3"
+  },
+  "ajurd:27988": {
+   "active": true,
+   "cat": "house",
+   "first_seen": "2026-12-22T11:19:21+00:00",
+   "hy": "ԲՆԱԿԵԼԻ ՏՈՒՆ, ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ",
+   "hy_at": "2026-12-22T15:19:25+04:00",
+   "last_seen": "2026-12-22T11:19:21+00:00",
+   "msg": 1121,
+   "msg_hy": 912,
+   "posted": true,
+   "posted_at": "2026-12-22T15:19:21+04:00",
+   "posted_hy": true,
+   "price": 26934102,
+   "ru": "Дом 246,2 м², участок 188 м² · Ереван, Кентрон",
+   "title": "ԲՆԱԿԵԼԻ ՏՈՒՆ, ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27988"
+  },
+  "ajurd:28017": {
+   "active": true,
+   "cat": "apartment",
+   "first_seen": "2026-12-22T11:19:12+00:00",
+   "hy": "Բնակարան, Արտաշատ",
+   "hy_at": "2026-12-22T15:19:16+04:00",
+   "last_seen": "2026-12-22T11:19:12+00:00",
+   "msg": 1120,
+   "msg_hy": 911,
+   "posted": true,
+   "posted_at": "2026-12-22T15:19:12+04:00",
+   "posted_hy": true,
+   "price": 5598278,
+   "ru": "Квартира 74,6 м² · Арташат (Арарат)",
+   "title": "Բնակարան, Արտաշատ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=28017"
   },
   "ajurd:28019": {
    "active": true,
@@ -8452,11 +8540,20 @@
   },
   "ardshinbank:vayots-dzor-e17006e50e7d": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Ջերմուկ Ջերմուկ ք. Ձախափնյակ թաղամասի 2-րդ փողոց 7",
+   "hy_at": "2026-12-22T15:20:17+04:00",
+   "last_seen": "2026-12-22T11:20:13+00:00",
+   "msg": 1127,
+   "msg_hy": 918,
+   "posted": true,
+   "posted_at": "2026-12-22T15:20:13+04:00",
+   "posted_hy": true,
    "price": 60000000,
-   "title": "համայնք Ջերմուկ Ջերմուկ ք. Ձախափնյակ թաղամասի 2-րդ փողոց 7"
+   "ru": "Коммерческая недвижимость · Джермук (Вайоц Дзор)",
+   "title": "համայնք Ջերմուկ Ջերմուկ ք. Ձախափնյակ թաղամասի 2-րդ փողոց 7",
+   "url": "https://ardshinbank.am/Information/vayots-dzor?lang=hy"
   },
   "ardshinbank:vayots-dzor-f18c4fc48ed2": {
    "active": true,
@@ -9945,24 +10042,26 @@
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:gold-ԱՑԲ-1-5": {
-   "active": false,
+   "active": true,
    "cat": "gold",
+   "drop": 2,
+   "drop_at": "2026-12-22T15:18:38+04:00",
    "first_seen": "2026-12-17T17:25:20+00:00",
    "hy": "Ոսկյա զարդերի աճուրդ (լոտեր՝ 5) — վաճառվում են առանձին",
-   "hy_at": "2026-12-17T21:25:24+04:00",
-   "last_seen": "2026-12-17T17:25:20+00:00",
-   "msg": 1003,
-   "msg_hy": 793,
+   "hy_at": "2026-12-22T15:18:42+04:00",
+   "last_seen": "2026-12-22T11:18:38+00:00",
+   "msg": 1116,
+   "msg_hy": 907,
    "posted": true,
    "posted_at": "2026-12-17T21:25:20+04:00",
    "posted_hy": true,
-   "price": 139440,
+   "price": 137200,
    "ru": "Аукцион золотых украшений (лотов: 5) — продаются по отдельности",
    "title": "Аукцион золотых украшений (лотов: 5) — продаются по отдельности",
    "url": "https://borsa.am/lots/gold.html?lang=hy"
   },
   "borsa:gold-ԱՑԲ-1-6": {
-   "active": true,
+   "active": false,
    "cat": "gold",
    "first_seen": "2026-12-18T16:58:24+00:00",
    "hy": "Ոսկյա զարդերի աճուրդ (լոտեր՝ 13) — վաճառվում են առանձին",
@@ -10508,7 +10607,7 @@
    "title": "Ավազի հանք իր 12 միավոր հողակտորներով՝ վաճառքը որպես մեկ համալիր."
   },
   "borsa:realty-ԱԲ- Բ 21/2-28b6bf0e72": {
-   "active": true,
+   "active": false,
    "cat": "land",
    "drop": 6,
    "drop_at": "2026-12-18T14:47:54+04:00",
@@ -10803,12 +10902,21 @@
    "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱԲ- Բ 26/08-7f632f1aa8": {
-   "active": false,
+   "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Բնակելի տուն, մակերեսը՝ 382,54 ք․մ., 43,48 ք․մ․ անասնաշենք և 0,08 հա հողամաս։",
+   "hy_at": "2026-12-22T15:19:59+04:00",
+   "last_seen": "2026-12-22T11:19:55+00:00",
+   "msg": 1125,
+   "msg_hy": 916,
+   "posted": true,
+   "posted_at": "2026-12-22T15:19:55+04:00",
+   "posted_hy": true,
    "price": 20700000,
-   "title": "Բնակելի տուն, մակերեսը՝ 382,54 ք․մ., 43,48 ք․մ․ անասնաշենք և 0,08 հա հողամաս։"
+   "ru": "Дом 382,5 м², участок 800 м² · Вайк (Вайоц Дзор)",
+   "title": "Բնակելի տուն, մակերեսը՝ 382,54 ք․մ., 43,48 ք․մ․ անասնաշենք և 0,08 հա հողամաս։",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱԲ- Բ 26/08-b5f6269ffe": {
    "active": true,
@@ -10935,8 +11043,25 @@
    "title": "Բնակարան, մակերեսը՝67,5 ք․մ.։",
    "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
-  "borsa:realty-ԱԲ- Բ 26/16-f44d90e3ad": {
+  "borsa:realty-ԱԲ- Բ 26/16-e76d243e22": {
    "active": true,
+   "cat": "apartment",
+   "first_seen": "2026-12-22T11:19:02+00:00",
+   "hy": "Կառուցվող բազմաբնակարան շենքի, 3Ե մասնաշենք թիվ 24 բնակարան, մակերեսը՝ 76,42 ք․մ.:",
+   "hy_at": "2026-12-22T15:19:06+04:00",
+   "last_seen": "2026-12-22T11:19:02+00:00",
+   "msg": 1119,
+   "msg_hy": 910,
+   "posted": true,
+   "posted_at": "2026-12-22T15:19:02+04:00",
+   "posted_hy": true,
+   "price": 35000000,
+   "ru": "Квартира 76,4 м² · с. Ариндж (Котайк)",
+   "title": "Կառուցվող բազմաբնակարան շենքի, 3Ե մասնաշենք թիվ 24 բնակարան, մակերեսը՝ 76,42 ք․մ.:",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
+  },
+  "borsa:realty-ԱԲ- Բ 26/16-f44d90e3ad": {
+   "active": false,
    "cat": "apartment",
    "first_seen": "2026-12-16T15:37:56+00:00",
    "hy": "Բնակարան, մակերեսը՝ 76,42 ք․մ., կառուցվող բազմաբնակարան շենքի, 3Ե մասնաշենք թիվ 24 բնակարա",
@@ -10993,6 +11118,23 @@
    "price": 27000000,
    "ru": "Коммерческая недвижимость 68,9 м² · Ереван, Арабкир",
    "title": "Տարածք, մակերեսը՝ 68,9 ք․մ:",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
+  },
+  "borsa:realty-ԱԽԿ 26/1-3cedcef990": {
+   "active": true,
+   "cat": "house",
+   "first_seen": "2026-12-22T11:18:54+00:00",
+   "hy": "Բնակելի տուն, մակերեսը`200,7 ք.մ., 28 ք․մ․ օժ․ շինություն և 0,13806 հա հողամաս:",
+   "hy_at": "2026-12-22T15:18:58+04:00",
+   "last_seen": "2026-12-22T11:18:54+00:00",
+   "msg": 1118,
+   "msg_hy": 909,
+   "posted": true,
+   "posted_at": "2026-12-22T15:18:54+04:00",
+   "posted_hy": true,
+   "price": 59700000,
+   "ru": "Дом 200,7 м², участок 1 381 м² · Ереван, Шенгавит",
+   "title": "Բնակելի տուն, մակերեսը`200,7 ք.մ., 28 ք․մ․ օժ․ շինություն և 0,13806 հա հողամաս:",
    "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱՄԻՕ-23/30-b2417969c3": {
@@ -12325,18 +12467,18 @@
   "borsa:transport-ԳԿՎ 26/06-22fc7fd158": {
    "active": true,
    "cat": "car",
-   "drop": 10,
-   "drop_at": "2026-12-12T01:02:53+04:00",
+   "drop": 11,
+   "drop_at": "2026-12-22T15:18:30+04:00",
    "first_seen": "2026-11-27T00:43:36+00:00",
    "hy": "MERCEDES BENZ CLA 250",
-   "hy_at": "2026-12-12T01:02:57+04:00",
-   "last_seen": "2026-12-11T21:02:53+00:00",
-   "msg": 848,
-   "msg_hy": 614,
+   "hy_at": "2026-12-22T15:18:34+04:00",
+   "last_seen": "2026-12-22T11:18:30+00:00",
+   "msg": 1115,
+   "msg_hy": 906,
    "posted": true,
    "posted_at": "2026-11-27T04:43:36+04:00",
    "posted_hy": true,
-   "price": 4248000,
+   "price": 3776000,
    "ru": "MERCEDES BENZ CLA 250 · 2017 г.",
    "title": "MERCEDES BENZ CLA 250",
    "url": "https://borsa.am/lots/transport.html?lang=hy"
@@ -14206,5 +14348,5 @@
   "results_week": "2026-W51",
   "results_week_hy": "2026-W51"
  },
- "updated": "2026-12-21T21:21:43+00:00"
+ "updated": "2026-12-22T11:20:17+00:00"
 }
