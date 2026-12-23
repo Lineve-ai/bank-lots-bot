@@ -4781,11 +4781,20 @@
   },
   "ajurd:27987": {
    "active": true,
+   "cat": "car",
    "first_seen": "2026-12-21T21:20:04+00:00",
-   "last_seen": "2026-12-21T21:20:04+00:00",
-   "posted": false,
+   "hy": "Ավտոմեքենա NISSAN TEANA 2.3",
+   "hy_at": "2026-12-24T03:56:22+04:00",
+   "last_seen": "2026-12-23T23:56:18+00:00",
+   "msg": 1177,
+   "msg_hy": 968,
+   "posted": true,
+   "posted_at": "2026-12-24T03:56:18+04:00",
+   "posted_hy": true,
    "price": 1200000,
-   "title": "Ավտոմեքենա NISSAN TEANA 2.3"
+   "ru": "NISSAN TEANA 2.3 · 2004 г.",
+   "title": "Ավտոմեքենա NISSAN TEANA 2.3",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27987"
   },
   "ajurd:27988": {
    "active": false,
@@ -6670,11 +6679,20 @@
   },
   "ardshinbank:armavir-608037070330": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Մարզ Արմավիր, համայնք Լուկաշին Արամի փողոց 2",
+   "hy_at": "2026-12-24T03:56:30+04:00",
+   "last_seen": "2026-12-23T23:56:26+00:00",
+   "msg": 1178,
+   "msg_hy": 969,
+   "posted": true,
+   "posted_at": "2026-12-24T03:56:26+04:00",
+   "posted_hy": true,
    "price": 64000000,
-   "title": "Մարզ Արմավիր, համայնք Լուկաշին Արամի փողոց 2"
+   "ru": "Коммерческая недвижимость · Лукашин (Армавир)",
+   "title": "Մարզ Արմավիր, համայնք Լուկաշին Արամի փողոց 2",
+   "url": "https://ardshinbank.am/Information/armavir?lang=hy"
   },
   "ardshinbank:armavir-8b55116d0eca": {
    "active": true,
@@ -7500,11 +7518,20 @@
   },
   "ardshinbank:lori-030271912332": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "ք. Ստեփանավան Կոմիտասի փողոց 13 բնակելի տուն",
+   "hy_at": "2026-12-24T03:56:13+04:00",
+   "last_seen": "2026-12-23T23:56:09+00:00",
+   "msg": 1176,
+   "msg_hy": 967,
+   "posted": true,
+   "posted_at": "2026-12-24T03:56:09+04:00",
+   "posted_hy": true,
    "price": 23100000,
-   "title": "ք. Ստեփանավան Կոմիտասի փողոց 13 բնակելի տուն"
+   "ru": "Дом · Лори",
+   "title": "ք. Ստեփանավան Կոմիտասի փողոց 13 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/lori?lang=hy"
   },
   "ardshinbank:lori-08bc1cd21a97": {
    "active": true,
@@ -12181,12 +12208,21 @@
    "title": "Բնակարան, մակերեսը՝ 259.38 ք.մ.:"
   },
   "borsa:realty-ՀԲԲ- Բ23/08-be7a25a621": {
-   "active": false,
+   "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Ավտոտնակ, մակերեսը՝ 19,8 ք.մ. և 0,0023 հա հողամաս, իրավունքը՝ վարձակալություն /հողամասի վա",
+   "hy_at": "2026-12-24T03:56:38+04:00",
+   "last_seen": "2026-12-23T23:56:34+00:00",
+   "msg": 1179,
+   "msg_hy": 970,
+   "posted": true,
+   "posted_at": "2026-12-24T03:56:34+04:00",
+   "posted_hy": true,
    "price": 3330000,
-   "title": "Ավտոտնակ, մակերեսը՝ 19,8 ք.մ. և 0,0023 հա հողամաս, իրավունքը՝ վարձակալություն /հողամասի վարձակալության պայմանագիրը գործո"
+   "ru": "Участок 23 м² · Ереван, Арабкир",
+   "title": "Ավտոտնակ, մակերեսը՝ 19,8 ք.մ. և 0,0023 հա հողամաս, իրավունքը՝ վարձակալություն /հողամասի վարձակալության պայմանագիրը գործո",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ՀԲԲ- Բ23/09-290b848cc9": {
    "active": true,
@@ -14152,6 +14188,23 @@
    "title": "Аукционы золота на 24.12: аукционов — 6, лотов — 270",
    "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
+  "fastbank:gold-day-2026-12-25": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-23T23:56:01+00:00",
+   "hy": "Ոսկու աճուրդներ 25.12-ին՝ աճուրդներ — 6, լոտեր — 303",
+   "hy_at": "2026-12-24T03:56:05+04:00",
+   "last_seen": "2026-12-23T23:56:01+00:00",
+   "msg": 1168,
+   "msg_hy": 959,
+   "posted": true,
+   "posted_at": "2026-12-24T03:56:01+04:00",
+   "posted_hy": true,
+   "price": 7050,
+   "ru": "Аукционы золота на 25.12: аукционов — 6, лотов — 303",
+   "title": "Аукционы золота на 25.12: аукционов — 6, лотов — 303",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
+  },
   "grav:appartement/anastas-mikoyan": {
    "active": true,
    "cat": "apartment",
@@ -14653,5 +14706,5 @@
   "results_week": "2026-W51",
   "results_week_hy": "2026-W51"
  },
- "updated": "2026-12-23T19:16:32+00:00"
+ "updated": "2026-12-23T23:56:38+00:00"
 }
