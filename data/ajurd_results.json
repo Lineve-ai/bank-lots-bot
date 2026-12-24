@@ -17412,6 +17412,20 @@
    "start": 745200,
    "title": "Ավտոմեքենա OPEL ASTRA 1.6 I"
   },
+  "27880": {
+   "appraisal": null,
+   "area": 69.4,
+   "bids": 0,
+   "category": "apartment",
+   "city": "Երևան",
+   "community": "Արաբկիր",
+   "current": 46861875,
+   "end": "04.01.2027 15:53",
+   "last_seen": "2026-12-24",
+   "round": 2,
+   "start": 46861875,
+   "title": "ԲՆԱԿԱՐԱՆ, ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ"
+  },
   "27884": {
    "appraisal": 500000,
    "area": null,
@@ -17467,6 +17481,20 @@
    "round": 2,
    "start": 48700800,
    "title": "Բնակելի տուն, Արտաշատ"
+  },
+  "27904": {
+   "appraisal": 146683865,
+   "area": 437.1,
+   "bids": 0,
+   "category": "commercial",
+   "city": "Երևան",
+   "community": "Շենգավիթ",
+   "current": 105612383,
+   "end": "04.01.2027 16:05",
+   "last_seen": "2026-12-24",
+   "round": 2,
+   "start": 105612383,
+   "title": "ՇԻՆՈՒԹՅՈՒՆ, ԵՐԵՎԱՆ, ՇԵՆԳԱՎԻԹ"
   },
   "27905": {
    "appraisal": 1596000,
