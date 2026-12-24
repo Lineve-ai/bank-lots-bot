@@ -532,20 +532,20 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=26885"
   },
   "ajurd:26892": {
-   "active": false,
+   "active": true,
    "cat": "house",
    "drop": 10,
-   "drop_at": "2026-12-10T23:53:15+04:00",
+   "drop_at": "2026-12-25T03:43:12+04:00",
    "first_seen": "2026-11-12T12:53:47+00:00",
    "hy": "Բնակելի տուն, Սարիգյուղ",
-   "hy_at": "2026-12-10T23:53:19+04:00",
-   "last_seen": "2026-12-10T19:53:15+00:00",
-   "msg": 837,
-   "msg_hy": 603,
+   "hy_at": "2026-12-25T03:43:17+04:00",
+   "last_seen": "2026-12-24T23:43:12+00:00",
+   "msg": 1217,
+   "msg_hy": 1008,
    "posted": true,
    "posted_at": "2026-11-13T00:56:39+04:00",
    "posted_hy": true,
-   "price": 1077116,
+   "price": 969404,
    "ru": "Дом 154,6 м², участок 736 м² · Саригюг (Тавуш)",
    "title": "Բնակելի տուն, Սարիգյուղ",
    "url": "https://www.ajurd.am/hy/lot-item?i=26892"
@@ -1117,12 +1117,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27200"
   },
   "ajurd:27208": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
-   "price": 779447,
-   "title": "Ավտոմեքենա MERCEDES-BENZ C 180"
+   "hy": "Ավտոմեքենա MERCEDES-BENZ C 180",
+   "hy_at": "2026-12-25T03:44:15+04:00",
+   "last_seen": "2026-12-24T23:44:11+00:00",
+   "msg": 1231,
+   "msg_hy": 1022,
+   "posted": true,
+   "posted_at": "2026-12-25T03:44:11+04:00",
+   "posted_hy": true,
+   "price": 568217,
+   "ru": "MERCEDES-BENZ C 180 · 1998 г.",
+   "title": "Ավտոմեքենա MERCEDES-BENZ C 180",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27208"
   },
   "ajurd:27225": {
    "active": true,
@@ -1445,20 +1454,20 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27418"
   },
   "ajurd:27425": {
-   "active": false,
+   "active": true,
    "cat": "house",
    "drop": 10,
-   "drop_at": "2026-12-10T23:52:58+04:00",
+   "drop_at": "2026-12-25T03:43:02+04:00",
    "first_seen": "2026-11-12T12:54:20+00:00",
    "hy": "Բնակելի տուն, Տաշիր",
-   "hy_at": "2026-12-10T23:53:02+04:00",
-   "last_seen": "2026-12-10T19:52:58+00:00",
-   "msg": 835,
-   "msg_hy": 601,
+   "hy_at": "2026-12-25T03:43:06+04:00",
+   "last_seen": "2026-12-24T23:43:02+00:00",
+   "msg": 1216,
+   "msg_hy": 1007,
    "posted": true,
    "posted_at": "2026-11-12T16:54:20+04:00",
    "posted_hy": true,
-   "price": 4264815,
+   "price": 3838334,
    "ru": "Дом 133 м², участок 1 940 м² · Сарчапет (Лори)",
    "title": "Բնակելի տուն, Տաշիր",
    "url": "https://www.ajurd.am/hy/lot-item?i=27425"
@@ -4829,6 +4838,40 @@
    "title": "Բնակարան, Արտաշատ",
    "url": "https://www.ajurd.am/hy/lot-item?i=27974"
   },
+  "ajurd:27982": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-24T23:43:38+00:00",
+   "hy": "Ոսկյա շղթա",
+   "hy_at": "2026-12-25T03:43:42+04:00",
+   "last_seen": "2026-12-24T23:43:38+00:00",
+   "msg": 1227,
+   "msg_hy": 1018,
+   "posted": true,
+   "posted_at": "2026-12-25T03:43:38+04:00",
+   "posted_hy": true,
+   "price": 357750,
+   "ru": "Ոսկյա շղթա",
+   "title": "Ոսկյա շղթա",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27982"
+  },
+  "ajurd:27984": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-24T23:43:29+00:00",
+   "hy": "Ոսկյա շղթա",
+   "hy_at": "2026-12-25T03:43:34+04:00",
+   "last_seen": "2026-12-24T23:43:29+00:00",
+   "msg": 1226,
+   "msg_hy": 1017,
+   "posted": true,
+   "posted_at": "2026-12-25T03:43:29+04:00",
+   "posted_hy": true,
+   "price": 214650,
+   "ru": "Ոսկյա շղթա",
+   "title": "Ոսկյա շղթա",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27984"
+  },
   "ajurd:27986": {
    "active": true,
    "cat": "gold",
@@ -7200,11 +7243,20 @@
   },
   "ardshinbank:kotayk-100fb39b2a5b": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Հրազդան Հրազդան ք. Շահումյան փողոց 220",
+   "hy_at": "2026-12-25T03:44:06+04:00",
+   "last_seen": "2026-12-24T23:44:02+00:00",
+   "msg": 1230,
+   "msg_hy": 1021,
+   "posted": true,
+   "posted_at": "2026-12-25T03:44:02+04:00",
+   "posted_hy": true,
    "price": 25000000,
-   "title": "Հրազդան Հրազդան ք. Շահումյան փողոց 220"
+   "ru": "Дом · Раздан (Котайк)",
+   "title": "Հրազդան Հրազդան ք. Շահումյան փողոց 220",
+   "url": "https://ardshinbank.am/Information/kotayk?lang=hy"
   },
   "ardshinbank:kotayk-10965c6f862b": {
    "active": true,
@@ -7258,11 +7310,20 @@
   },
   "ardshinbank:kotayk-3dc6ab24dd18": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "ք. Եղվարդ - խաղողի այգի 0․253 հա",
+   "hy_at": "2026-12-25T03:43:58+04:00",
+   "last_seen": "2026-12-24T23:43:54+00:00",
+   "msg": 1229,
+   "msg_hy": 1020,
+   "posted": true,
+   "posted_at": "2026-12-25T03:43:54+04:00",
+   "posted_hy": true,
    "price": 3500000,
-   "title": "ք. Եղվարդ - խաղողի այգի 0․253 հա"
+   "ru": "Участок 253 га · Егвард (Котайк)",
+   "title": "ք. Եղվարդ - խաղողի այգի 0․253 հա",
+   "url": "https://ardshinbank.am/Information/kotayk?lang=hy"
   },
   "ardshinbank:kotayk-49e2890fcebe": {
    "active": true,
@@ -11343,11 +11404,20 @@
   },
   "borsa:realty-ԱԲ- Բ 26/13-0cd34c8cff": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-11-20T13:01:24+00:00",
-   "last_seen": "2026-11-20T13:01:24+00:00",
-   "posted": false,
+   "hy": "Առևտրի սպասարկման կետ, մակերեսը՝ 222,97 ք․մ․ և 0,012 հա հողամաս:",
+   "hy_at": "2026-12-25T03:43:50+04:00",
+   "last_seen": "2026-12-24T23:43:46+00:00",
+   "msg": 1228,
+   "msg_hy": 1019,
+   "posted": true,
+   "posted_at": "2026-12-25T03:43:46+04:00",
+   "posted_hy": true,
    "price": 73000000,
-   "title": "Առևտրի սպասարկման կետ, մակերեսը՝ 222,97 ք․մ․ և 0,012 հա հողամաս:"
+   "ru": "Коммерческая недвижимость 223 м², участок 120 м² · Раздан (Котайк)",
+   "title": "Առևտրի սպասարկման կետ, մակերեսը՝ 222,97 ք․մ․ և 0,012 հա հողամաս:",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱԲ- Բ 26/13-4726c508c7": {
    "active": true,
@@ -14344,6 +14414,23 @@
    "title": "Аукционы золота на 25.12: аукционов — 6, лотов — 303",
    "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
+  "fastbank:gold-day-2026-12-26": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-24T23:43:21+00:00",
+   "hy": "Ոսկու աճուրդներ 26.12-ին՝ աճուրդներ — 6, լոտեր — 194",
+   "hy_at": "2026-12-25T03:43:25+04:00",
+   "last_seen": "2026-12-24T23:43:21+00:00",
+   "msg": 1218,
+   "msg_hy": 1009,
+   "posted": true,
+   "posted_at": "2026-12-25T03:43:21+04:00",
+   "posted_hy": true,
+   "price": 14800,
+   "ru": "Аукционы золота на 26.12: аукционов — 6, лотов — 194",
+   "title": "Аукционы золота на 26.12: аукционов — 6, лотов — 194",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
+  },
   "grav:appartement/anastas-mikoyan": {
    "active": true,
    "cat": "apartment",
@@ -14845,5 +14932,5 @@
   "results_week": "2026-W51",
   "results_week_hy": "2026-W51"
  },
- "updated": "2026-12-24T19:05:44+00:00"
+ "updated": "2026-12-24T23:44:15+00:00"
 }
