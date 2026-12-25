@@ -1006,12 +1006,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27141"
   },
   "ajurd:27145": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
-   "price": 1024800,
-   "title": "Ավտոմեքենա VAZ 21074"
+   "hy": "Ավտոմեքենա VAZ 21074",
+   "hy_at": "2026-12-25T22:58:37+04:00",
+   "last_seen": "2026-12-25T18:58:32+00:00",
+   "msg": 1243,
+   "msg_hy": 1034,
+   "posted": true,
+   "posted_at": "2026-12-25T22:58:32+04:00",
+   "posted_hy": true,
+   "price": 747079,
+   "ru": "VAZ 21074 · 2009 г.",
+   "title": "Ավտոմեքենա VAZ 21074",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27145"
   },
   "ajurd:27147": {
    "active": true,
@@ -5009,11 +5018,20 @@
   },
   "ajurd:28010": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-25T11:47:34+00:00",
-   "last_seen": "2026-12-25T11:47:34+00:00",
-   "posted": false,
+   "hy": "Ոսկյա խաչ",
+   "hy_at": "2026-12-25T22:59:02+04:00",
+   "last_seen": "2026-12-25T18:58:58+00:00",
+   "msg": 1246,
+   "msg_hy": 1037,
+   "posted": true,
+   "posted_at": "2026-12-25T22:58:58+04:00",
+   "posted_hy": true,
    "price": 21465,
-   "title": "Ոսկյա խաչ"
+   "ru": "Ոսկյա խաչ",
+   "title": "Ոսկյա խաչ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=28010"
   },
   "ajurd:28011": {
    "active": true,
@@ -7539,11 +7557,20 @@
   },
   "ardshinbank:kotayk-82701ec9db49": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Քասախ - 0․124 հա",
+   "hy_at": "2026-12-25T22:58:53+04:00",
+   "last_seen": "2026-12-25T18:58:49+00:00",
+   "msg": 1245,
+   "msg_hy": 1036,
+   "posted": true,
+   "posted_at": "2026-12-25T22:58:49+04:00",
+   "posted_hy": true,
    "price": 3600000,
-   "title": "համայնք Քասախ - 0․124 հա"
+   "ru": "Участок 124 га · Касах (Котайк)",
+   "title": "համայնք Քասախ - 0․124 հա",
+   "url": "https://ardshinbank.am/Information/kotayk?lang=hy"
   },
   "ardshinbank:kotayk-8373ba7181e9": {
    "active": true,
@@ -12169,12 +12196,21 @@
    "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱՄԻՕ-25/16-b7978f1ff3": {
-   "active": false,
+   "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Պահեստ, մակերեսը՝ 204,9 ք․մ. և 0,02615 հա հողամաս (հողամասը ընդհանուր բաժնային սեփականությ",
+   "hy_at": "2026-12-25T22:58:45+04:00",
+   "last_seen": "2026-12-25T18:58:41+00:00",
+   "msg": 1244,
+   "msg_hy": 1035,
+   "posted": true,
+   "posted_at": "2026-12-25T22:58:41+04:00",
+   "posted_hy": true,
    "price": 78090000,
-   "title": "Պահեստ, մակերեսը՝ 204,9 ք․մ. և 0,02615 հա հողամաս (հողամասը ընդհանուր բաժնային սեփականություն, բաժնեմասը՝ 205/1676):"
+   "ru": "Склад 204,9 м², участок 262 м² · Ереван, Нор Норк",
+   "title": "Պահեստ, մակերեսը՝ 204,9 ք․մ. և 0,02615 հա հողամաս (հողամասը ընդհանուր բաժնային սեփականություն, բաժնեմասը՝ 205/1676):",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱՄԻՕ-25/16-ba10a0e548": {
    "active": true,
@@ -15089,5 +15125,5 @@
   "results_week": "2026-W51",
   "results_week_hy": "2026-W51"
  },
- "updated": "2026-12-25T11:49:02+00:00"
+ "updated": "2026-12-25T18:59:02+00:00"
 }
