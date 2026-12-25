@@ -1282,12 +1282,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27294"
   },
   "ajurd:27312": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
-   "price": 1105397,
-   "title": "Ավտոմեքենա MITSUBISHI PAJERO IO 1.8"
+   "hy": "Ավտոմեքենա MITSUBISHI PAJERO IO 1.8",
+   "hy_at": "2026-12-26T03:37:19+04:00",
+   "last_seen": "2026-12-25T23:37:15+00:00",
+   "msg": 1255,
+   "msg_hy": 1046,
+   "posted": true,
+   "posted_at": "2026-12-26T03:37:15+04:00",
+   "posted_hy": true,
+   "price": 805834,
+   "ru": "MITSUBISHI PAJERO IO 1.8 · 1998 г.",
+   "title": "Ավտոմեքենա MITSUBISHI PAJERO IO 1.8",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27312"
   },
   "ajurd:27340": {
    "active": false,
@@ -5002,11 +5011,20 @@
   },
   "ajurd:28008": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-25T11:47:34+00:00",
-   "last_seen": "2026-12-25T11:47:34+00:00",
-   "posted": false,
+   "hy": "Ոսկյա մատանի",
+   "hy_at": "2026-12-26T03:37:43+04:00",
+   "last_seen": "2026-12-25T23:37:39+00:00",
+   "msg": 1258,
+   "msg_hy": 1049,
+   "posted": true,
+   "posted_at": "2026-12-26T03:37:39+04:00",
+   "posted_hy": true,
    "price": 38160,
-   "title": "Ոսկյա մատանի"
+   "ru": "Ոսկյա մատանի",
+   "title": "Ոսկյա մատանի",
+   "url": "https://www.ajurd.am/hy/lot-item?i=28008"
   },
   "ajurd:28009": {
    "active": true,
@@ -7608,11 +7626,20 @@
   },
   "ardshinbank:kotayk-8b69e4fbd72a": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Նաիրի, գյուղ Քասախ - 0․1302 հա",
+   "hy_at": "2026-12-26T03:37:35+04:00",
+   "last_seen": "2026-12-25T23:37:31+00:00",
+   "msg": 1257,
+   "msg_hy": 1048,
+   "posted": true,
+   "posted_at": "2026-12-26T03:37:31+04:00",
+   "posted_hy": true,
    "price": 3700000,
-   "title": "համայնք Նաիրի, գյուղ Քասախ - 0․1302 հա"
+   "ru": "Участок 1 302 га · с. Касах (Котайк)",
+   "title": "համայնք Նաիրի, գյուղ Քասախ - 0․1302 հա",
+   "url": "https://ardshinbank.am/Information/kotayk?lang=hy"
   },
   "ardshinbank:kotayk-8b6ca679f620": {
    "active": true,
@@ -11272,12 +11299,21 @@
    "title": "Օժանդակ շինություն, մակերեսը՝ 120 ք.մ., 47,8 ք․մ․ անցագրային, 72,9 ք․մ․ պահեստ, 321 ք․մ․ օժանդակ շինություն, 1060,5 ք․մ․"
   },
   "borsa:realty-ԱԲ- Բ 22/13-1bb1150785": {
-   "active": false,
+   "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Արտադրամաս, մակերեսը՝ 40,7 ք.մ., 6,76 ք․մ․ շինություն, 5,3 ք․մ․ շինություն, 12,92 ք․մ․ շին",
+   "hy_at": "2026-12-26T03:37:27+04:00",
+   "last_seen": "2026-12-25T23:37:23+00:00",
+   "msg": 1256,
+   "msg_hy": 1047,
+   "posted": true,
+   "posted_at": "2026-12-26T03:37:23+04:00",
+   "posted_hy": true,
    "price": 90000000,
-   "title": "Արտադրամաս, մակերեսը՝ 40,7 ք.մ., 6,76 ք․մ․ շինություն, 5,3 ք․մ․ շինություն, 12,92 ք․մ․ շինություն, 10,64 ք․մ․ շինություն"
+   "ru": "Производство 40,7 м², участок 101 217 га · Ереван",
+   "title": "Արտադրամաս, մակերեսը՝ 40,7 ք.մ., 6,76 ք․մ․ շինություն, 5,3 ք․մ․ շինություն, 12,92 ք․մ․ շինություն, 10,64 ք․մ․ շինություն",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱԲ- Բ 22/13-286c75e992": {
    "active": true,
@@ -14624,6 +14660,23 @@
    "title": "Аукционы золота на 26.12: аукционов — 6, лотов — 194",
    "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
+  "fastbank:gold-day-2026-12-27": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-25T23:37:07+00:00",
+   "hy": "Ոսկու աճուրդներ 27.12-ին՝ աճուրդներ — 6, լոտեր — 268",
+   "hy_at": "2026-12-26T03:37:11+04:00",
+   "last_seen": "2026-12-25T23:37:07+00:00",
+   "msg": 1247,
+   "msg_hy": 1038,
+   "posted": true,
+   "posted_at": "2026-12-26T03:37:07+04:00",
+   "posted_hy": true,
+   "price": 12400,
+   "ru": "Аукционы золота на 27.12: аукционов — 6, лотов — 268",
+   "title": "Аукционы золота на 27.12: аукционов — 6, лотов — 268",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
+  },
   "grav:appartement/anastas-mikoyan": {
    "active": true,
    "cat": "apartment",
@@ -15125,5 +15178,5 @@
   "results_week": "2026-W51",
   "results_week_hy": "2026-W51"
  },
- "updated": "2026-12-25T18:59:02+00:00"
+ "updated": "2026-12-25T23:37:43+00:00"
 }
