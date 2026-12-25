@@ -1672,12 +1672,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27514"
   },
   "ajurd:27525": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
-   "price": 874800,
-   "title": "Ավտոմեքենա AUDI A6 2.4 I"
+   "hy": "Ավտոմեքենա AUDI A6 2.4 I",
+   "hy_at": "2026-12-25T15:48:55+04:00",
+   "last_seen": "2026-12-25T11:48:51+00:00",
+   "msg": 1241,
+   "msg_hy": 1032,
+   "posted": true,
+   "posted_at": "2026-12-25T15:48:51+04:00",
+   "posted_hy": true,
+   "price": 637729,
+   "ru": "AUDI A6 2.4 I · 1998 г.",
+   "title": "Ավտոմեքենա AUDI A6 2.4 I",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27525"
   },
   "ajurd:27561": {
    "active": false,
@@ -3346,7 +3355,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27800"
   },
   "ajurd:27819": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-30T15:38:02+00:00",
    "hy": "Ավտոմեքենա CHEVROLET AVEO 1.2",
@@ -3466,7 +3475,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27828"
   },
   "ajurd:27829": {
-   "active": true,
+   "active": false,
    "cat": "apartment",
    "drop": 10,
    "drop_at": "2026-12-16T07:09:41+04:00",
@@ -3610,7 +3619,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27836"
   },
   "ajurd:27837": {
-   "active": true,
+   "active": false,
    "cat": "house",
    "drop": 10,
    "drop_at": "2026-12-16T07:09:49+04:00",
@@ -3629,7 +3638,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27837"
   },
   "ajurd:27838": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "first_seen": "2026-11-30T15:38:02+00:00",
    "hy": "Ավտոմեքենա VAZ 21154-110-20",
@@ -3748,7 +3757,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27844"
   },
   "ajurd:27845": {
-   "active": true,
+   "active": false,
    "cat": "car",
    "drop": 10,
    "drop_at": "2026-12-16T07:09:58+04:00",
@@ -4796,6 +4805,23 @@
    "title": "ԲՆԱԿԱՐԱՆ, ԵՐԵՎԱՆ, ՆՈՐ-ՆՈՐՔ",
    "url": "https://www.ajurd.am/hy/lot-item?i=27966"
   },
+  "ajurd:27967": {
+   "active": true,
+   "cat": "house",
+   "first_seen": "2026-12-25T11:48:03+00:00",
+   "hy": "Բնակելի տուն, Նորապատ",
+   "hy_at": "2026-12-25T15:48:07+04:00",
+   "last_seen": "2026-12-25T11:48:03+00:00",
+   "msg": 1235,
+   "msg_hy": 1026,
+   "posted": true,
+   "posted_at": "2026-12-25T15:48:03+04:00",
+   "posted_hy": true,
+   "price": 9403725,
+   "ru": "Дом 137,1 м², участок 1 500 м² · с. Норапат (Армавир)",
+   "title": "Բնակելի տուն, Նորապատ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27967"
+  },
   "ajurd:27971": {
    "active": true,
    "first_seen": "2026-12-21T21:20:04+00:00",
@@ -4820,6 +4846,23 @@
    "ru": "VOLKSWAGEN JETTA 2.0 I · 2002 г.",
    "title": "Ավտոմեքենա VOLKSWAGEN JETTA 2.0 I",
    "url": "https://www.ajurd.am/hy/lot-item?i=27972"
+  },
+  "ajurd:27973": {
+   "active": true,
+   "cat": "house",
+   "first_seen": "2026-12-25T11:47:54+00:00",
+   "hy": "Բնակելի տուն, Ապագա",
+   "hy_at": "2026-12-25T15:47:58+04:00",
+   "last_seen": "2026-12-25T11:47:54+00:00",
+   "msg": 1234,
+   "msg_hy": 1025,
+   "posted": true,
+   "posted_at": "2026-12-25T15:47:54+04:00",
+   "posted_hy": true,
+   "price": 137920000,
+   "ru": "Дом 758,8 м², участок 1 880 м² · с. Апага (Армавир)",
+   "title": "Բնակելի տուն, Ապագա",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27973"
   },
   "ajurd:27974": {
    "active": true,
@@ -4940,6 +4983,55 @@
    "title": "ՈՍԿՅԱ ԹԵՎՆՈՑ",
    "url": "https://www.ajurd.am/hy/lot-item?i=27992"
   },
+  "ajurd:28007": {
+   "active": true,
+   "first_seen": "2026-12-25T11:47:34+00:00",
+   "last_seen": "2026-12-25T11:47:34+00:00",
+   "posted": false,
+   "price": 40680,
+   "title": "Ոսկյա մատանի"
+  },
+  "ajurd:28008": {
+   "active": true,
+   "first_seen": "2026-12-25T11:47:34+00:00",
+   "last_seen": "2026-12-25T11:47:34+00:00",
+   "posted": false,
+   "price": 38160,
+   "title": "Ոսկյա մատանի"
+  },
+  "ajurd:28009": {
+   "active": true,
+   "first_seen": "2026-12-25T11:47:34+00:00",
+   "last_seen": "2026-12-25T11:47:34+00:00",
+   "posted": false,
+   "price": 69165,
+   "title": "Ոսկյա մատանի"
+  },
+  "ajurd:28010": {
+   "active": true,
+   "first_seen": "2026-12-25T11:47:34+00:00",
+   "last_seen": "2026-12-25T11:47:34+00:00",
+   "posted": false,
+   "price": 21465,
+   "title": "Ոսկյա խաչ"
+  },
+  "ajurd:28011": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-25T11:48:27+00:00",
+   "hy": "Ոսկյա շղթա",
+   "hy_at": "2026-12-25T15:48:30+04:00",
+   "last_seen": "2026-12-25T11:48:27+00:00",
+   "msg": 1238,
+   "msg_hy": 1029,
+   "posted": true,
+   "posted_at": "2026-12-25T15:48:27+04:00",
+   "posted_hy": true,
+   "price": 135945,
+   "ru": "Ոսկյա շղթա",
+   "title": "Ոսկյա շղթա",
+   "url": "https://www.ajurd.am/hy/lot-item?i=28011"
+  },
   "ajurd:28017": {
    "active": true,
    "cat": "apartment",
@@ -4991,6 +5083,40 @@
    "ru": "Офис 116,7 м², участок 4 050 м² · Веди (Арарат)",
    "title": "Շինություններ, Վեդի",
    "url": "https://www.ajurd.am/hy/lot-item?i=28022"
+  },
+  "ajurd:28044": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-25T11:48:19+00:00",
+   "hy": "Ոսկյա շղթա",
+   "hy_at": "2026-12-25T15:48:23+04:00",
+   "last_seen": "2026-12-25T11:48:19+00:00",
+   "msg": 1237,
+   "msg_hy": 1028,
+   "posted": true,
+   "posted_at": "2026-12-25T15:48:19+04:00",
+   "posted_hy": true,
+   "price": 469800,
+   "ru": "Ոսկյա շղթա",
+   "title": "Ոսկյա շղթա",
+   "url": "https://www.ajurd.am/hy/lot-item?i=28044"
+  },
+  "ajurd:28050": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-25T11:48:11+00:00",
+   "hy": "Ոսկյա մատանի",
+   "hy_at": "2026-12-25T15:48:15+04:00",
+   "last_seen": "2026-12-25T11:48:11+00:00",
+   "msg": 1236,
+   "msg_hy": 1027,
+   "posted": true,
+   "posted_at": "2026-12-25T15:48:11+04:00",
+   "posted_hy": true,
+   "price": 117000,
+   "ru": "Ոսկյա մատանի",
+   "title": "Ոսկյա մատանի",
+   "url": "https://www.ajurd.am/hy/lot-item?i=28050"
   },
   "amiobank:02ef7405-d867-4781-a910-1bbd9bb8dbc9": {
    "active": true,
@@ -8098,11 +8224,20 @@
   },
   "ardshinbank:lori-ac1b1fa4bbc0": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Սարչապետ գյուղ Պրիվոլնոյե հողամաս, 0.8793 հա",
+   "hy_at": "2026-12-25T15:48:38+04:00",
+   "last_seen": "2026-12-25T11:48:34+00:00",
+   "msg": 1239,
+   "msg_hy": 1030,
+   "posted": true,
+   "posted_at": "2026-12-25T15:48:34+04:00",
+   "posted_hy": true,
    "price": 3500000,
-   "title": "համայնք Սարչապետ գյուղ Պրիվոլնոյե հողամաս, 0.8793 հա"
+   "ru": "Участок 8 793 м² · с. Приволное (Лори)",
+   "title": "համայնք Սարչապետ գյուղ Պրիվոլնոյե հողամաս, 0.8793 հա",
+   "url": "https://ardshinbank.am/Information/lori?lang=hy"
   },
   "ardshinbank:lori-accd9c7caef1": {
    "active": true,
@@ -9003,11 +9138,20 @@
   },
   "ardshinbank:yerevan-0f5d367598c0": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Ռիգայի 126/4 շենք, տարածք 55",
+   "hy_at": "2026-12-25T15:49:02+04:00",
+   "last_seen": "2026-12-25T11:48:58+00:00",
+   "msg": 1242,
+   "msg_hy": 1033,
+   "posted": true,
+   "posted_at": "2026-12-25T15:48:58+04:00",
+   "posted_hy": true,
    "price": 73400000,
-   "title": "Ռիգայի 126/4 շենք, տարածք 55"
+   "ru": "Коммерческая недвижимость · Ереван",
+   "title": "Ռիգայի 126/4 շենք, տարածք 55",
+   "url": "https://ardshinbank.am/Information/yerevan?lang=hy"
   },
   "ardshinbank:yerevan-1070a43824fd": {
    "active": true,
@@ -9480,11 +9624,20 @@
   },
   "ardshinbank:yerevan-88399ba21a2c": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Շենգավիթ Արին-Բերդի փողոց 2-րդ նրբանցք 108/9 բնակելի տուն",
+   "hy_at": "2026-12-25T15:48:46+04:00",
+   "last_seen": "2026-12-25T11:48:42+00:00",
+   "msg": 1240,
+   "msg_hy": 1031,
+   "posted": true,
+   "posted_at": "2026-12-25T15:48:42+04:00",
+   "posted_hy": true,
    "price": 27000000,
-   "title": "Շենգավիթ Արին-Բերդի փողոց 2-րդ նրբանցք 108/9 բնակելի տուն"
+   "ru": "Дом · Ереван, Шенгавит",
+   "title": "Շենգավիթ Արին-Բերդի փողոց 2-րդ նրբանցք 108/9 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/yerevan?lang=hy"
   },
   "ardshinbank:yerevan-8c8b0b250033": {
    "active": true,
@@ -11472,16 +11625,18 @@
   "borsa:realty-ԱԲ- Բ 26/14-85b5a41dcc": {
    "active": true,
    "cat": "land",
+   "drop": 10,
+   "drop_at": "2026-12-25T15:47:46+04:00",
    "first_seen": "2026-12-08T19:39:35+00:00",
    "hy": "Կառուցվող բնակելի տան նկատմամբ կառուցապատողի իրավունք (ավարտվածության աստիճանը՝ մինչև 50%)",
-   "hy_at": "2026-12-08T23:39:39+04:00",
-   "last_seen": "2026-12-08T19:39:35+00:00",
-   "msg": 796,
-   "msg_hy": 562,
+   "hy_at": "2026-12-25T15:47:50+04:00",
+   "last_seen": "2026-12-25T11:47:46+00:00",
+   "msg": 1233,
+   "msg_hy": 1024,
    "posted": true,
    "posted_at": "2026-12-08T23:39:35+04:00",
    "posted_hy": true,
-   "price": 94000000,
+   "price": 84600000,
    "ru": "Участок 492 м² · Ереван, Аджапняк",
    "title": "Կառուցվող բնակելի տան նկատմամբ կառուցապատողի իրավունք (ավարտվածության աստիճանը՝ մինչև 50%), մակերեսը՝120,6 ք․մ. և 0,0492",
    "url": "https://borsa.am/lots/realty.html?lang=hy"
@@ -11489,16 +11644,18 @@
   "borsa:realty-ԱԲ- Բ 26/15-cc591e3ade": {
    "active": true,
    "cat": "apartment",
+   "drop": 10,
+   "drop_at": "2026-12-25T15:47:38+04:00",
    "first_seen": "2026-12-08T19:39:27+00:00",
    "hy": "Բնակարան, մակերեսը՝67,5 ք․մ.։",
-   "hy_at": "2026-12-08T23:39:31+04:00",
-   "last_seen": "2026-12-08T19:39:27+00:00",
-   "msg": 795,
-   "msg_hy": 561,
+   "hy_at": "2026-12-25T15:47:42+04:00",
+   "last_seen": "2026-12-25T11:47:38+00:00",
+   "msg": 1232,
+   "msg_hy": 1023,
    "posted": true,
    "posted_at": "2026-12-08T23:39:27+04:00",
    "posted_hy": true,
-   "price": 32400000,
+   "price": 29160000,
    "ru": "Квартира 67,5 м² · Абовян (Котайк)",
    "title": "Բնակարան, մակերեսը՝67,5 ք․մ.։",
    "url": "https://borsa.am/lots/realty.html?lang=hy"
@@ -14932,5 +15089,5 @@
   "results_week": "2026-W51",
   "results_week_hy": "2026-W51"
  },
- "updated": "2026-12-24T23:44:15+00:00"
+ "updated": "2026-12-25T11:49:02+00:00"
 }
