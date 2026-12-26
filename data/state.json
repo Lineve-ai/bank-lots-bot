@@ -1415,12 +1415,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27385"
   },
   "ajurd:27388": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-09T13:00:00+00:00",
-   "last_seen": "2026-11-09T13:00:00+00:00",
-   "posted": false,
-   "price": 1653372,
-   "title": "Ավտոմեքենա SKODA OCTAVIA 1.6"
+   "hy": "Ավտոմեքենա SKODA OCTAVIA 1.6",
+   "hy_at": "2026-12-26T21:01:55+04:00",
+   "last_seen": "2026-12-26T17:01:51+00:00",
+   "msg": 1267,
+   "msg_hy": 1058,
+   "posted": true,
+   "posted_at": "2026-12-26T21:01:51+04:00",
+   "posted_hy": true,
+   "price": 1205309,
+   "ru": "SKODA OCTAVIA 1.6 · 2009 г.",
+   "title": "Ավտոմեքենա SKODA OCTAVIA 1.6",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27388"
   },
   "ajurd:27393": {
    "active": false,
@@ -2711,7 +2720,7 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27743"
   },
   "ajurd:27744": {
-   "active": true,
+   "active": false,
    "cat": "commercial",
    "drop": 10,
    "drop_at": "2026-12-17T15:15:43+04:00",
@@ -5012,11 +5021,20 @@
   },
   "ajurd:28007": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-25T11:47:34+00:00",
-   "last_seen": "2026-12-25T11:47:34+00:00",
-   "posted": false,
+   "hy": "Ոսկյա մատանի",
+   "hy_at": "2026-12-26T21:01:38+04:00",
+   "last_seen": "2026-12-26T17:01:34+00:00",
+   "msg": 1265,
+   "msg_hy": 1056,
+   "posted": true,
+   "posted_at": "2026-12-26T21:01:34+04:00",
+   "posted_hy": true,
    "price": 40680,
-   "title": "Ոսկյա մատանի"
+   "ru": "Ոսկյա մատանի",
+   "title": "Ոսկյա մատանի",
+   "url": "https://www.ajurd.am/hy/lot-item?i=28007"
   },
   "ajurd:28008": {
    "active": true,
@@ -7030,11 +7048,20 @@
   },
   "ardshinbank:armavir-ccbb52d813c0": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "ք․ Վաղարշապատ, քաղաք Էջմիածին, Ա. Թամանյան փողոց 15 բնակելի տուն",
+   "hy_at": "2026-12-26T21:01:46+04:00",
+   "last_seen": "2026-12-26T17:01:42+00:00",
+   "msg": 1266,
+   "msg_hy": 1057,
+   "posted": true,
+   "posted_at": "2026-12-26T21:01:42+04:00",
+   "posted_hy": true,
    "price": 40600000,
-   "title": "ք․ Վաղարշապատ, քաղաք Էջմիածին, Ա. Թամանյան փողոց 15 բնակելի տուն"
+   "ru": "Дом · Вагаршапат (Эчмиадзин) (Армавир)",
+   "title": "ք․ Վաղարշապատ, քաղաք Էջմիածին, Ա. Թամանյան փողոց 15 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/armavir?lang=hy"
   },
   "ardshinbank:armavir-d816dc16a5de": {
    "active": true,
@@ -15215,5 +15242,5 @@
   "results_week": "2026-W52",
   "results_week_hy": "2026-W52"
  },
- "updated": "2026-12-26T11:15:16+00:00"
+ "updated": "2026-12-26T17:01:56+00:00"
 }

@@ -15985,6 +15985,62 @@
    "round": 2,
    "start": 1800000,
    "title": "Ավտոմեքենա MERCEDES-BENZ C 280"
+  },
+  {
+   "appraisal": 17420000,
+   "area": 168.5,
+   "bids": 0,
+   "category": "commercial",
+   "checked": "2026-12-26",
+   "city": "Արարատ",
+   "community": "Տափերական",
+   "current": 10159344,
+   "end": "28.12.2026 15:05",
+   "final": 10159344,
+   "id": "27744",
+   "last_seen": "2026-12-26",
+   "next_start_price": null,
+   "outcome": "withdrawn",
+   "raw": {
+    "bids": "0 առաջարկ",
+    "current": "10,159,344 դրամ",
+    "dates": "",
+    "reason": "Կատարողական վարույթը կարճվել է",
+    "round": "4",
+    "start": "10,159,344 դրամ"
+   },
+   "reason": "Կատարողական վարույթը կարճվել է",
+   "round": 4,
+   "start": 10159344,
+   "title": "Անասնաշենք, Տափերական"
+  },
+  {
+   "appraisal": 5940000,
+   "area": 1000.0,
+   "bids": 0,
+   "category": "land",
+   "checked": "2026-12-26",
+   "city": "Արարատ",
+   "community": "Տափերական",
+   "current": 3464208,
+   "end": "28.12.2026 14:27",
+   "final": 3464208,
+   "id": "27748",
+   "last_seen": "2026-12-26",
+   "next_start_price": null,
+   "outcome": "withdrawn",
+   "raw": {
+    "bids": "0 առաջարկ",
+    "current": "3,464,208 դրամ",
+    "dates": "",
+    "reason": "Կատարողական վարույթը կարճվել է",
+    "round": "4",
+    "start": "3,464,208 դրամ"
+   },
+   "reason": "Կատարողական վարույթը կարճվել է",
+   "round": 4,
+   "start": 3464208,
+   "title": "Հողամաս, Տափերական"
   }
  ],
  "tracking": {
@@ -17138,20 +17194,6 @@
    "start": 408240,
    "title": "Ավտոմեքենա OPEL ASTRA 1.6"
   },
-  "27744": {
-   "appraisal": 17420000,
-   "area": 168.5,
-   "bids": 0,
-   "category": "commercial",
-   "city": "Արարատ",
-   "community": "Տափերական",
-   "current": 10159344,
-   "end": "28.12.2026 15:05",
-   "last_seen": "2026-12-26",
-   "round": 4,
-   "start": 10159344,
-   "title": "Անասնաշենք, Տափերական"
-  },
   "27747": {
    "appraisal": 1800000,
    "area": null,
@@ -17165,20 +17207,6 @@
    "round": 3,
    "start": 1166400,
    "title": "ԱՎՏՈԲՈՒՍ ZIL 325010"
-  },
-  "27748": {
-   "appraisal": 5940000,
-   "area": 1000.0,
-   "bids": 0,
-   "category": "land",
-   "city": "Արարատ",
-   "community": "Տափերական",
-   "current": 3464208,
-   "end": "28.12.2026 14:27",
-   "last_seen": "2026-12-26",
-   "round": 4,
-   "start": 3464208,
-   "title": "Հողամաս, Տափերական"
   },
   "27753": {
    "appraisal": null,
