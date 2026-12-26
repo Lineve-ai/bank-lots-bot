@@ -3829,12 +3829,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27847"
   },
   "ajurd:27849": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-12-04T16:04:54+00:00",
-   "last_seen": "2026-12-04T16:04:54+00:00",
-   "posted": false,
-   "price": 1352000,
-   "title": "Բեռնատար ավտոմեքենա FORD TRANSIT 2.5D"
+   "hy": "Բեռնատար ավտոմեքենա FORD TRANSIT 2.5D",
+   "hy_at": "2026-12-27T01:06:41+04:00",
+   "last_seen": "2026-12-26T21:06:37+00:00",
+   "msg": 1279,
+   "msg_hy": 1070,
+   "posted": true,
+   "posted_at": "2026-12-27T01:06:37+04:00",
+   "posted_hy": true,
+   "price": 1216800,
+   "ru": "Բեռնատար ավտոմեքենա FORD TRANSIT 2.5D · 1993 г.",
+   "title": "Բեռնատար ավտոմեքենա FORD TRANSIT 2.5D",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27849"
   },
   "ajurd:27850": {
    "active": false,
@@ -5055,11 +5064,20 @@
   },
   "ajurd:28009": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-25T11:47:34+00:00",
-   "last_seen": "2026-12-25T11:47:34+00:00",
-   "posted": false,
+   "hy": "Ոսկյա մատանի",
+   "hy_at": "2026-12-27T01:06:24+04:00",
+   "last_seen": "2026-12-26T21:06:20+00:00",
+   "msg": 1277,
+   "msg_hy": 1068,
+   "posted": true,
+   "posted_at": "2026-12-27T01:06:20+04:00",
+   "posted_hy": true,
    "price": 69165,
-   "title": "Ոսկյա մատանի"
+   "ru": "Ոսկյա մատանի",
+   "title": "Ոսկյա մատանի",
+   "url": "https://www.ajurd.am/hy/lot-item?i=28009"
   },
   "ajurd:28010": {
    "active": true,
@@ -7343,11 +7361,20 @@
   },
   "ardshinbank:gegharkunik-e82028744abc": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Լճաշեն, 0.85 հա",
+   "hy_at": "2026-12-27T01:06:16+04:00",
+   "last_seen": "2026-12-26T21:06:12+00:00",
+   "msg": 1276,
+   "msg_hy": 1067,
+   "posted": true,
+   "posted_at": "2026-12-27T01:06:12+04:00",
+   "posted_hy": true,
    "price": 3800000,
-   "title": "համայնք Լճաշեն, 0.85 հա"
+   "ru": "Участок 8 500 м² · Лчашен (Гегаркуник)",
+   "title": "համայնք Լճաշեն, 0.85 հա",
+   "url": "https://ardshinbank.am/Information/gegharkunik?lang=hy"
   },
   "ardshinbank:gegharkunik-f23cb5065815": {
    "active": true,
@@ -13027,12 +13054,21 @@
    "title": "CHEVROLET AVEO 1.2"
   },
   "borsa:realty-ՓՄՁ 24/01-ef29e13247": {
-   "active": false,
+   "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Կաթսայատուն, մակերեսը` 14,4 ք.մ., 457 ք․մ․ անասնաշենք, 98,5 ք․մ․ արտադրամաս, 450,73 ք․մ․ ա",
+   "hy_at": "2026-12-27T01:06:31+04:00",
+   "last_seen": "2026-12-26T21:06:27+00:00",
+   "msg": 1278,
+   "msg_hy": 1069,
+   "posted": true,
+   "posted_at": "2026-12-27T01:06:27+04:00",
+   "posted_hy": true,
    "price": 46000000,
-   "title": "Կաթսայատուն, մակերեսը` 14,4 ք.մ., 457 ք․մ․ անասնաշենք, 98,5 ք․մ․ արտադրամաս, 450,73 ք․մ․ անասնաշենք, 35,37 ք․մ․ ջրավազան"
+   "ru": "Дом 14,4 м², участок 5 000 м² · Артик (Ширак)",
+   "title": "Կաթսայատուն, մակերեսը` 14,4 ք.մ., 457 ք․մ․ անասնաշենք, 98,5 ք․մ․ արտադրամաս, 450,73 ք․մ․ անասնաշենք, 35,37 ք․մ․ ջրավազան",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ՓՄՁ 25/01-b776ea012f": {
    "active": false,
@@ -14740,6 +14776,23 @@
    "title": "Аукционы золота на 27.12: аукционов — 6, лотов — 268",
    "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
+  "fastbank:gold-day-2026-12-28": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-26T21:06:04+00:00",
+   "hy": "Ոսկու աճուրդներ 28.12-ին՝ աճուրդներ — 6, լոտեր — 296",
+   "hy_at": "2026-12-27T01:06:08+04:00",
+   "last_seen": "2026-12-26T21:06:04+00:00",
+   "msg": 1268,
+   "msg_hy": 1059,
+   "posted": true,
+   "posted_at": "2026-12-27T01:06:04+04:00",
+   "posted_hy": true,
+   "price": 10000,
+   "ru": "Аукционы золота на 28.12: аукционов — 6, лотов — 296",
+   "title": "Аукционы золота на 28.12: аукционов — 6, лотов — 296",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
+  },
   "grav:appartement/anastas-mikoyan": {
    "active": true,
    "cat": "apartment",
@@ -15242,5 +15295,5 @@
   "results_week": "2026-W52",
   "results_week_hy": "2026-W52"
  },
- "updated": "2026-12-26T17:01:56+00:00"
+ "updated": "2026-12-26T21:06:41+00:00"
 }
