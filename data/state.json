@@ -1223,12 +1223,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27271"
   },
   "ajurd:27280": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-11-12T12:53:47+00:00",
-   "last_seen": "2026-11-12T12:53:47+00:00",
-   "posted": false,
-   "price": 1368993,
-   "title": "Ավտոմեքենա TOYOTA RAV 4 2.0"
+   "hy": "Ավտոմեքենա TOYOTA RAV 4 2.0",
+   "hy_at": "2026-12-26T15:14:43+04:00",
+   "last_seen": "2026-12-26T11:14:39+00:00",
+   "msg": 1260,
+   "msg_hy": 1051,
+   "posted": true,
+   "posted_at": "2026-12-26T15:14:39+04:00",
+   "posted_hy": true,
+   "price": 997997,
+   "ru": "TOYOTA RAV 4 2.0 · 2003 г.",
+   "title": "Ավտոմեքենա TOYOTA RAV 4 2.0",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27280"
   },
   "ajurd:27291": {
    "active": true,
@@ -6836,11 +6845,20 @@
   },
   "ardshinbank:ararat-1634d014d881": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Մասիս գյուղ Այնթապ 8-րդ փողոց 16 բնակելի տուն",
+   "hy_at": "2026-12-26T15:14:35+04:00",
+   "last_seen": "2026-12-26T11:14:31+00:00",
+   "msg": 1259,
+   "msg_hy": 1050,
+   "posted": true,
+   "posted_at": "2026-12-26T15:14:31+04:00",
+   "posted_hy": true,
    "price": 30000000,
-   "title": "համայնք Մասիս գյուղ Այնթապ 8-րդ փողոց 16 բնակելի տուն"
+   "ru": "Дом · с. Айнтап (Арарат)",
+   "title": "համայնք Մասիս գյուղ Այնթապ 8-րդ փողոց 16 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/ararat?lang=hy"
   },
   "ardshinbank:ararat-1a02850d6a74": {
    "active": true,
@@ -9249,11 +9267,20 @@
   },
   "ardshinbank:yerevan-17e07ae1ae23": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Ռիգայի 126/4 շ., տարածք 63",
+   "hy_at": "2026-12-26T15:14:51+04:00",
+   "last_seen": "2026-12-26T11:14:47+00:00",
+   "msg": 1261,
+   "msg_hy": 1052,
+   "posted": true,
+   "posted_at": "2026-12-26T15:14:47+04:00",
+   "posted_hy": true,
    "price": 96600000,
-   "title": "Ռիգայի 126/4 շ., տարածք 63"
+   "ru": "Коммерческая недвижимость · Ереван",
+   "title": "Ռիգայի 126/4 շ., տարածք 63",
+   "url": "https://ardshinbank.am/Information/yerevan?lang=hy"
   },
   "ardshinbank:yerevan-17e1a87ef416": {
    "active": true,
@@ -9760,11 +9787,20 @@
   },
   "ardshinbank:yerevan-9d66405265b6": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Ռիգայի 126/4 շ., թիվ 5 ավտոկայանատեղի",
+   "hy_at": "2026-12-26T15:14:59+04:00",
+   "last_seen": "2026-12-26T11:14:55+00:00",
+   "msg": 1262,
+   "msg_hy": 1053,
+   "posted": true,
+   "posted_at": "2026-12-26T15:14:55+04:00",
+   "posted_hy": true,
    "price": 3800000,
-   "title": "Ռիգայի 126/4 շ., թիվ 5 ավտոկայանատեղի"
+   "ru": "Участок · Ереван",
+   "title": "Ռիգայի 126/4 շ., թիվ 5 ավտոկայանատեղի",
+   "url": "https://ardshinbank.am/Information/yerevan?lang=hy"
   },
   "ardshinbank:yerevan-9e9792af9772": {
    "active": true,
@@ -15172,11 +15208,12 @@
  "meta": {
   "digest_week": "2026-W51",
   "digest_week_hy": "2026-W51",
-  "results_msg_cars_hy": 849,
-  "results_msg_cars_ru": 1058,
-  "results_msg_flats_hy": 848,
-  "results_week": "2026-W51",
-  "results_week_hy": "2026-W51"
+  "results_msg_cars_hy": 1055,
+  "results_msg_cars_ru": 1264,
+  "results_msg_flats_hy": 1054,
+  "results_msg_flats_ru": 1263,
+  "results_week": "2026-W52",
+  "results_week_hy": "2026-W52"
  },
- "updated": "2026-12-25T23:37:43+00:00"
+ "updated": "2026-12-26T11:15:16+00:00"
 }
