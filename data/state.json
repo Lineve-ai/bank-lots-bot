@@ -4869,11 +4869,20 @@
   },
   "ajurd:27971": {
    "active": true,
+   "cat": "car",
    "first_seen": "2026-12-21T21:20:04+00:00",
-   "last_seen": "2026-12-21T21:20:04+00:00",
-   "posted": false,
+   "hy": "Ավտոմեքենա TOYOTA CAMRY 2.5",
+   "hy_at": "2026-12-27T15:24:24+04:00",
+   "last_seen": "2026-12-27T11:24:20+00:00",
+   "msg": 1281,
+   "msg_hy": 1072,
+   "posted": true,
+   "posted_at": "2026-12-27T15:24:20+04:00",
+   "posted_hy": true,
    "price": 2978678,
-   "title": "Ավտոմեքենա TOYOTA CAMRY 2.5"
+   "ru": "TOYOTA CAMRY 2.5 · 2012 г.",
+   "title": "Ավտոմեքենա TOYOTA CAMRY 2.5",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27971"
   },
   "ajurd:27972": {
    "active": false,
@@ -7193,11 +7202,20 @@
   },
   "ardshinbank:gegharkunik-1c491c17708c": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Սևան գյուղ Գեղամավան, 0.996 հա",
+   "hy_at": "2026-12-27T15:24:40+04:00",
+   "last_seen": "2026-12-27T11:24:36+00:00",
+   "msg": 1283,
+   "msg_hy": 1074,
+   "posted": true,
+   "posted_at": "2026-12-27T15:24:36+04:00",
+   "posted_hy": true,
    "price": 4000000,
-   "title": "համայնք Սևան գյուղ Գեղամավան, 0.996 հա"
+   "ru": "Участок 996 га · с. Гегамаван (Гегаркуник)",
+   "title": "համայնք Սևան գյուղ Գեղամավան, 0.996 հա",
+   "url": "https://ardshinbank.am/Information/gegharkunik?lang=hy"
   },
   "ardshinbank:gegharkunik-343c1ac62982": {
    "active": false,
@@ -10112,11 +10130,20 @@
   },
   "ardshinbank:yerevan-ec4495e40609": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Շենգավիթ, Վ.Շենգավիթ 10 փողոց, 5/3 բն տուն",
+   "hy_at": "2026-12-27T15:24:14+04:00",
+   "last_seen": "2026-12-27T11:24:10+00:00",
+   "msg": 1280,
+   "msg_hy": 1071,
+   "posted": true,
+   "posted_at": "2026-12-27T15:24:10+04:00",
+   "posted_hy": true,
    "price": 50400000,
-   "title": "Շենգավիթ, Վ.Շենգավիթ 10 փողոց, 5/3 բն տուն"
+   "ru": "Дом · Ереван, Шенгавит",
+   "title": "Շենգավիթ, Վ.Շենգավիթ 10 փողոց, 5/3 բն տուն",
+   "url": "https://ardshinbank.am/Information/yerevan?lang=hy"
   },
   "ardshinbank:yerevan-f06b9f2b344f": {
    "active": true,
@@ -11626,12 +11653,21 @@
    "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱԲ- Բ 26/03-e9b8bcd7f6": {
-   "active": false,
+   "active": true,
+   "cat": "commercial",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Սպասարկման սրահ, մակերեսը՝ 364,32 ք.մ.(սպ․ սրահի 364,32 ք․մ․ մակերեսից 72,92 ք․մ․ մակերեսո",
+   "hy_at": "2026-12-27T15:24:32+04:00",
+   "last_seen": "2026-12-27T11:24:28+00:00",
+   "msg": 1282,
+   "msg_hy": 1073,
+   "posted": true,
+   "posted_at": "2026-12-27T15:24:28+04:00",
+   "posted_hy": true,
    "price": 100300000,
-   "title": "Սպասարկման սրահ, մակերեսը՝ 364,32 ք.մ.(սպ․ սրահի 364,32 ք․մ․ մակերեսից 72,92 ք․մ․ մակերեսով տարածքի գործառնական նշանակու"
+   "ru": "Коммерческая недвижимость 364,3 м², участок 7 881 га · Ширак",
+   "title": "Սպասարկման սրահ, մակերեսը՝ 364,32 ք.մ.(սպ․ սրահի 364,32 ք․մ․ մակերեսից 72,92 ք․մ․ մակերեսով տարածքի գործառնական նշանակու",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱԲ- Բ 26/04-9c97db04b0": {
    "active": false,
@@ -15286,8 +15322,8 @@
   }
  },
  "meta": {
-  "digest_week": "2026-W51",
-  "digest_week_hy": "2026-W51",
+  "digest_week": "2026-W52",
+  "digest_week_hy": "2026-W52",
   "results_msg_cars_hy": 1055,
   "results_msg_cars_ru": 1264,
   "results_msg_flats_hy": 1054,
@@ -15295,5 +15331,5 @@
   "results_week": "2026-W52",
   "results_week_hy": "2026-W52"
  },
- "updated": "2026-12-26T21:06:41+00:00"
+ "updated": "2026-12-27T11:24:48+00:00"
 }
