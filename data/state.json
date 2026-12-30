@@ -203,11 +203,20 @@
   },
   "ajurd:26213": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-29T12:56:38+00:00",
-   "last_seen": "2026-12-29T12:56:38+00:00",
-   "posted": false,
+   "hy": "Ոսկյա մատանի",
+   "hy_at": "2026-12-30T23:51:31+04:00",
+   "last_seen": "2026-12-30T19:51:27+00:00",
+   "msg": 1367,
+   "msg_hy": 1156,
+   "posted": true,
+   "posted_at": "2026-12-30T23:51:27+04:00",
+   "posted_hy": true,
    "price": 28500,
-   "title": "Ոսկյա մատանի"
+   "ru": "Ոսկյա մատանի",
+   "title": "Ոսկյա մատանի",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26213"
   },
   "ajurd:26214": {
    "active": true,
@@ -4747,12 +4756,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27921"
   },
   "ajurd:27923": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-12-15T07:00:47+00:00",
-   "last_seen": "2026-12-15T07:00:47+00:00",
-   "posted": false,
-   "price": 1040000,
-   "title": "Ավտոմեքենա OPEL ASTRA 1.6"
+   "hy": "Ավտոմեքենա OPEL ASTRA 1.6",
+   "hy_at": "2026-12-30T23:51:03+04:00",
+   "last_seen": "2026-12-30T19:50:59+00:00",
+   "msg": 1364,
+   "msg_hy": 1153,
+   "posted": true,
+   "posted_at": "2026-12-30T23:50:59+04:00",
+   "posted_hy": true,
+   "price": 936000,
+   "ru": "OPEL ASTRA 1.6 · 2001 г.",
+   "title": "Ավտոմեքենա OPEL ASTRA 1.6",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27923"
   },
   "ajurd:27925": {
    "active": true,
@@ -10568,11 +10586,20 @@
   },
   "ardshinbank:yerevan-af435eac446e": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Ավան, Ծարավ Աղբյուրի փողոց 119/7 շենք 11 ավտոկայանատեղի",
+   "hy_at": "2026-12-30T23:51:19+04:00",
+   "last_seen": "2026-12-30T19:51:15+00:00",
+   "msg": 1366,
+   "msg_hy": 1155,
+   "posted": true,
+   "posted_at": "2026-12-30T23:51:15+04:00",
+   "posted_hy": true,
    "price": 4500000,
-   "title": "Ավան, Ծարավ Աղբյուրի փողոց 119/7 շենք 11 ավտոկայանատեղի"
+   "ru": "Участок · Ереван, Аван",
+   "title": "Ավան, Ծարավ Աղբյուրի փողոց 119/7 շենք 11 ավտոկայանատեղի",
+   "url": "https://ardshinbank.am/Information/yerevan?lang=hy"
   },
   "ardshinbank:yerevan-b0b870b74f7b": {
    "active": true,
@@ -12455,11 +12482,20 @@
   },
   "borsa:realty-ԱԲ- Բ 26/13-4726c508c7": {
    "active": true,
+   "cat": "commercial",
    "first_seen": "2026-11-20T13:01:24+00:00",
-   "last_seen": "2026-11-20T13:01:24+00:00",
-   "posted": false,
+   "hy": "Ռեստորան, մակերեսը՝ 373,68 ք․մ․, 274,13 ք․մ․ ռեստորան, 236,45 ք․մ․ ռեստորան և 0,3211 հա հո",
+   "hy_at": "2026-12-30T23:51:11+04:00",
+   "last_seen": "2026-12-30T19:51:07+00:00",
+   "msg": 1365,
+   "msg_hy": 1154,
+   "posted": true,
+   "posted_at": "2026-12-30T23:51:07+04:00",
+   "posted_hy": true,
    "price": 800000000,
-   "title": "Ռեստորան, մակերեսը՝ 373,68 ք․մ․, 274,13 ք․մ․ ռեստորան, 236,45 ք․մ․ ռեստորան և 0,3211 հա հողամաս։"
+   "ru": "Ресторан 373,7 м², участок 3 211 м² · Раздан (Котайк)",
+   "title": "Ռեստորան, մակերեսը՝ 373,68 ք․մ․, 274,13 ք․մ․ ռեստորան, 236,45 ք․մ․ ռեստորան և 0,3211 հա հողամաս։",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱԲ- Բ 26/13-d9ddaaa341": {
    "active": true,
@@ -16181,5 +16217,5 @@
   "results_week": "2026-W52",
   "results_week_hy": "2026-W52"
  },
- "updated": "2026-12-30T12:08:42+00:00"
+ "updated": "2026-12-30T19:51:31+00:00"
 }
