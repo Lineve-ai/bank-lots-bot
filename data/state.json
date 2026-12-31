@@ -187,11 +187,20 @@
   },
   "ajurd:26211": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-29T12:56:38+00:00",
-   "last_seen": "2026-12-29T12:56:38+00:00",
-   "posted": false,
+   "hy": "Ոսկյա մատանի",
+   "hy_at": "2026-12-31T16:37:18+04:00",
+   "last_seen": "2026-12-31T12:37:14+00:00",
+   "msg": 1377,
+   "msg_hy": 1166,
+   "posted": true,
+   "posted_at": "2026-12-31T16:37:14+04:00",
+   "posted_hy": true,
    "price": 28500,
-   "title": "Ոսկյա մատանի"
+   "ru": "Ոսկյա մատանի",
+   "title": "Ոսկյա մատանի",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26211"
   },
   "ajurd:26212": {
    "active": true,
@@ -5610,11 +5619,20 @@
   },
   "ajurd:28051": {
    "active": true,
+   "cat": "car",
    "first_seen": "2026-12-28T13:31:10+00:00",
-   "last_seen": "2026-12-28T13:31:10+00:00",
-   "posted": false,
+   "hy": "Ավտոմեքենա BMW 320I CABRIO",
+   "hy_at": "2026-12-31T16:37:42+04:00",
+   "last_seen": "2026-12-31T12:37:38+00:00",
+   "msg": 1379,
+   "msg_hy": 1168,
+   "posted": true,
+   "posted_at": "2026-12-31T16:37:38+04:00",
+   "posted_hy": true,
    "price": 1280000,
-   "title": "Ավտոմեքենա BMW 320I CABRIO"
+   "ru": "BMW 320I CABRIO · 1996 г.",
+   "title": "Ավտոմեքենա BMW 320I CABRIO",
+   "url": "https://www.ajurd.am/hy/lot-item?i=28051"
   },
   "ajurd:28054": {
    "active": true,
@@ -7501,11 +7519,20 @@
   },
   "ardshinbank:ararat-361b01264657": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Մասիս, քաղաք Մասիս, Վաղարշապատի խճուղի 7-5 հողամաս",
+   "hy_at": "2026-12-31T16:37:09+04:00",
+   "last_seen": "2026-12-31T12:37:05+00:00",
+   "msg": 1376,
+   "msg_hy": 1165,
+   "posted": true,
+   "posted_at": "2026-12-31T16:37:05+04:00",
+   "posted_hy": true,
    "price": 4500000,
-   "title": "համայնք Մասիս, քաղաք Մասիս, Վաղարշապատի խճուղի 7-5 հողամաս"
+   "ru": "Участок · Масис (Арарат)",
+   "title": "համայնք Մասիս, քաղաք Մասիս, Վաղարշապատի խճուղի 7-5 հողամաս",
+   "url": "https://ardshinbank.am/Information/ararat?lang=hy"
   },
   "ardshinbank:ararat-3b62908abc65": {
    "active": true,
@@ -9014,11 +9041,20 @@
   },
   "ardshinbank:lori-bde07301bae5": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "ք․ Վանաձոր, Վարդանանց փողոց 2-րդ փակուղի 13 բնակելի տուն",
+   "hy_at": "2026-12-31T16:37:26+04:00",
+   "last_seen": "2026-12-31T12:37:22+00:00",
+   "msg": 1378,
+   "msg_hy": 1167,
+   "posted": true,
+   "posted_at": "2026-12-31T16:37:22+04:00",
+   "posted_hy": true,
    "price": 65400000,
-   "title": "ք․ Վանաձոր, Վարդանանց փողոց 2-րդ փակուղի 13 բնակելի տուն"
+   "ru": "Дом · Ванадзор (Лори)",
+   "title": "ք․ Վանաձոր, Վարդանանց փողոց 2-րդ փակուղի 13 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/lori?lang=hy"
   },
   "ardshinbank:lori-d5f65ff8742d": {
    "active": true,
@@ -15664,6 +15700,23 @@
    "title": "Аукционы золота на 31.12: аукционов — 6, лотов — 244",
    "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
+  "fastbank:gold-day-2027-01-01": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2026-12-31T12:36:56+00:00",
+   "hy": "Ոսկու աճուրդներ 01.01-ին՝ աճուրդներ — 6, լոտեր — 285",
+   "hy_at": "2026-12-31T16:37:00+04:00",
+   "last_seen": "2026-12-31T12:36:56+00:00",
+   "msg": 1368,
+   "msg_hy": 1157,
+   "posted": true,
+   "posted_at": "2026-12-31T16:36:56+04:00",
+   "posted_hy": true,
+   "price": 12400,
+   "ru": "Аукционы золота на 01.01: аукционов — 6, лотов — 285",
+   "title": "Аукционы золота на 01.01: аукционов — 6, лотов — 285",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
+  },
   "grav:appartement/abovyan-24": {
    "active": true,
    "cat": "apartment",
@@ -16217,5 +16270,5 @@
   "results_week": "2026-W52",
   "results_week_hy": "2026-W52"
  },
- "updated": "2026-12-30T19:51:31+00:00"
+ "updated": "2026-12-31T12:37:42+00:00"
 }
