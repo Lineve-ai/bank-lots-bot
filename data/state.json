@@ -246,11 +246,20 @@
   },
   "ajurd:26215": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-29T12:56:38+00:00",
-   "last_seen": "2026-12-29T12:56:38+00:00",
-   "posted": false,
+   "hy": "Ոսկյա կախազարդ",
+   "hy_at": "2027-01-01T17:04:51+04:00",
+   "last_seen": "2027-01-01T13:04:46+00:00",
+   "msg": 1392,
+   "msg_hy": 1181,
+   "posted": true,
+   "posted_at": "2027-01-01T17:04:46+04:00",
+   "posted_hy": true,
    "price": 34500,
-   "title": "Ոսկյա կախազարդ"
+   "ru": "Ոսկյա կախազարդ",
+   "title": "Ոսկյա կախազարդ",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26215"
   },
   "ajurd:26216": {
    "active": true,
@@ -3716,12 +3725,21 @@
    "url": "https://www.ajurd.am/hy/lot-item?i=27823"
   },
   "ajurd:27826": {
-   "active": false,
+   "active": true,
+   "cat": "car",
    "first_seen": "2026-12-15T07:00:47+00:00",
-   "last_seen": "2026-12-15T07:00:47+00:00",
-   "posted": false,
-   "price": 1520000,
-   "title": "Ավտոմեքենա KIA FORTE 2.0L"
+   "hy": "Ավտոմեքենա KIA FORTE 2.0L",
+   "hy_at": "2027-01-01T17:05:08+04:00",
+   "last_seen": "2027-01-01T13:05:04+00:00",
+   "msg": 1394,
+   "msg_hy": 1183,
+   "posted": true,
+   "posted_at": "2027-01-01T17:05:04+04:00",
+   "posted_hy": true,
+   "price": 1368000,
+   "ru": "KIA FORTE 2.0L · 2012 г.",
+   "title": "Ավտոմեքենա KIA FORTE 2.0L",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27826"
   },
   "ajurd:27827": {
    "active": false,
@@ -10537,11 +10555,20 @@
   },
   "ardshinbank:yerevan-9a57e184567a": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Քանաքեռ-Զեյթուն, Քանաքեռ 17 փողոց 10/2 բն.",
+   "hy_at": "2027-01-01T17:04:59+04:00",
+   "last_seen": "2027-01-01T13:04:55+00:00",
+   "msg": 1393,
+   "msg_hy": 1182,
+   "posted": true,
+   "posted_at": "2027-01-01T17:04:55+04:00",
+   "posted_hy": true,
    "price": 85000000,
-   "title": "Քանաքեռ-Զեյթուն, Քանաքեռ 17 փողոց 10/2 բն."
+   "ru": "Дом · Ереван, Канакер-Зейтун",
+   "title": "Քանաքեռ-Զեյթուն, Քանաքեռ 17 փողոց 10/2 բն.",
+   "url": "https://ardshinbank.am/Information/yerevan?lang=hy"
   },
   "ardshinbank:yerevan-9d5e38938109": {
    "active": true,
@@ -12988,12 +13015,21 @@
    "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱՄԻՕ-24/19-6be970c7b7": {
-   "active": false,
+   "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Հողամաս, մակերեսը՝ 1,5018 հա:",
+   "hy_at": "2027-01-01T17:05:16+04:00",
+   "last_seen": "2027-01-01T13:05:12+00:00",
+   "msg": 1395,
+   "msg_hy": 1184,
+   "posted": true,
+   "posted_at": "2027-01-01T17:05:12+04:00",
+   "posted_hy": true,
    "price": 4500000,
-   "title": "Հողամաս, մակերեսը՝ 1,5018 հա:"
+   "ru": "Участок 1,5 га · с. Шогакат (Гегаркуник)",
+   "title": "Հողամաս, մակերեսը՝ 1,5018 հա:",
+   "url": "https://borsa.am/lots/realty.html?lang=hy"
   },
   "borsa:realty-ԱՄԻՕ-24/23-d56a289a71": {
    "active": true,
@@ -16323,5 +16359,5 @@
   "results_week": "2026-W52",
   "results_week_hy": "2026-W52"
  },
- "updated": "2026-12-31T20:45:17+00:00"
+ "updated": "2027-01-01T13:05:16+00:00"
 }
