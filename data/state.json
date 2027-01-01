@@ -204,11 +204,20 @@
   },
   "ajurd:26212": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-29T12:56:38+00:00",
-   "last_seen": "2026-12-29T12:56:38+00:00",
-   "posted": false,
+   "hy": "Ոսկյա մատանի",
+   "hy_at": "2027-01-02T01:03:48+04:00",
+   "last_seen": "2027-01-01T21:03:44+00:00",
+   "msg": 1407,
+   "msg_hy": 1196,
+   "posted": true,
+   "posted_at": "2027-01-02T01:03:44+04:00",
+   "posted_hy": true,
    "price": 34500,
-   "title": "Ոսկյա մատանի"
+   "ru": "Ոսկյա մատանի",
+   "title": "Ոսկյա մատանի",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26212"
   },
   "ajurd:26213": {
    "active": true,
@@ -5408,11 +5417,20 @@
   },
   "ajurd:27991": {
    "active": true,
+   "cat": "car",
    "first_seen": "2026-12-28T13:31:10+00:00",
-   "last_seen": "2026-12-28T13:31:10+00:00",
-   "posted": false,
+   "hy": "Ավտոմեքենա MERCEDES-BENZ B 170",
+   "hy_at": "2027-01-02T01:03:31+04:00",
+   "last_seen": "2027-01-01T21:03:27+00:00",
+   "msg": 1405,
+   "msg_hy": 1194,
+   "posted": true,
+   "posted_at": "2027-01-02T01:03:27+04:00",
+   "posted_hy": true,
    "price": 1456000,
-   "title": "Ավտոմեքենա MERCEDES-BENZ B 170"
+   "ru": "MERCEDES-BENZ B 170 · 2006 г.",
+   "title": "Ավտոմեքենա MERCEDES-BENZ B 170",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27991"
   },
   "ajurd:27992": {
    "active": true,
@@ -7404,11 +7422,20 @@
   },
   "ardshinbank:aragatsotn-f41df5939557": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Արագածոտնի մարզ, համայնք Աշտարակ, Վառոյի Ձորակ թաղ. 2/12",
+   "hy_at": "2027-01-02T01:03:38+04:00",
+   "last_seen": "2027-01-01T21:03:35+00:00",
+   "msg": 1406,
+   "msg_hy": 1195,
+   "posted": true,
+   "posted_at": "2027-01-02T01:03:35+04:00",
+   "posted_hy": true,
    "price": 4800000,
-   "title": "Արագածոտնի մարզ, համայնք Աշտարակ, Վառոյի Ձորակ թաղ. 2/12"
+   "ru": "Участок · Аштарак (Арагацотн)",
+   "title": "Արագածոտնի մարզ, համայնք Աշտարակ, Վառոյի Ձորակ թաղ. 2/12",
+   "url": "https://ardshinbank.am/Information/aragatsotn?lang=hy"
   },
   "ardshinbank:aragatsotn-f5d626bcdc84": {
    "active": true,
@@ -7690,11 +7717,20 @@
   },
   "ardshinbank:armavir-8b55116d0eca": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "ք․ Վաղարշապատ, քաղաք Էջմիածին, Զորավար Անդրանիկի 2-րդ թաղամաս 108/1 բնակելի տուն",
+   "hy_at": "2027-01-02T01:03:21+04:00",
+   "last_seen": "2027-01-01T21:03:17+00:00",
+   "msg": 1404,
+   "msg_hy": 1193,
+   "posted": true,
+   "posted_at": "2027-01-02T01:03:17+04:00",
+   "posted_hy": true,
    "price": 85550000,
-   "title": "ք․ Վաղարշապատ, քաղաք Էջմիածին, Զորավար Անդրանիկի 2-րդ թաղամաս 108/1 բնակելի տուն"
+   "ru": "Дом · Вагаршапат (Эчмиадзин) (Армавир)",
+   "title": "ք․ Վաղարշապատ, քաղաք Էջմիածին, Զորավար Անդրանիկի 2-րդ թաղամաս 108/1 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/armavir?lang=hy"
   },
   "ardshinbank:armavir-b2cae3238b2b": {
    "active": true,
@@ -15806,6 +15842,23 @@
    "title": "Аукционы золота на 02.01: аукционов — 6, лотов — 302",
    "url": "https://fcachurd.am/hy/gold-auction/upcoming"
   },
+  "fastbank:gold-day-2027-01-03": {
+   "active": true,
+   "cat": "gold",
+   "first_seen": "2027-01-01T21:03:09+00:00",
+   "hy": "Ոսկու աճուրդներ 03.01-ին՝ աճուրդներ — 6, լոտեր — 285",
+   "hy_at": "2027-01-02T01:03:14+04:00",
+   "last_seen": "2027-01-01T21:03:09+00:00",
+   "msg": 1396,
+   "msg_hy": 1185,
+   "posted": true,
+   "posted_at": "2027-01-02T01:03:09+04:00",
+   "posted_hy": true,
+   "price": 7850,
+   "ru": "Аукционы золота на 03.01: аукционов — 6, лотов — 285",
+   "title": "Аукционы золота на 03.01: аукционов — 6, лотов — 285",
+   "url": "https://fcachurd.am/hy/gold-auction/upcoming"
+  },
   "grav:appartement/abovyan-24": {
    "active": true,
    "cat": "apartment",
@@ -16359,5 +16412,5 @@
   "results_week": "2026-W52",
   "results_week_hy": "2026-W52"
  },
- "updated": "2027-01-01T13:05:16+00:00"
+ "updated": "2027-01-01T21:03:48+00:00"
 }
