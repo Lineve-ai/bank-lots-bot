@@ -155,11 +155,20 @@
   },
   "ajurd:26205": {
    "active": true,
+   "cat": "gold",
    "first_seen": "2026-12-29T12:56:38+00:00",
-   "last_seen": "2026-12-29T12:56:38+00:00",
-   "posted": false,
+   "hy": "Ոսկյա շղթա",
+   "hy_at": "2027-01-02T15:46:21+04:00",
+   "last_seen": "2027-01-02T11:46:17+00:00",
+   "msg": 1411,
+   "msg_hy": 1200,
+   "posted": true,
+   "posted_at": "2027-01-02T15:46:17+04:00",
+   "posted_hy": true,
    "price": 34500,
-   "title": "Ոսկյա շղթա"
+   "ru": "Ոսկյա շղթա",
+   "title": "Ոսկյա շղթա",
+   "url": "https://www.ajurd.am/hy/lot-item?i=26205"
   },
   "ajurd:26206": {
    "active": true,
@@ -5350,11 +5359,20 @@
   },
   "ajurd:27985": {
    "active": true,
+   "cat": "car",
    "first_seen": "2026-12-28T13:31:10+00:00",
-   "last_seen": "2026-12-28T13:31:10+00:00",
-   "posted": false,
+   "hy": "Ավտոմեքենա OPEL ASTRA 1.6",
+   "hy_at": "2027-01-02T15:46:04+04:00",
+   "last_seen": "2027-01-02T11:46:00+00:00",
+   "msg": 1409,
+   "msg_hy": 1198,
+   "posted": true,
+   "posted_at": "2027-01-02T15:46:00+04:00",
+   "posted_hy": true,
    "price": 2000000,
-   "title": "Ավտոմեքենա OPEL ASTRA 1.6"
+   "ru": "OPEL ASTRA 1.6 · 2000 г.",
+   "title": "Ավտոմեքենա OPEL ASTRA 1.6",
+   "url": "https://www.ajurd.am/hy/lot-item?i=27985"
   },
   "ajurd:27986": {
    "active": true,
@@ -9838,11 +9856,20 @@
   },
   "ardshinbank:tavush-a2de09d98fd2": {
    "active": true,
+   "cat": "land",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "համայնք Այրում Բագրատաշեն 0.786 հա",
+   "hy_at": "2027-01-02T15:46:12+04:00",
+   "last_seen": "2027-01-02T11:46:08+00:00",
+   "msg": 1410,
+   "msg_hy": 1199,
+   "posted": true,
+   "posted_at": "2027-01-02T15:46:08+04:00",
+   "posted_hy": true,
    "price": 4900000,
-   "title": "համայնք Այրում Բագրատաշեն 0.786 հա"
+   "ru": "Участок 786 га · Айрум (Тавуш)",
+   "title": "համայնք Այրում Բագրատաշեն 0.786 հա",
+   "url": "https://ardshinbank.am/Information/tavush?lang=hy"
   },
   "ardshinbank:tavush-f18c4fc48ed2": {
    "active": true,
@@ -10411,11 +10438,20 @@
   },
   "ardshinbank:yerevan-6e341369702f": {
    "active": true,
+   "cat": "house",
    "first_seen": "2026-10-22T20:30:22+00:00",
-   "last_seen": "2026-10-22T20:30:22+00:00",
-   "posted": false,
+   "hy": "Շենգավիթ Մ. Ֆրունզեի փողոց 78/1 բնակելի տուն",
+   "hy_at": "2027-01-02T15:45:55+04:00",
+   "last_seen": "2027-01-02T11:45:51+00:00",
+   "msg": 1408,
+   "msg_hy": 1197,
+   "posted": true,
+   "posted_at": "2027-01-02T15:45:51+04:00",
+   "posted_hy": true,
    "price": 88000000,
-   "title": "Շենգավիթ Մ. Ֆրունզեի փողոց 78/1 բնակելի տուն"
+   "ru": "Дом · Ереван, Шенгавит",
+   "title": "Շենգավիթ Մ. Ֆրունզեի փողոց 78/1 բնակելի տուն",
+   "url": "https://ardshinbank.am/Information/yerevan?lang=hy"
   },
   "ardshinbank:yerevan-6e78d7a7685a": {
    "active": true,
@@ -16405,12 +16441,12 @@
  "meta": {
   "digest_week": "2026-W52",
   "digest_week_hy": "2026-W52",
-  "results_msg_cars_hy": 1055,
-  "results_msg_cars_ru": 1264,
-  "results_msg_flats_hy": 1054,
-  "results_msg_flats_ru": 1263,
-  "results_week": "2026-W52",
-  "results_week_hy": "2026-W52"
+  "results_msg_cars_hy": 1202,
+  "results_msg_cars_ru": 1413,
+  "results_msg_flats_hy": 1201,
+  "results_msg_flats_ru": 1412,
+  "results_week": "2026-W53",
+  "results_week_hy": "2026-W53"
  },
- "updated": "2027-01-01T21:03:48+00:00"
+ "updated": "2027-01-02T11:46:37+00:00"
 }
